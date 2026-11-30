@@ -4,7 +4,7 @@ import { makeWorlds } from './worlds.mjs';
 
 const main = document.querySelector('main');
 const toast = document.querySelector('#toast');
-const store = makeStore('engte:pilot4:state:v1');
+const store = makeStore('engte:synthetic-only:state:v1');
 const escapeChars = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 const html = value => String(value).replace(/[&<>"']/g, char => escapeChars[char]);
 const route = (...parts) => `#${parts.join('/')}`;

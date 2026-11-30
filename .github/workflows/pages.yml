@@ -1,19 +1,15 @@
-name: Deploy ENG-TE to GitHub Pages
+name: Build ENG-TE synthetic-only comparison package
 
 on:
   push:
-    branches: [main]
+    branches: [synthetic-only]
   workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: github-pages
-  cancel-in-progress: false
-
 jobs:
-  build:
+  package:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -22,22 +18,7 @@ jobs:
           node-version: 22
       - run: node scripts/check.mjs
       - run: node scripts/build.mjs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
-          path: dist
-
-  deploy:
-    runs-on: ubuntu-latest
-    needs: build
-    permissions:
-      actions: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: pages
-        uses: actions/deploy-pages@v5.0.1
+          name: ENG-TE-synthetic-only
+          path: dist-synthetic/

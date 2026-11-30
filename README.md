@@ -1,24 +1,19 @@
-# 溪口英語探險隊
+# 溪口英語探險隊｜全合成比較版
 
-低年級（一、二年級合併）與三到六年級各有一張地圖。先用字卡練習發音，再做英翻中、中翻英、聽音選字和拼字任務。每輪抽 7 題，答對 5 題即拿到本站徽章。各站都精熟後開放該年級的總複習。自由練習有隨機 10 題和 500 分挑戰，錯題本可按年級回練。已作答的題目、徽章和進度保存在同一瀏覽器。
-
-## 本機開啟
+全站 1,211 個詞條採美式英語合成。先切到 `synthetic-only`，再於專案根目錄執行以下指令。本機進度儲存在全合成版專用的瀏覽器欄位。
 
 ```sh
 node scripts/check.mjs
 node scripts/build.mjs
-python -m http.server 8134 --bind 127.0.0.1 --directory dist
+python -m http.server 8144 --bind 127.0.0.1 --directory dist-synthetic
 ```
 
-開啟 [本機網站](http://127.0.0.1:8134/)。建置會將 `site/` 與原始 `words.json` 複製到 `dist/`。GitHub Pages 工作流程在上傳 `dist/` 前執行資料檢查；GitHub 儲存庫的 Pages 來源設為 GitHub Actions。
+- [全合成版學生站](http://127.0.0.1:8144/)
+- [全合成版發音對照頁](http://127.0.0.1:8144/audio-review/)
+- [目前的正式站](https://upsky0210.github.io/ENG-TE/)
 
-## 資料與維護
+發音對照頁可依年級、英文或 ID 找詞條。每個詞條都有直接開啟正式站同一單字的連結，可切換分頁比較。正式站部分詞條已採用合成補音，頁面會顯示來源。
 
-- 字表採 Muse 核對的《英語千字王》107 年版手冊定稿 `words.json`，共 1,211 筆。各年級依類別分站並從同級字池抽取干擾項。四年級沿用試辦動詞站、形容詞站的關卡 ID 和進度。正式總複習使用獨立 ID。本階段沿用手冊原分級。
-- 原始字庫的年級字串在讀取時轉成數字。完整單字或片語直接作為拼字答案，手冊明列的變形另收入 `site/spelling-variants.json`，以原詞條 ID 對應。用 `node scripts/check.mjs --audit` 可重抽各年級 10 字抽驗清單（grade-audit.md）。
-- 各年級的單字發音以整節錄音重新對齊及核對。待複核詞條在學生站暫停出聽音題。逐字狀態、原音對照與修改步驟見[發音交接手冊](AUDIO-HANDOFF.md)。
-- 版面沿用同系列的 [XKInfoSec](https://github.com/upsky0210/XKInfoSec) `17cba4c`。首頁的柯基犬與小獅王，以及春日草地、夏日海岸、秋日果園、冬日雪谷和夜間星空地圖，皆使用 ImageGen 繪成蠟筆插畫，存放於 `site/assets/`。站點資料定義於 `site/worlds.mjs`。
+分支的 GitHub Actions 也會產出 `ENG-TE-synthetic-only` 網站 ZIP。下載解壓後，在解壓資料夾執行 `python -m http.server 8144 --bind 127.0.0.1` 即可試用。用瀏覽器開啟本機網址以載入詞庫。
 
-## 進度格式
-
-`localStorage` key 為 `engte:pilot4:state:v1`。`version` 用於管理格式，`mastered` 保存精熟關卡 ID 集合，`wrongWordIds` 保存錯題詞條 ID 集合，`records` 依關卡 ID 保存 `{ best, score, at, total }`，`updatedAt` 為最近更新時間（Unix 毫秒）。`drafts` 保存瀏覽器上作答到一半的題目與本輪結果。這份格式供日後 Claude Code 接登入和同步時使用。
+沿用上一版的 151 段合成補音，並補齊其餘 1,060 段。音色使用 Microsoft Zira 和 Kokoro 的美式英語。字形相同而讀音會隨詞義變化時，採字庫中文詞義指定讀法。每個詞條的實際讀法及合成音色可在對照頁查看。[Kokoro 模型與音色](https://huggingface.co/hexgrad/Kokoro-82M)

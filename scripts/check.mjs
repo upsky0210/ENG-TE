@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFile, lstat, writeFile } from 'node:fs/promises';
+import { readFile, lstat, readdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GRADES, QUESTION_TYPES, ROUND_LENGTH, SOURCE_COUNTS, isCorrect, makeQuizBank, makeRound, normalize, prepareWords, shuffle, validateWords } from '../site/engine.mjs';
@@ -31,30 +31,24 @@ for (const word of source) {
 
 const audioReview = await json(new URL('audio-review/entries.json', site));
 assert.equal(audioReview.rows.length, source.length);
+assert.deepEqual(audioReview.sources, []);
 const reviewById = new Map(audioReview.rows.map(row => [row.id, row]));
+const expectedClips = new Set();
 for (const word of source) {
   const row = reviewById.get(word.id);
+  const path = `audio/synthetic/${String(word.id).padStart(4, '0')}.mp3`;
   assert.ok(row && row.en === word.en && row.grade === Number(word.grade));
-  assert.ok(['auto', 'manual', 'pending', 'synthetic'].includes(row.status));
-  if (row.status === 'auto' || row.status === 'manual') {
-    assert.ok(row.clip && row.source && row.end > row.start);
-  }
-  if (row.status === 'synthetic') {
-    assert.match(row.clip, /^audio\/synthetic\/\d+\.mp3$/);
-    assert.ok(row.spokenText && row.voice);
-  }
-  assert.equal(word.audio, row.status === 'pending' ? null : row.clip);
-  for (const path of [row.old, row.clip, row.originalCandidate].filter(Boolean)) {
-    assert.ok((await lstat(new URL(path, site))).size > 0, path);
-  }
-  if (row.source) {
-    assert.ok(audioReview.sources.includes(row.source));
-    assert.equal(Math.floor(row.source / 100), row.grade, `詞條 ${row.id} 的錄音不在同一年級`);
-  }
+  assert.equal(row.status, 'synthetic');
+  assert.ok(row.spokenText && row.voice);
+  assert.equal(row.clip, path);
+  assert.equal(word.audio, path);
+  assert.ok(!row.source && !row.old && !row.originalCandidate);
+  expectedClips.add(path);
 }
-for (const number of audioReview.sources) {
-  assert.ok((await lstat(new URL(`audio-review/sources/${number}.m4a`, site))).size > 0);
-}
+const media = (await readdir(site, { recursive: true }))
+  .map(path => path.replaceAll('\\', '/'))
+  .filter(path => /\.(mp3|wav|m4a|aac|ogg|flac|opus|webm)$/i.test(path));
+assert.deepEqual(new Set(media), expectedClips, '全合成版的成品只能包含對應詞條的合成 MP3');
 
 const words = prepareWords(source, variants);
 const errors = validateWords(words);
@@ -119,7 +113,7 @@ const unrecorded = world.words.map(word => ({ ...word, audio: null }));
 assert.ok(makeRound(unrecorded, makeQuizBank(unrecorded), ROUND_LENGTH, random).every(question => question.type !== 'listen'));
 
 if (process.argv.includes('--audit')) {
-  const audit = ['# 各年級字庫抽驗', '', '每級隨機抽取 10 個有錄音的詞條，點選播放可核對發音。', '', '| 年級 | ID | 英文 | 中文 | 原音 |', '| --- | --- | --- | --- | --- |'];
+  const audit = ['# 各年級合成發音抽驗', '', '每級隨機抽取 10 個詞條，點選播放可核對發音。', '', '| 年級 | ID | 英文 | 中文 | 合成音 |', '| --- | --- | --- | --- | --- |'];
   for (const world of worlds) {
     for (const word of shuffle(world.words.filter(word => word.audio && word.zh)).slice(0, 10)) {
       audit.push(`| ${world.label} | ${word.id} | ${word.en} | ${word.zh} | [播放](site/${encodeURI(word.audio)}) |`);

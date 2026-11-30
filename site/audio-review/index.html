@@ -1,18 +1,46 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>各年級發音複核｜溪口英語探險隊</title>
-<link rel="stylesheet" href="../style.css">
-<style>
-main{max-width:860px;margin:24px auto;padding:16px}section{margin:16px 0}label{display:inline-grid;gap:4px;margin:4px}select,input,button{font:inherit;max-width:100%;min-height:42px}input[type=number]{width:8em}audio{width:100%}#entry,code{width:100%;overflow-wrap:anywhere}button{margin:3px}h2{margin-top:12px}
-</style>
-<main><a href="../">回到探險隊</a><h1>各年級發音複核</h1>
-<section><label>年級<select id="grade"><option value="1">低年級（一、二年級）</option><option value="3">三年級</option><option>4</option><option>5</option><option>6</option></select></label>
-<label>狀態<select id="filter"><option value="all">全部</option><option value="pending">待複核</option><option value="auto">自動核對通過</option><option value="manual">人工確認</option><option value="synthetic">合成發音</option></select></label>
-<label>找單字或 ID<input id="search" type="search"></label>
-<select id="entry" aria-label="選擇詞條"></select><button id="prev">上一字</button><button id="next">下一字</button></section>
-<section class="panel" id="detail" hidden><h2 id="word"></h2><p id="info"></p><p id="evidence"></p>
-<button id="clip">播放本次切片</button><button id="candidate" hidden>播放原音候選切片</button><button id="old">播放舊版切片</button><button id="context">聽原音前後文</button>
-<audio id="player" controls preload="none"></audio>
-<h3>從整節錄音調整時間</h3><label>錄音編號<select id="source"></select></label><label>起點（秒）<input type="number" step=".01" min="0" id="start"></label><label>終點（秒）<input type="number" step=".01" min="0" id="end"></label><button id="sample">試聽這一段</button><button id="whole">播放整節</button>
-<p>聽清英文首尾並確認沒有混入中文後，可在專案根目錄執行下列指令套用。</p><code id="command"></code></section><p role="status" id="message"></p>
-</main><script type="module" src="review.mjs"></script></html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>發音對照｜溪口英語探險隊全合成版</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    main { max-width: 860px; margin: 24px auto; padding: 16px; }
+    section { margin: 16px 0; }
+    label { display: inline-grid; gap: 4px; margin: 4px; }
+    select, input, button { font: inherit; max-width: 100%; min-height: 42px; }
+    audio { display: block; width: 100%; margin: 12px 0; }
+    #entry { width: 100%; }
+    #reference { display: inline-block; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="../">回到全合成版</a>
+    <h1>發音對照</h1>
+    <section>
+      <label>年級
+        <select id="grade">
+          <option value="1">低年級（一、二年級）</option>
+          <option value="3">三年級</option>
+          <option value="4">四年級</option>
+          <option value="5">五年級</option>
+          <option value="6">六年級</option>
+        </select>
+      </label>
+      <label>找單字或 ID<input id="search" type="search"></label>
+      <select id="entry" aria-label="選擇詞條"></select>
+    </section>
+    <section class="panel" id="detail" hidden>
+      <h2 id="word"></h2>
+      <p id="pronunciation"></p>
+      <button class="secondary" id="play" type="button">播放合成發音</button>
+      <audio id="player" controls preload="none"></audio>
+      <a id="reference" target="_blank" rel="noopener">在正式站開啟同一詞條</a>
+    </section>
+    <p id="message" role="status"></p>
+  </main>
+  <script type="module" src="review.mjs"></script>
+</body>
+</html>
