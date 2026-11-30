@@ -1,0 +1,12112 @@
+[
+ {
+  "en": "many",
+  "zh": "很多的（可數）",
+  "grade": "1",
+  "category": "量詞",
+  "page": 7,
+  "id": 1,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "much",
+  "zh": "許多的（不可數）",
+  "grade": "1",
+  "category": "量詞",
+  "page": 7,
+  "id": 2,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "buy",
+  "zh": "買",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 3,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "climb",
+  "zh": "爬",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 4,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cry",
+  "zh": "哭泣",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 5,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dance",
+  "zh": "跳舞",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 6,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "draw",
+  "zh": "畫畫",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 7,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "drink",
+  "zh": "喝",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 8,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "finish",
+  "zh": "完成",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 9,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fly",
+  "zh": "飛",
+  "grade": "1",
+  "category": "動詞",
+  "page": 7,
+  "id": 10,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "go",
+  "zh": "走；去",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 11,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "have (has)",
+  "zh": "有；吃",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 12,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hear",
+  "zh": "聽見",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 13,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "help",
+  "zh": "幫忙",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 14,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "jump",
+  "zh": "跳",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 15,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "like",
+  "zh": "喜歡",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 16,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "listen",
+  "zh": "聽",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 17,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "look",
+  "zh": "看（起來）",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 18,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "love",
+  "zh": "愛好；喜愛",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 19,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "make",
+  "zh": "製造；使得",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 20,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "open",
+  "zh": "打開",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 21,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pull",
+  "zh": "拉",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 22,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "push",
+  "zh": "推",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 23,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "put",
+  "zh": "放置",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 24,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "read",
+  "zh": "閱讀",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 25,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "repeat",
+  "zh": "重複",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 26,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ride",
+  "zh": "騎",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 27,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "run",
+  "zh": "跑",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 28,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "say",
+  "zh": "說",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 29,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "see",
+  "zh": "看",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 30,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sing",
+  "zh": "唱歌",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 31,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sit",
+  "zh": "坐",
+  "grade": "1",
+  "category": "動詞",
+  "page": 8,
+  "id": 32,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sleep",
+  "zh": "睡覺",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 33,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "smile",
+  "zh": "微笑",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 34,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "speak",
+  "zh": "說話",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 35,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stand",
+  "zh": "站立",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 36,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stop",
+  "zh": "停止",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 37,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "swim",
+  "zh": "游泳",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 38,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "take",
+  "zh": "拿；帶",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 39,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thank",
+  "zh": "感謝",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 40,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "think",
+  "zh": "想",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 41,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "want",
+  "zh": "想要",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 42,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wash",
+  "zh": "洗",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 43,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "write",
+  "zh": "寫",
+  "grade": "1",
+  "category": "動詞",
+  "page": 9,
+  "id": 44,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "box",
+  "zh": "盒子",
+  "grade": "1",
+  "category": "名詞",
+  "page": 9,
+  "id": 45,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "card",
+  "zh": "卡片",
+  "grade": "1",
+  "category": "名詞",
+  "page": 9,
+  "id": 46,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "doll",
+  "zh": "洋娃娃",
+  "grade": "1",
+  "category": "名詞",
+  "page": 9,
+  "id": 47,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dream",
+  "zh": "夢想",
+  "grade": "1",
+  "category": "名詞",
+  "page": 9,
+  "id": 48,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "game",
+  "zh": "遊戲",
+  "grade": "1",
+  "category": "名詞",
+  "page": 9,
+  "id": 49,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "gift",
+  "zh": "禮物",
+  "grade": "1",
+  "category": "名詞",
+  "page": 9,
+  "id": 50,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hope",
+  "zh": "希望",
+  "grade": "1",
+  "category": "名詞",
+  "page": 10,
+  "id": 51,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kite",
+  "zh": "風箏",
+  "grade": "1",
+  "category": "名詞",
+  "page": 10,
+  "id": 52,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "map",
+  "zh": "地圖",
+  "grade": "1",
+  "category": "名詞",
+  "page": 10,
+  "id": 53,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "money",
+  "zh": "錢",
+  "grade": "1",
+  "category": "名詞",
+  "page": 10,
+  "id": 54,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "name",
+  "zh": "姓名",
+  "grade": "1",
+  "category": "名詞",
+  "page": 10,
+  "id": 55,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "story",
+  "zh": "故事；樓層",
+  "grade": "1",
+  "category": "名詞",
+  "page": 10,
+  "id": 56,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "angry",
+  "zh": "生氣的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 57,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bad",
+  "zh": "壞的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 58,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "big",
+  "zh": "大的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 59,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "busy",
+  "zh": "忙碌的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 60,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cold",
+  "zh": "冷的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 61,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cute",
+  "zh": "可愛的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 62,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "easy",
+  "zh": "容易的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 63,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fat",
+  "zh": "胖的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 64,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "favorite",
+  "zh": "最喜愛的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 65,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fine",
+  "zh": "好的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 66,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "funny",
+  "zh": "有趣的；好笑的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 67,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "glad",
+  "zh": "高興的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 10,
+  "id": 68,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "good",
+  "zh": "好的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 69,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "happy",
+  "zh": "快樂的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 70,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hard",
+  "zh": "困難的；硬的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 71,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "high",
+  "zh": "高的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 72,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hot",
+  "zh": "熱的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 73,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hungry",
+  "zh": "飢餓的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 74,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "late",
+  "zh": "晚的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 75,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lazy",
+  "zh": "懶惰的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 76,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "left",
+  "zh": "左邊的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 77,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "loud",
+  "zh": "大聲的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 78,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "new",
+  "zh": "新的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 79,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "old",
+  "zh": "老的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 80,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "quick",
+  "zh": "快的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 81,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "quiet",
+  "zh": "安靜的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 82,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ready",
+  "zh": "準備好的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 83,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "right",
+  "zh": "對的；右邊的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 84,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sad",
+  "zh": "傷心的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 85,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "short",
+  "zh": "短的；矮的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 86,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "slow",
+  "zh": "慢的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 87,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sorry",
+  "zh": "抱歉的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 88,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sweet",
+  "zh": "甜的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 89,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tall",
+  "zh": "高的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 11,
+  "id": 90,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thirsty",
+  "zh": "口渴的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 12,
+  "id": 91,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wet",
+  "zh": "濕的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 12,
+  "id": 92,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wrong",
+  "zh": "錯誤的",
+  "grade": "1",
+  "category": "形容詞",
+  "page": 12,
+  "id": 93,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hour",
+  "zh": "小時",
+  "grade": "1",
+  "category": "單位",
+  "page": 12,
+  "id": 94,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "second",
+  "zh": "秒；第二的",
+  "grade": "1",
+  "category": "單位",
+  "page": 12,
+  "id": 95,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "one",
+  "zh": "一",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 96,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "two",
+  "zh": "二",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 97,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "three",
+  "zh": "三",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 98,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "four",
+  "zh": "四",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 99,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "five",
+  "zh": "五",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 100,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "six",
+  "zh": "六",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 101,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seven",
+  "zh": "七",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 102,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eight",
+  "zh": "八",
+  "grade": "1",
+  "category": "數字",
+  "page": 12,
+  "id": 103,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nine",
+  "zh": "九",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 104,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ten",
+  "zh": "十",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 105,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eleven",
+  "zh": "十一",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 106,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "twelve",
+  "zh": "十二",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 107,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thirteen",
+  "zh": "十三",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 108,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fourteen",
+  "zh": "十四",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 109,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fifteen",
+  "zh": "十五",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 110,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sixteen",
+  "zh": "十六",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 111,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seventeen",
+  "zh": "十七",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 112,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eighteen",
+  "zh": "十八",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 113,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nineteen",
+  "zh": "十九",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 114,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "twenty",
+  "zh": "二十",
+  "grade": "1",
+  "category": "數字",
+  "page": 13,
+  "id": 115,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Sunday",
+  "zh": "星期日",
+  "grade": "1",
+  "category": "時間",
+  "page": 13,
+  "id": 116,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Monday",
+  "zh": "星期一",
+  "grade": "1",
+  "category": "時間",
+  "page": 13,
+  "id": 117,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Tuesday",
+  "zh": "星期二",
+  "grade": "1",
+  "category": "時間",
+  "page": 13,
+  "id": 118,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Wednesday",
+  "zh": "星期三",
+  "grade": "1",
+  "category": "時間",
+  "page": 13,
+  "id": 119,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Thursday",
+  "zh": "星期四",
+  "grade": "1",
+  "category": "時間",
+  "page": 13,
+  "id": 120,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Friday",
+  "zh": "星期五",
+  "grade": "1",
+  "category": "時間",
+  "page": 13,
+  "id": 121,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Saturday",
+  "zh": "星期六",
+  "grade": "1",
+  "category": "時間",
+  "page": 14,
+  "id": 122,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "day",
+  "zh": "一天",
+  "grade": "1",
+  "category": "時間",
+  "page": 14,
+  "id": 123,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "morning",
+  "zh": "早上",
+  "grade": "1",
+  "category": "時間",
+  "page": 14,
+  "id": 124,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "noon",
+  "zh": "中午",
+  "grade": "1",
+  "category": "時間",
+  "page": 14,
+  "id": 125,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "afternoon",
+  "zh": "下午",
+  "grade": "1",
+  "category": "時間",
+  "page": 14,
+  "id": 126,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "evening",
+  "zh": "傍晚",
+  "grade": "1",
+  "category": "時間",
+  "page": 14,
+  "id": 127,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "night",
+  "zh": "晚上",
+  "grade": "1",
+  "category": "時間",
+  "page": 14,
+  "id": 128,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "flower",
+  "zh": "花",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 129,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "moon",
+  "zh": "月亮",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 130,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rain",
+  "zh": "雨",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 131,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sky",
+  "zh": "天空",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 132,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "snow",
+  "zh": "雪",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 133,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "star",
+  "zh": "星星",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 134,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sun",
+  "zh": "太陽",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 135,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "water",
+  "zh": "水",
+  "grade": "1",
+  "category": "自然",
+  "page": 14,
+  "id": 136,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "airplane",
+  "zh": "飛機",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 137,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bike",
+  "zh": "腳踏車",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 138,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "boat",
+  "zh": "小船",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 139,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bus",
+  "zh": "公車",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 140,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "car",
+  "zh": "車子",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 141,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ship",
+  "zh": "船",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 142,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "taxi",
+  "zh": "計程車",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 143,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "truck",
+  "zh": "卡車",
+  "grade": "1",
+  "category": "交通",
+  "page": 15,
+  "id": 144,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Chinese",
+  "zh": "中文；中國人；中國（人）的",
+  "grade": "1",
+  "category": "國家、人民、語言",
+  "page": 15,
+  "id": 145,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "English",
+  "zh": "英語；英國人；英國（人）的",
+  "grade": "1",
+  "category": "國家、人民、語言",
+  "page": 15,
+  "id": 146,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "R.O.C.",
+  "zh": "中華民國",
+  "grade": "1",
+  "category": "國家、人民、語言",
+  "page": 15,
+  "id": 147,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Taiwan",
+  "zh": "臺灣",
+  "grade": "1",
+  "category": "國家、人民、語言",
+  "page": 15,
+  "id": 148,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "theater",
+  "zh": "戲院",
+  "grade": "1",
+  "category": "地點",
+  "page": 16,
+  "id": 149,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "zoo",
+  "zh": "動物園",
+  "grade": "1",
+  "category": "地點",
+  "page": 16,
+  "id": 150,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "January",
+  "zh": "一月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 151,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "February",
+  "zh": "二月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 152,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "March",
+  "zh": "三月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 153,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "April",
+  "zh": "四月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 154,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "May",
+  "zh": "五月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 155,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "June",
+  "zh": "六月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 156,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "July",
+  "zh": "七月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 157,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "August",
+  "zh": "八月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 158,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "September",
+  "zh": "九月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 159,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "October",
+  "zh": "十月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 160,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "November",
+  "zh": "十一月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 161,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "December",
+  "zh": "十二月",
+  "grade": "1",
+  "category": "月份",
+  "page": 16,
+  "id": 162,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cook",
+  "zh": "廚師",
+  "grade": "1",
+  "category": "職業",
+  "page": 17,
+  "id": 163,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "doctor (Dr.)",
+  "zh": "醫生",
+  "grade": "1",
+  "category": "職業",
+  "page": 17,
+  "id": 164,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "policeman",
+  "zh": "警察",
+  "grade": "1",
+  "category": "職業",
+  "page": 17,
+  "id": 165,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "teacher",
+  "zh": "教師",
+  "grade": "1",
+  "category": "職業",
+  "page": 17,
+  "id": 166,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "animal",
+  "zh": "動物",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 167,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bear",
+  "zh": "熊",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 168,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bee",
+  "zh": "蜜蜂",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 169,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bird",
+  "zh": "鳥",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 170,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cat",
+  "zh": "貓咪",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 171,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chicken",
+  "zh": "雞",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 172,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dog",
+  "zh": "狗",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 173,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "duck",
+  "zh": "鴨子",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 174,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "elephant",
+  "zh": "大象",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 175,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fish",
+  "zh": "魚",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 176,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "goat",
+  "zh": "山羊",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 177,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "horse",
+  "zh": "馬",
+  "grade": "1",
+  "category": "動物",
+  "page": 17,
+  "id": 178,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lion",
+  "zh": "獅子",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 179,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "monkey",
+  "zh": "猴子",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 180,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mouse",
+  "zh": "老鼠",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 181,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pet",
+  "zh": "寵物",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 182,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pig",
+  "zh": "豬",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 183,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rabbit",
+  "zh": "兔子",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 184,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sheep",
+  "zh": "綿羊",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 185,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tiger",
+  "zh": "老虎",
+  "grade": "1",
+  "category": "動物",
+  "page": 18,
+  "id": 186,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "arm",
+  "zh": "手臂",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 187,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "back",
+  "zh": "後背",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 188,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ear",
+  "zh": "耳朵",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 189,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eye",
+  "zh": "眼睛",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 190,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "face",
+  "zh": "臉",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 191,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "foot",
+  "zh": "腳",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 192,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hair",
+  "zh": "頭髮",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 193,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hand",
+  "zh": "手",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 194,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "head",
+  "zh": "頭",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 195,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "heart",
+  "zh": "心臟",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 18,
+  "id": 196,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "leg",
+  "zh": "腿",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 19,
+  "id": 197,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nose",
+  "zh": "鼻子",
+  "grade": "1",
+  "category": "身體部位",
+  "page": 19,
+  "id": 198,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "baby",
+  "zh": "嬰兒",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 199,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "boy",
+  "zh": "男孩",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 200,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "brother",
+  "zh": "兄弟",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 201,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "child",
+  "zh": "小孩",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 202,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mother (mom, mommy)",
+  "zh": "媽媽",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 203,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "father (dad, daddy)",
+  "zh": "爸爸",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 204,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "grandmother (grandma)",
+  "zh": "祖母；外祖母",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 205,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "grandfather (grandpa)",
+  "zh": "祖父；外祖父",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 206,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "family",
+  "zh": "家庭",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 207,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "girl",
+  "zh": "女孩",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 208,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kid",
+  "zh": "小孩",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 209,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "king",
+  "zh": "國王",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 19,
+  "id": 210,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "man",
+  "zh": "男人",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 20,
+  "id": 211,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Miss",
+  "zh": "小姐",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 20,
+  "id": 212,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Mr.",
+  "zh": "先生",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 20,
+  "id": 213,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Mrs.",
+  "zh": "太太",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 20,
+  "id": 214,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Ms.",
+  "zh": "女士",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 20,
+  "id": 215,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "queen",
+  "zh": "皇后",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 20,
+  "id": 216,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sister",
+  "zh": "姐妹",
+  "grade": "1",
+  "category": "人與家庭",
+  "page": 20,
+  "id": 217,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cloudy",
+  "zh": "多雲的",
+  "grade": "1",
+  "category": "氣候",
+  "page": 20,
+  "id": 218,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sunny",
+  "zh": "晴朗的",
+  "grade": "1",
+  "category": "氣候",
+  "page": 20,
+  "id": 219,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "windy",
+  "zh": "颳風的",
+  "grade": "1",
+  "category": "氣候",
+  "page": 20,
+  "id": 220,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rainy",
+  "zh": "下雨的",
+  "grade": "1",
+  "category": "氣候",
+  "page": 20,
+  "id": 221,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "snowy",
+  "zh": "下雪的",
+  "grade": "1",
+  "category": "氣候",
+  "page": 20,
+  "id": 222,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "weather",
+  "zh": "天氣",
+  "grade": "1",
+  "category": "氣候",
+  "page": 20,
+  "id": 223,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ball",
+  "zh": "球",
+  "grade": "1",
+  "category": "運動",
+  "page": 21,
+  "id": 224,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "baseball",
+  "zh": "棒球",
+  "grade": "1",
+  "category": "運動",
+  "page": 21,
+  "id": 225,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "basketball",
+  "zh": "籃球",
+  "grade": "1",
+  "category": "運動",
+  "page": 21,
+  "id": 226,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tennis",
+  "zh": "網球",
+  "grade": "1",
+  "category": "運動",
+  "page": 21,
+  "id": 227,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "apple",
+  "zh": "蘋果",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 228,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "banana",
+  "zh": "香蕉",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 229,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "beef",
+  "zh": "牛肉",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 230,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cake",
+  "zh": "蛋糕",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 231,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cheese",
+  "zh": "起司",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 232,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dinner",
+  "zh": "晚餐",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 233,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "egg",
+  "zh": "蛋",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 234,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "food",
+  "zh": "食物",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 235,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fruit",
+  "zh": "水果",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 236,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ice cream",
+  "zh": "冰淇淋",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 237,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lemon",
+  "zh": "檸檬",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 238,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lunch",
+  "zh": "午餐",
+  "grade": "1",
+  "category": "食物",
+  "page": 21,
+  "id": 239,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "milk",
+  "zh": "牛奶",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 240,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "noodle (s)",
+  "zh": "麵",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 241,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pizza",
+  "zh": "披薩",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 242,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "popcorn",
+  "zh": "爆米花",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 243,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pork",
+  "zh": "豬肉",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 244,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rice",
+  "zh": "米飯",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 245,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "salad",
+  "zh": "沙拉",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 246,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "snack",
+  "zh": "點心",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 247,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sugar",
+  "zh": "糖",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 248,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tea",
+  "zh": "茶",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 249,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "vegetable",
+  "zh": "蔬菜",
+  "grade": "1",
+  "category": "食物",
+  "page": 22,
+  "id": 250,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bathroom",
+  "zh": "浴室",
+  "grade": "1",
+  "category": "地點",
+  "page": 22,
+  "id": 251,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bedroom",
+  "zh": "房間",
+  "grade": "1",
+  "category": "地點",
+  "page": 22,
+  "id": 252,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kitchen",
+  "zh": "廚房",
+  "grade": "1",
+  "category": "地點",
+  "page": 22,
+  "id": 253,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "park",
+  "zh": "公園",
+  "grade": "1",
+  "category": "地點",
+  "page": 22,
+  "id": 254,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "playground",
+  "zh": "遊樂場；操場",
+  "grade": "1",
+  "category": "地點",
+  "page": 22,
+  "id": 255,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "restroom",
+  "zh": "洗手間",
+  "grade": "1",
+  "category": "地點",
+  "page": 22,
+  "id": 256,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bed",
+  "zh": "床",
+  "grade": "1",
+  "category": "家具",
+  "page": 23,
+  "id": 257,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chair",
+  "zh": "椅子",
+  "grade": "1",
+  "category": "家具",
+  "page": 23,
+  "id": 258,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "desk",
+  "zh": "書桌",
+  "grade": "1",
+  "category": "家具",
+  "page": 23,
+  "id": 259,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "door",
+  "zh": "門",
+  "grade": "1",
+  "category": "家具",
+  "page": 23,
+  "id": 260,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "table",
+  "zh": "桌子",
+  "grade": "1",
+  "category": "家具",
+  "page": 23,
+  "id": 261,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bag",
+  "zh": "袋子",
+  "grade": "1",
+  "category": "衣物、配件",
+  "page": 23,
+  "id": 262,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cap",
+  "zh": "鴨舌帽",
+  "grade": "1",
+  "category": "衣物、配件",
+  "page": 23,
+  "id": 263,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "coat",
+  "zh": "外套",
+  "grade": "1",
+  "category": "衣物、配件",
+  "page": 23,
+  "id": 264,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hat",
+  "zh": "帽子",
+  "grade": "1",
+  "category": "衣物、配件",
+  "page": 23,
+  "id": 265,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "jacket",
+  "zh": "夾克",
+  "grade": "1",
+  "category": "衣物、配件",
+  "page": 23,
+  "id": 266,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "umbrella",
+  "zh": "雨傘",
+  "grade": "1",
+  "category": "衣物、配件",
+  "page": 23,
+  "id": 267,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "watch",
+  "zh": "手錶",
+  "grade": "1",
+  "category": "衣物、配件",
+  "page": 23,
+  "id": 268,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "birthday",
+  "zh": "生日",
+  "grade": "1",
+  "category": "節日",
+  "page": 24,
+  "id": 269,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Christmas",
+  "zh": "耶誕節",
+  "grade": "1",
+  "category": "節日",
+  "page": 24,
+  "id": 270,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "holiday",
+  "zh": "假日",
+  "grade": "1",
+  "category": "節日",
+  "page": 24,
+  "id": 271,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "black",
+  "zh": "黑色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 272,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "blue",
+  "zh": "藍色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 273,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "brown",
+  "zh": "棕色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 274,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "color",
+  "zh": "顏色",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 275,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "green",
+  "zh": "綠色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 276,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "orange",
+  "zh": "橙色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 277,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pink",
+  "zh": "粉紅色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 278,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "red",
+  "zh": "紅色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 279,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "white",
+  "zh": "白色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 280,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "yellow",
+  "zh": "黃色（的）",
+  "grade": "1",
+  "category": "顏色",
+  "page": 24,
+  "id": 281,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cell phone",
+  "zh": "手機",
+  "grade": "1",
+  "category": "科技",
+  "page": 25,
+  "id": 282,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "telephone (phone)",
+  "zh": "電話",
+  "grade": "1",
+  "category": "科技",
+  "page": 25,
+  "id": 283,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "art",
+  "zh": "藝術；美勞（課）",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 284,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "book",
+  "zh": "書",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 285,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "class",
+  "zh": "班級",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 286,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eraser",
+  "zh": "橡皮擦",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 287,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "homework",
+  "zh": "作業",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 288,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "music",
+  "zh": "音樂（課）",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 289,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pen",
+  "zh": "筆",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 290,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pencil",
+  "zh": "鉛筆",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 291,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "PE (physical education)",
+  "zh": "體育課",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 292,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "math (mathematics)",
+  "zh": "數學（課）",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 293,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "paper",
+  "zh": "紙",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 294,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ruler",
+  "zh": "尺",
+  "grade": "1",
+  "category": "學校",
+  "page": 25,
+  "id": 295,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "school",
+  "zh": "學校",
+  "grade": "1",
+  "category": "學校",
+  "page": 26,
+  "id": 296,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "student",
+  "zh": "學生",
+  "grade": "1",
+  "category": "學校",
+  "page": 26,
+  "id": 297,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "study",
+  "zh": "學習；研究",
+  "grade": "1",
+  "category": "學校",
+  "page": 26,
+  "id": 298,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cup",
+  "zh": "杯子",
+  "grade": "1",
+  "category": "餐具",
+  "page": 26,
+  "id": 299,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fork",
+  "zh": "叉子",
+  "grade": "1",
+  "category": "餐具",
+  "page": 26,
+  "id": 300,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "knife",
+  "zh": "刀",
+  "grade": "1",
+  "category": "餐具",
+  "page": 26,
+  "id": 301,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "spoon",
+  "zh": "湯匙",
+  "grade": "1",
+  "category": "餐具",
+  "page": 26,
+  "id": 302,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "behind",
+  "zh": "在⋯後面",
+  "grade": "3",
+  "category": "介系詞",
+  "page": 27,
+  "id": 303,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "for",
+  "zh": "為了、給",
+  "grade": "3",
+  "category": "介系詞",
+  "page": 27,
+  "id": 304,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "in",
+  "zh": "在⋯裡面",
+  "grade": "3",
+  "category": "介系詞",
+  "page": 27,
+  "id": 305,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "on",
+  "zh": "在⋯上面",
+  "grade": "3",
+  "category": "介系詞",
+  "page": 27,
+  "id": 306,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "out",
+  "zh": "在⋯外面",
+  "grade": "3",
+  "category": "介系詞",
+  "page": 27,
+  "id": 307,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "under",
+  "zh": "在⋯下面",
+  "grade": "3",
+  "category": "介系詞",
+  "page": 27,
+  "id": 308,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "answer",
+  "zh": "回答",
+  "grade": "3",
+  "category": "動詞",
+  "page": 27,
+  "id": 309,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "celebrate",
+  "zh": "慶祝",
+  "grade": "3",
+  "category": "動詞",
+  "page": 27,
+  "id": 310,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "copy",
+  "zh": "拷貝；抄襲",
+  "grade": "3",
+  "category": "動詞",
+  "page": 27,
+  "id": 311,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cut",
+  "zh": "切；剪；割",
+  "grade": "3",
+  "category": "動詞",
+  "page": 27,
+  "id": 312,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "drive",
+  "zh": "開車",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 313,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fall",
+  "zh": "掉落",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 314,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hit",
+  "zh": "打",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 315,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hurry",
+  "zh": "趕緊；匆忙",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 316,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "laugh",
+  "zh": "笑",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 317,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "need",
+  "zh": "需要",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 318,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pick",
+  "zh": "撿；挑選",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 319,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "play",
+  "zh": "玩",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 320,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "walk",
+  "zh": "走路",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 321,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "win",
+  "zh": "贏",
+  "grade": "3",
+  "category": "動詞",
+  "page": 28,
+  "id": 322,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "excuse",
+  "zh": "藉口；理由",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 323,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fire",
+  "zh": "火",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 324,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "idea",
+  "zh": "主意；想法",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 325,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "key",
+  "zh": "鑰匙",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 326,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sale",
+  "zh": "販售",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 327,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "movie",
+  "zh": "電影",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 328,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "post card",
+  "zh": "明信片",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 329,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "song",
+  "zh": "歌曲",
+  "grade": "3",
+  "category": "名詞",
+  "page": 28,
+  "id": 330,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "toy",
+  "zh": "玩具",
+  "grade": "3",
+  "category": "名詞",
+  "page": 29,
+  "id": 331,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "beautiful",
+  "zh": "漂亮的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 332,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bored",
+  "zh": "感到無聊的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 333,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "boring",
+  "zh": "乏味的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 334,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cheap",
+  "zh": "便宜的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 335,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "first",
+  "zh": "第一的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 336,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hard-working",
+  "zh": "努力的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 337,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "helpful",
+  "zh": "有幫助的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 338,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "long",
+  "zh": "長的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 339,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rich",
+  "zh": "富有的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 340,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "round",
+  "zh": "圓的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 341,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thin",
+  "zh": "瘦的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 342,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "true",
+  "zh": "真的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 343,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "young",
+  "zh": "年輕的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 344,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ugly",
+  "zh": "醜陋的",
+  "grade": "3",
+  "category": "形容詞",
+  "page": 29,
+  "id": 345,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "I (me, my, mine, myself)",
+  "zh": "我",
+  "grade": "3",
+  "category": "代名詞",
+  "page": 30,
+  "id": 346,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "he (him, his, himself)",
+  "zh": "他",
+  "grade": "3",
+  "category": "代名詞",
+  "page": 30,
+  "id": 347,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "they (them, their, theirs, themselves)",
+  "zh": "他們",
+  "grade": "3",
+  "category": "代名詞",
+  "page": 30,
+  "id": 348,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "you (your, yours, yourselves)",
+  "zh": "你；你們",
+  "grade": "3",
+  "category": "代名詞",
+  "page": 30,
+  "id": 349,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "she (her, hers, herself )",
+  "zh": "她",
+  "grade": "3",
+  "category": "代名詞",
+  "page": 30,
+  "id": 350,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "we (us, our, ours, ourselves)",
+  "zh": "我們",
+  "grade": "3",
+  "category": "代名詞",
+  "page": 30,
+  "id": 351,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "it (its, itself)",
+  "zh": "牠；它",
+  "grade": "3",
+  "category": "代名詞",
+  "page": 30,
+  "id": 352,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hello",
+  "zh": "哈囉",
+  "grade": "3",
+  "category": "感嘆詞",
+  "page": 30,
+  "id": 353,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hi",
+  "zh": "嗨",
+  "grade": "3",
+  "category": "感嘆詞",
+  "page": 30,
+  "id": 354,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hey",
+  "zh": "嘿",
+  "grade": "3",
+  "category": "感嘆詞",
+  "page": 31,
+  "id": 355,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "a",
+  "zh": "一個",
+  "grade": "3",
+  "category": "冠詞",
+  "page": 31,
+  "id": 356,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "an",
+  "zh": "一個",
+  "grade": "3",
+  "category": "冠詞",
+  "page": 31,
+  "id": 357,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "the",
+  "zh": "這；那",
+  "grade": "3",
+  "category": "冠詞",
+  "page": 31,
+  "id": 358,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thirty",
+  "zh": "三十",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 359,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "forty",
+  "zh": "四十",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 360,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fifty",
+  "zh": "五十",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 361,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sixty",
+  "zh": "六十",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 362,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seventy",
+  "zh": "七十",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 363,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eighty",
+  "zh": "八十",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 364,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ninety",
+  "zh": "九十",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 365,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hundred",
+  "zh": "一百",
+  "grade": "3",
+  "category": "數字",
+  "page": 31,
+  "id": 366,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thousand",
+  "zh": "一千",
+  "grade": "3",
+  "category": "數字",
+  "page": 32,
+  "id": 367,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "million",
+  "zh": "百萬",
+  "grade": "3",
+  "category": "數字",
+  "page": 32,
+  "id": 368,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "week",
+  "zh": "週",
+  "grade": "3",
+  "category": "時間",
+  "page": 32,
+  "id": 369,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "weekend",
+  "zh": "週末",
+  "grade": "3",
+  "category": "時間",
+  "page": 32,
+  "id": 370,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "air",
+  "zh": "空氣",
+  "grade": "3",
+  "category": "自然",
+  "page": 32,
+  "id": 371,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mountain",
+  "zh": "山",
+  "grade": "3",
+  "category": "自然",
+  "page": 32,
+  "id": 372,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tree",
+  "zh": "樹木",
+  "grade": "3",
+  "category": "自然",
+  "page": 32,
+  "id": 373,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seed",
+  "zh": "種子",
+  "grade": "3",
+  "category": "自然",
+  "page": 32,
+  "id": 374,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bicycle",
+  "zh": "腳踏車",
+  "grade": "3",
+  "category": "交通",
+  "page": 32,
+  "id": 375,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "motorcycle",
+  "zh": "摩托車",
+  "grade": "3",
+  "category": "交通",
+  "page": 32,
+  "id": 376,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "road",
+  "zh": "路",
+  "grade": "3",
+  "category": "交通",
+  "page": 32,
+  "id": 377,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "train",
+  "zh": "火車",
+  "grade": "3",
+  "category": "交通",
+  "page": 32,
+  "id": 378,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "China",
+  "zh": "中國",
+  "grade": "3",
+  "category": "國家",
+  "page": 33,
+  "id": 379,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "the USA",
+  "zh": "美國",
+  "grade": "3",
+  "category": "國家",
+  "page": 33,
+  "id": 380,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "airport",
+  "zh": "飛機場",
+  "grade": "3",
+  "category": "建築",
+  "page": 33,
+  "id": 381,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "home",
+  "zh": "家",
+  "grade": "3",
+  "category": "建築",
+  "page": 33,
+  "id": 382,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "house",
+  "zh": "屋子",
+  "grade": "3",
+  "category": "建築",
+  "page": 33,
+  "id": 383,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "post office",
+  "zh": "郵局",
+  "grade": "3",
+  "category": "建築",
+  "page": 33,
+  "id": 384,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "restaurant",
+  "zh": "餐廳",
+  "grade": "3",
+  "category": "建築",
+  "page": 33,
+  "id": 385,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "supermarket",
+  "zh": "超市",
+  "grade": "3",
+  "category": "建築",
+  "page": 33,
+  "id": 386,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ant",
+  "zh": "螞蟻",
+  "grade": "3",
+  "category": "動物",
+  "page": 33,
+  "id": 387,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cow",
+  "zh": "母牛",
+  "grade": "3",
+  "category": "動物",
+  "page": 33,
+  "id": 388,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fox",
+  "zh": "狐狸",
+  "grade": "3",
+  "category": "動物",
+  "page": 33,
+  "id": 389,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hen",
+  "zh": "母雞",
+  "grade": "3",
+  "category": "動物",
+  "page": 33,
+  "id": 390,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "finger",
+  "zh": "手指",
+  "grade": "3",
+  "category": "身體部位",
+  "page": 34,
+  "id": 391,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mouth",
+  "zh": "嘴",
+  "grade": "3",
+  "category": "身體部位",
+  "page": 34,
+  "id": 392,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "neck",
+  "zh": "脖子",
+  "grade": "3",
+  "category": "身體部位",
+  "page": 34,
+  "id": 393,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "toe",
+  "zh": "腳趾",
+  "grade": "3",
+  "category": "身體部位",
+  "page": 34,
+  "id": 394,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "daughter",
+  "zh": "女兒",
+  "grade": "3",
+  "category": "人與家庭",
+  "page": 34,
+  "id": 395,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "son",
+  "zh": "兒子",
+  "grade": "3",
+  "category": "人與家庭",
+  "page": 34,
+  "id": 396,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "people",
+  "zh": "人們",
+  "grade": "3",
+  "category": "人與家庭",
+  "page": 34,
+  "id": 397,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "person",
+  "zh": "人",
+  "grade": "3",
+  "category": "人與家庭",
+  "page": 34,
+  "id": 398,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bread",
+  "zh": "麵包",
+  "grade": "3",
+  "category": "食物",
+  "page": 34,
+  "id": 399,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "breakfast",
+  "zh": "早餐",
+  "grade": "3",
+  "category": "食物",
+  "page": 34,
+  "id": 400,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "candy",
+  "zh": "糖果",
+  "grade": "3",
+  "category": "食物",
+  "page": 34,
+  "id": 401,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chocolate",
+  "zh": "巧克力",
+  "grade": "3",
+  "category": "食物",
+  "page": 34,
+  "id": 402,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "coffee",
+  "zh": "咖啡",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 403,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cookie",
+  "zh": "餅乾",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 404,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ham",
+  "zh": "火腿",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 405,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hamburger",
+  "zh": "漢堡",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 406,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hot dog",
+  "zh": "熱狗",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 407,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "meat",
+  "zh": "肉",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 408,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "menu",
+  "zh": "菜單",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 409,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pie",
+  "zh": "派",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 410,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sandwich",
+  "zh": "三明治",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 411,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "soup",
+  "zh": "湯",
+  "grade": "3",
+  "category": "食物",
+  "page": 35,
+  "id": 412,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dining room",
+  "zh": "餐廳",
+  "grade": "3",
+  "category": "地點",
+  "page": 35,
+  "id": 413,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "living room",
+  "zh": "客廳",
+  "grade": "3",
+  "category": "地點",
+  "page": 35,
+  "id": 414,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "office",
+  "zh": "辦公室",
+  "grade": "3",
+  "category": "地點",
+  "page": 35,
+  "id": 415,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "room",
+  "zh": "房間；空間",
+  "grade": "3",
+  "category": "地點",
+  "page": 35,
+  "id": 416,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "couch",
+  "zh": "沙發",
+  "grade": "3",
+  "category": "家具、家飾品",
+  "page": 36,
+  "id": 417,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "drawer",
+  "zh": "抽屜",
+  "grade": "3",
+  "category": "家具、家飾品",
+  "page": 36,
+  "id": 418,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lamp",
+  "zh": "燈",
+  "grade": "3",
+  "category": "家具、家飾品",
+  "page": 36,
+  "id": 419,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "window",
+  "zh": "窗戶",
+  "grade": "3",
+  "category": "家具、家飾品",
+  "page": 36,
+  "id": 420,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dress",
+  "zh": "洋裝",
+  "grade": "3",
+  "category": "衣物、配件",
+  "page": 36,
+  "id": 421,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "glasses",
+  "zh": "眼鏡",
+  "grade": "3",
+  "category": "衣物、配件",
+  "page": 36,
+  "id": 422,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "jeans",
+  "zh": "牛仔褲",
+  "grade": "3",
+  "category": "衣物、配件",
+  "page": 36,
+  "id": 423,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pants",
+  "zh": "長褲",
+  "grade": "3",
+  "category": "衣物、配件",
+  "page": 36,
+  "id": 424,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "computer",
+  "zh": "電腦",
+  "grade": "3",
+  "category": "科技",
+  "page": 36,
+  "id": 425,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "radio",
+  "zh": "收音機",
+  "grade": "3",
+  "category": "科技",
+  "page": 36,
+  "id": 426,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "blackboard",
+  "zh": "黑板",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 427,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chalk",
+  "zh": "粉筆",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 428,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "classmate",
+  "zh": "同學",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 429,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "classroom",
+  "zh": "教室",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 430,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "notebook",
+  "zh": "筆記本",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 431,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rule",
+  "zh": "規則；統治",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 432,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "test",
+  "zh": "考試",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 433,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "whiteboard",
+  "zh": "白板",
+  "grade": "3",
+  "category": "學校",
+  "page": 37,
+  "id": 434,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hurt",
+  "zh": "痛；傷害",
+  "grade": "3",
+  "category": "健康",
+  "page": 37,
+  "id": 435,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "medicine",
+  "zh": "藥",
+  "grade": "3",
+  "category": "健康",
+  "page": 37,
+  "id": 436,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fourth",
+  "zh": "第四的",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 437,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fifth",
+  "zh": "第五的",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 438,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sixth",
+  "zh": "第六的",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 439,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seventh",
+  "zh": "第七的",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 440,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eighth",
+  "zh": "第八的",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 441,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ninth",
+  "zh": "第九的",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 442,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dozen",
+  "zh": "一打",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 443,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "zero",
+  "zh": "零",
+  "grade": "4",
+  "category": "量詞",
+  "page": 38,
+  "id": 444,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "already",
+  "zh": "已經",
+  "grade": "4",
+  "category": "副詞",
+  "page": 38,
+  "id": 445,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "around",
+  "zh": "圍繞",
+  "grade": "4",
+  "category": "副詞",
+  "page": 38,
+  "id": 446,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "finally",
+  "zh": "終於；可能",
+  "grade": "4",
+  "category": "副詞",
+  "page": 39,
+  "id": 447,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "maybe",
+  "zh": "或許；可能",
+  "grade": "4",
+  "category": "副詞",
+  "page": 39,
+  "id": 448,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "perhaps",
+  "zh": "或許",
+  "grade": "4",
+  "category": "副詞",
+  "page": 39,
+  "id": 449,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "quite",
+  "zh": "相當地；非常地",
+  "grade": "4",
+  "category": "副詞",
+  "page": 39,
+  "id": 450,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "really",
+  "zh": "真正地；確實地",
+  "grade": "4",
+  "category": "副詞",
+  "page": 39,
+  "id": 451,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "appear",
+  "zh": "出現",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 452,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "believe",
+  "zh": "相信",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 453,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "borrow",
+  "zh": "向他人借（物品）",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 454,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cheat",
+  "zh": "欺騙；作弊",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 455,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "check",
+  "zh": "檢查；打勾",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 456,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cheer",
+  "zh": "歡呼；鼓勵",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 457,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "enter",
+  "zh": "進入",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 458,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "follow",
+  "zh": "跟隨",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 459,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "forget",
+  "zh": "忘記",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 460,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "grow",
+  "zh": "成長",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 461,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "guess",
+  "zh": "猜",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 462,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "happen",
+  "zh": "發生",
+  "grade": "4",
+  "category": "動詞",
+  "page": 39,
+  "id": 463,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hide",
+  "zh": "躲",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 464,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "join",
+  "zh": "加入",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 465,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "keep",
+  "zh": "保持",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 466,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kick",
+  "zh": "踢",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 467,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "knock",
+  "zh": "敲",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 468,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "know",
+  "zh": "知道",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 469,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "leave",
+  "zh": "離開",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 470,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lend",
+  "zh": "借他人（物品）",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 471,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lose",
+  "zh": "輸",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 472,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nod",
+  "zh": "點頭",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 473,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pack",
+  "zh": "打包",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 474,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "paint",
+  "zh": "畫",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 475,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "practice",
+  "zh": "練習",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 476,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "remember",
+  "zh": "記得",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 477,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rest",
+  "zh": "休息",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 478,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "smell",
+  "zh": "聞起來",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 479,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "taste",
+  "zh": "嚐起來",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 480,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "touch",
+  "zh": "觸碰",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 481,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "understand",
+  "zh": "了解；明白",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 482,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "visit",
+  "zh": "拜訪",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 483,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wake",
+  "zh": "醒來",
+  "grade": "4",
+  "category": "動詞",
+  "page": 40,
+  "id": 484,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "block",
+  "zh": "街區",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 485,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bottom",
+  "zh": "底部",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 486,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "business",
+  "zh": "商業",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 487,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "center",
+  "zh": "中心",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 488,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chance",
+  "zh": "機會",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 489,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "example",
+  "zh": "範例",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 490,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fact",
+  "zh": "事實",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 491,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fun",
+  "zh": "樂趣",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 492,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "garbage",
+  "zh": "垃圾",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 493,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "habit",
+  "zh": "習慣",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 494,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hobby",
+  "zh": "嗜好；興趣",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 495,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "list",
+  "zh": "列表",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 496,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mistake",
+  "zh": "錯誤",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 497,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "news",
+  "zh": "新聞",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 498,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "noise",
+  "zh": "噪音",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 499,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "package",
+  "zh": "包裹",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 500,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "problem",
+  "zh": "問題",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 501,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shape",
+  "zh": "形狀",
+  "grade": "4",
+  "category": "名詞",
+  "page": 41,
+  "id": 502,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "trouble",
+  "zh": "麻煩",
+  "grade": "4",
+  "category": "名詞",
+  "page": 42,
+  "id": 503,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "voice",
+  "zh": "聲音",
+  "grade": "4",
+  "category": "名詞",
+  "page": 42,
+  "id": 504,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "blind",
+  "zh": "盲的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 505,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "born",
+  "zh": "出生的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 506,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "delicious",
+  "zh": "美味的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 507,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "enough",
+  "zh": "足夠的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 508,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "famous",
+  "zh": "有名的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 509,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fresh",
+  "zh": "新鮮的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 510,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "honest",
+  "zh": "誠實的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 511,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "important",
+  "zh": "重要的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 512,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "interested",
+  "zh": "感興趣的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 513,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "interesting",
+  "zh": "有趣的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 514,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lucky",
+  "zh": "幸運的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 515,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "magic",
+  "zh": "有魔力的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 516,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "married",
+  "zh": "已婚的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 517,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "medium",
+  "zh": "中間的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 518,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nice",
+  "zh": "好的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 519,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "only",
+  "zh": "唯一的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 42,
+  "id": 520,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "own",
+  "zh": "自己的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 521,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "popular",
+  "zh": "受歡迎的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 522,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "several",
+  "zh": "數個的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 523,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "special",
+  "zh": "特別的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 524,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tired",
+  "zh": "疲倦的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 525,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "useful",
+  "zh": "有用的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 526,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "warm",
+  "zh": "溫暖的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 527,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wonderful",
+  "zh": "很棒的",
+  "grade": "4",
+  "category": "形容詞",
+  "page": 43,
+  "id": 528,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "never",
+  "zh": "從不",
+  "grade": "4",
+  "category": "頻率副詞",
+  "page": 43,
+  "id": 529,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "often",
+  "zh": "常常",
+  "grade": "4",
+  "category": "頻率副詞",
+  "page": 43,
+  "id": 530,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "once",
+  "zh": "一次",
+  "grade": "4",
+  "category": "頻率副詞",
+  "page": 43,
+  "id": 531,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "usually",
+  "zh": "通常",
+  "grade": "4",
+  "category": "頻率副詞",
+  "page": 43,
+  "id": 532,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "yesterday",
+  "zh": "昨天",
+  "grade": "4",
+  "category": "時間",
+  "page": 43,
+  "id": 533,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "o’clock",
+  "zh": "點鐘",
+  "grade": "4",
+  "category": "時間",
+  "page": 43,
+  "id": 534,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ever",
+  "zh": "曾經",
+  "grade": "4",
+  "category": "時間",
+  "page": 44,
+  "id": 535,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "future",
+  "zh": "未來",
+  "grade": "4",
+  "category": "時間",
+  "page": 44,
+  "id": 536,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "month",
+  "zh": "月",
+  "grade": "4",
+  "category": "時間",
+  "page": 44,
+  "id": 537,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "year",
+  "zh": "年",
+  "grade": "4",
+  "category": "時間",
+  "page": 44,
+  "id": 538,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "grass",
+  "zh": "草",
+  "grade": "4",
+  "category": "自然",
+  "page": 44,
+  "id": 539,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "plant",
+  "zh": "植物",
+  "grade": "4",
+  "category": "自然",
+  "page": 44,
+  "id": 540,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rainbow",
+  "zh": "彩虹",
+  "grade": "4",
+  "category": "自然",
+  "page": 44,
+  "id": 541,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "river",
+  "zh": "河流",
+  "grade": "4",
+  "category": "自然",
+  "page": 44,
+  "id": 542,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "America",
+  "zh": "美國",
+  "grade": "4",
+  "category": "國家、語言",
+  "page": 44,
+  "id": 543,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "American",
+  "zh": "美國人、美語；美國（人）的",
+  "grade": "4",
+  "category": "國家、語言",
+  "page": 44,
+  "id": 544,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "national",
+  "zh": "國家的",
+  "grade": "4",
+  "category": "國家、語言",
+  "page": 44,
+  "id": 545,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "world",
+  "zh": "世界",
+  "grade": "4",
+  "category": "國家、語言",
+  "page": 44,
+  "id": 546,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bakery",
+  "zh": "麵包店",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 547,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bank",
+  "zh": "銀行",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 548,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bookstore",
+  "zh": "書店",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 549,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bridge",
+  "zh": "橋",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 550,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "department store",
+  "zh": "百貨公司",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 551,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "factory",
+  "zh": "工廠",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 552,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hospital",
+  "zh": "醫院",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 553,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "library",
+  "zh": "圖書館",
+  "grade": "4",
+  "category": "地點",
+  "page": 45,
+  "id": 554,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "clerk",
+  "zh": "收銀員",
+  "grade": "4",
+  "category": "職業",
+  "page": 45,
+  "id": 555,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dentist",
+  "zh": "牙醫",
+  "grade": "4",
+  "category": "職業",
+  "page": 45,
+  "id": 556,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "farmer",
+  "zh": "農夫",
+  "grade": "4",
+  "category": "職業",
+  "page": 45,
+  "id": 557,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fisherman",
+  "zh": "漁夫",
+  "grade": "4",
+  "category": "職業",
+  "page": 45,
+  "id": 558,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mailman (mail carrier) ; postman",
+  "zh": "郵差",
+  "grade": "4",
+  "category": "職業",
+  "page": 45,
+  "id": 559,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "job",
+  "zh": "工作",
+  "grade": "4",
+  "category": "職業",
+  "page": 45,
+  "id": 560,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nurse",
+  "zh": "護士",
+  "grade": "4",
+  "category": "職業",
+  "page": 45,
+  "id": 561,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "police officer",
+  "zh": "警察；職員",
+  "grade": "4",
+  "category": "職業",
+  "page": 46,
+  "id": 562,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "singer",
+  "zh": "歌手",
+  "grade": "4",
+  "category": "職業",
+  "page": 46,
+  "id": 563,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bat",
+  "zh": "蝙蝠",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 564,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "butterfly",
+  "zh": "蝴蝶",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 565,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "frog",
+  "zh": "青蛙",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 566,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "goose",
+  "zh": "鵝",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 567,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "snake",
+  "zh": "蛇",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 568,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "spider",
+  "zh": "蜘蛛",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 569,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "turtle",
+  "zh": "烏龜",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 570,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "zebra",
+  "zh": "斑馬",
+  "grade": "4",
+  "category": "動物",
+  "page": 46,
+  "id": 571,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "knee",
+  "zh": "膝蓋",
+  "grade": "4",
+  "category": "身體部位",
+  "page": 46,
+  "id": 572,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shoulder",
+  "zh": "肩膀",
+  "grade": "4",
+  "category": "身體部位",
+  "page": 46,
+  "id": 573,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stomach",
+  "zh": "胃",
+  "grade": "4",
+  "category": "身體部位",
+  "page": 46,
+  "id": 574,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tooth",
+  "zh": "牙齒",
+  "grade": "4",
+  "category": "身體部位",
+  "page": 46,
+  "id": 575,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "aunt",
+  "zh": "姨媽；姑媽；舅媽；嬸嬸；伯母等女性長輩",
+  "grade": "4",
+  "category": "人與家庭",
+  "page": 47,
+  "id": 576,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cousin",
+  "zh": "表（堂）兄弟姊妹",
+  "grade": "4",
+  "category": "人與家庭",
+  "page": 47,
+  "id": 577,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "parent",
+  "zh": "雙親之一",
+  "grade": "4",
+  "category": "人與家庭",
+  "page": 47,
+  "id": 578,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "teenager",
+  "zh": "青少年",
+  "grade": "4",
+  "category": "人與家庭",
+  "page": 47,
+  "id": 579,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "uncle",
+  "zh": "姨丈；姑丈；舅舅；叔叔；伯父等男性長輩",
+  "grade": "4",
+  "category": "人與家庭",
+  "page": 47,
+  "id": 580,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "woman",
+  "zh": "女人",
+  "grade": "4",
+  "category": "人與家庭",
+  "page": 47,
+  "id": 581,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "spring",
+  "zh": "春天",
+  "grade": "4",
+  "category": "季節",
+  "page": 47,
+  "id": 582,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "summer",
+  "zh": "夏天",
+  "grade": "4",
+  "category": "季節",
+  "page": 47,
+  "id": 583,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "autumn",
+  "zh": "秋天",
+  "grade": "4",
+  "category": "季節",
+  "page": 47,
+  "id": 584,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fall",
+  "zh": "秋天",
+  "grade": "4",
+  "category": "季節",
+  "page": 47,
+  "id": 585,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "winter",
+  "zh": "冬天",
+  "grade": "4",
+  "category": "季節",
+  "page": 47,
+  "id": 586,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "season",
+  "zh": "季節",
+  "grade": "4",
+  "category": "季節",
+  "page": 47,
+  "id": 587,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "exercise",
+  "zh": "運動",
+  "grade": "4",
+  "category": "運動",
+  "page": 48,
+  "id": 588,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "jog",
+  "zh": "慢跑",
+  "grade": "4",
+  "category": "運動",
+  "page": 48,
+  "id": 589,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "juice",
+  "zh": "果汁",
+  "grade": "4",
+  "category": "食物",
+  "page": 48,
+  "id": 590,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "order",
+  "zh": "點餐",
+  "grade": "4",
+  "category": "食物",
+  "page": 48,
+  "id": 591,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "city",
+  "zh": "城市",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 592,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "farm",
+  "zh": "農地",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 593,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "garden",
+  "zh": "花園",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 594,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ground",
+  "zh": "地面",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 595,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "market",
+  "zh": "市場",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 596,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "place",
+  "zh": "地點",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 597,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shop",
+  "zh": "店",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 598,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "store",
+  "zh": "商店",
+  "grade": "4",
+  "category": "地點",
+  "page": 48,
+  "id": 599,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "light",
+  "zh": "燈",
+  "grade": "4",
+  "category": "家電",
+  "page": 49,
+  "id": 600,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "refrigerator",
+  "zh": "冰箱",
+  "grade": "4",
+  "category": "家電",
+  "page": 49,
+  "id": 601,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "belt",
+  "zh": "腰帶",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 602,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "glove",
+  "zh": "手套",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 603,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shirt",
+  "zh": "襯衫",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 604,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shoes",
+  "zh": "鞋",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 605,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "skirt",
+  "zh": "裙子",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 606,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "socks",
+  "zh": "襪子",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 607,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sweater",
+  "zh": "毛衣",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 608,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "T-shirt",
+  "zh": "短袖圓領運動衫",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 609,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "vest",
+  "zh": "背心",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 610,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shorts",
+  "zh": "短褲",
+  "grade": "4",
+  "category": "衣服、配件",
+  "page": 49,
+  "id": 611,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "festival",
+  "zh": "節慶",
+  "grade": "4",
+  "category": "節慶",
+  "page": 50,
+  "id": 612,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "vacation",
+  "zh": "假期",
+  "grade": "4",
+  "category": "節慶",
+  "page": 50,
+  "id": 613,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "camera",
+  "zh": "照相機",
+  "grade": "4",
+  "category": "電子產品",
+  "page": 50,
+  "id": 614,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "machine",
+  "zh": "機器",
+  "grade": "4",
+  "category": "電子產品",
+  "page": 50,
+  "id": 615,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tape",
+  "zh": "錄音帶",
+  "grade": "4",
+  "category": "電子產品",
+  "page": 50,
+  "id": 616,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "television (TV)",
+  "zh": "電視",
+  "grade": "4",
+  "category": "電子產品",
+  "page": 50,
+  "id": 617,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bottle",
+  "zh": "水壺",
+  "grade": "4",
+  "category": "學校",
+  "page": 50,
+  "id": 618,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "elementary school",
+  "zh": "國小",
+  "grade": "4",
+  "category": "學校",
+  "page": 50,
+  "id": 619,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "grade",
+  "zh": "成績、年級",
+  "grade": "4",
+  "category": "學校",
+  "page": 50,
+  "id": 620,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "history",
+  "zh": "歷史",
+  "grade": "4",
+  "category": "學校",
+  "page": 50,
+  "id": 621,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "knowledge",
+  "zh": "知識",
+  "grade": "4",
+  "category": "學校",
+  "page": 50,
+  "id": 622,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lesson",
+  "zh": "課程",
+  "grade": "4",
+  "category": "學校",
+  "page": 50,
+  "id": 623,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "question",
+  "zh": "問題",
+  "grade": "4",
+  "category": "學校",
+  "page": 51,
+  "id": 624,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seat",
+  "zh": "座位",
+  "grade": "4",
+  "category": "學校",
+  "page": 51,
+  "id": 625,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sentence",
+  "zh": "句子",
+  "grade": "4",
+  "category": "學校",
+  "page": 51,
+  "id": 626,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "spell",
+  "zh": "拼字",
+  "grade": "4",
+  "category": "學校",
+  "page": 51,
+  "id": 627,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "uniform",
+  "zh": "制服",
+  "grade": "4",
+  "category": "學校",
+  "page": 51,
+  "id": 628,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "workbook",
+  "zh": "習作",
+  "grade": "4",
+  "category": "學校",
+  "page": 51,
+  "id": 629,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bowl",
+  "zh": "碗",
+  "grade": "4",
+  "category": "餐具",
+  "page": 51,
+  "id": 630,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dish",
+  "zh": "盤子；菜餚",
+  "grade": "4",
+  "category": "餐具",
+  "page": 51,
+  "id": 631,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "health",
+  "zh": "健康",
+  "grade": "4",
+  "category": "健康",
+  "page": 51,
+  "id": 632,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "healthy",
+  "zh": "健康的",
+  "grade": "4",
+  "category": "健康",
+  "page": 51,
+  "id": 633,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "any",
+  "zh": "任何",
+  "grade": "5",
+  "category": "量詞",
+  "page": 52,
+  "id": 634,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "a lot",
+  "zh": "許多",
+  "grade": "5",
+  "category": "量詞",
+  "page": 52,
+  "id": 635,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "above",
+  "zh": "在⋯上面",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 636,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "because",
+  "zh": "因為",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 637,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "beside",
+  "zh": "在⋯旁邊",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 638,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "between",
+  "zh": "在⋯中間",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 639,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "but",
+  "zh": "但是",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 640,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "by",
+  "zh": "在⋯旁邊；藉由",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 641,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "down",
+  "zh": "下",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 642,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "from",
+  "zh": "從⋯來",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 52,
+  "id": 643,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "here",
+  "zh": "這",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 53,
+  "id": 644,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "inside",
+  "zh": "在⋯裡面",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 53,
+  "id": 645,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "or",
+  "zh": "或",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 53,
+  "id": 646,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "to",
+  "zh": "到；向",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 53,
+  "id": 647,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "up",
+  "zh": "上",
+  "grade": "5",
+  "category": "介系詞、連接詞",
+  "page": 53,
+  "id": 648,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "even",
+  "zh": "甚至",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 649,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "no",
+  "zh": "不；沒有",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 650,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "not",
+  "zh": "不",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 651,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "there",
+  "zh": "那裡",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 652,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "together",
+  "zh": "一起",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 653,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "too",
+  "zh": "也；太⋯",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 654,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "very",
+  "zh": "非常",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 655,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "yes (yeah)",
+  "zh": "是",
+  "grade": "5",
+  "category": "副詞",
+  "page": 53,
+  "id": 656,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "agree",
+  "zh": "同意",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 657,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "arrive",
+  "zh": "抵達",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 658,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ask",
+  "zh": "問",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 659,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bake",
+  "zh": "烤",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 660,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "be (am, is, are, was, were, been)",
+  "zh": "是；be動詞原型",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 661,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "become",
+  "zh": "變成",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 662,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "begin",
+  "zh": "開始",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 663,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "blow",
+  "zh": "吹",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 664,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bow",
+  "zh": "鞠躬",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 665,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "brush",
+  "zh": "刷",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 666,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "call",
+  "zh": "打電話",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 667,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "can (could)",
+  "zh": "可以",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 668,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "care",
+  "zh": "照顧；關心",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 669,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "catch",
+  "zh": "接住、捕獲、趕上",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 670,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "change",
+  "zh": "改變",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 671,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "choose",
+  "zh": "選擇",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 672,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "clap",
+  "zh": "拍手",
+  "grade": "5",
+  "category": "動詞",
+  "page": 54,
+  "id": 673,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "close",
+  "zh": "關閉",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 674,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "come",
+  "zh": "來",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 675,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cost",
+  "zh": "花費",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 676,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "count",
+  "zh": "數",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 677,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "decide",
+  "zh": "決定",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 678,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "die",
+  "zh": "死亡",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 679,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "do (does, did, done)",
+  "zh": "做；助動詞",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 680,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eat",
+  "zh": "吃",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 681,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "enjoy",
+  "zh": "享受",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 682,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "feel",
+  "zh": "感覺",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 683,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "find",
+  "zh": "找到",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 684,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "get",
+  "zh": "拿；得到",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 685,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "give",
+  "zh": "給",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 686,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hate",
+  "zh": "討厭",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 687,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hike",
+  "zh": "健行",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 688,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hop",
+  "zh": "跳",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 689,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "invite",
+  "zh": "邀請",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 690,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "let",
+  "zh": "讓",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 691,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "meet",
+  "zh": "遇見",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 692,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "move",
+  "zh": "移動",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 693,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "must",
+  "zh": "必須",
+  "grade": "5",
+  "category": "動詞",
+  "page": 55,
+  "id": 694,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pay",
+  "zh": "付錢",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 695,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "please",
+  "zh": "請",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 696,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "row",
+  "zh": "划",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 697,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sell",
+  "zh": "販賣",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 698,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "share",
+  "zh": "分享",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 699,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "start",
+  "zh": "開始",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 700,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "surf",
+  "zh": "衝浪；在網路上搜尋資料",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 701,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "try",
+  "zh": "嘗試",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 702,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wait",
+  "zh": "等待",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 703,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "welcome",
+  "zh": "歡迎",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 704,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "work",
+  "zh": "工作",
+  "grade": "5",
+  "category": "動詞",
+  "page": 56,
+  "id": 705,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "age",
+  "zh": "年齡",
+  "grade": "5",
+  "category": "名詞",
+  "page": 56,
+  "id": 706,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bell",
+  "zh": "鐘",
+  "grade": "5",
+  "category": "名詞",
+  "page": 56,
+  "id": 707,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cage",
+  "zh": "鳥籠",
+  "grade": "5",
+  "category": "名詞",
+  "page": 56,
+  "id": 708,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "camp",
+  "zh": "露營",
+  "grade": "5",
+  "category": "名詞",
+  "page": 56,
+  "id": 709,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "candle",
+  "zh": "蠟燭",
+  "grade": "5",
+  "category": "名詞",
+  "page": 56,
+  "id": 710,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "circle",
+  "zh": "圓圈",
+  "grade": "5",
+  "category": "名詞",
+  "page": 56,
+  "id": 711,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "comb",
+  "zh": "梳子",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 712,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dollar",
+  "zh": "元",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 713,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "end",
+  "zh": "結束",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 714,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "experience",
+  "zh": "經驗",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 715,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "floor",
+  "zh": "樓層",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 716,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "gas",
+  "zh": "瓦斯",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 717,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ghost",
+  "zh": "鬼",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 718,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "good-bye (goodbye, bye)",
+  "zh": "再見",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 719,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "honey",
+  "zh": "蜂蜜",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 720,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ice",
+  "zh": "冰",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 721,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "interest",
+  "zh": "興趣",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 722,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "joy",
+  "zh": "喜悅、樂趣",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 723,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lantern",
+  "zh": "燈籠",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 724,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "newspaper",
+  "zh": "報紙",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 725,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "photo",
+  "zh": "照片",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 726,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "picnic",
+  "zh": "野餐",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 727,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "plan",
+  "zh": "計畫",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 728,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "point",
+  "zh": "點；分數",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 729,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "power",
+  "zh": "力量；電源",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 730,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "price",
+  "zh": "價錢",
+  "grade": "5",
+  "category": "名詞",
+  "page": 57,
+  "id": 731,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "prize",
+  "zh": "獎品",
+  "grade": "5",
+  "category": "名詞",
+  "page": 58,
+  "id": 732,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "race",
+  "zh": "比賽；種族",
+  "grade": "5",
+  "category": "名詞",
+  "page": 58,
+  "id": 733,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "size",
+  "zh": "尺寸",
+  "grade": "5",
+  "category": "名詞",
+  "page": 58,
+  "id": 734,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "trash",
+  "zh": "垃圾",
+  "grade": "5",
+  "category": "名詞",
+  "page": 58,
+  "id": 735,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "trip",
+  "zh": "旅行",
+  "grade": "5",
+  "category": "名詞",
+  "page": 58,
+  "id": 736,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wish",
+  "zh": "祝福",
+  "grade": "5",
+  "category": "名詞",
+  "page": 58,
+  "id": 737,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "afraid",
+  "zh": "害怕的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 738,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "both",
+  "zh": "兩者（都）",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 739,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "clean",
+  "zh": "乾淨的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 740,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "clear",
+  "zh": "清澈的；晴朗的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 741,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "comfortable",
+  "zh": "舒服的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 742,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cool",
+  "zh": "酷的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 743,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dear",
+  "zh": "親愛的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 744,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "difficult",
+  "zh": "困難的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 745,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dirty",
+  "zh": "骯髒的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 746,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dry",
+  "zh": "乾的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 747,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "early",
+  "zh": "早的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 748,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "every",
+  "zh": "每一",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 58,
+  "id": 749,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "excellent",
+  "zh": "優秀的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 750,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "excited",
+  "zh": "感到興奮的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 751,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "exciting",
+  "zh": "令人興奮的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 752,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "expensive",
+  "zh": "昂貴的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 753,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "far",
+  "zh": "遠的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 754,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fast",
+  "zh": "快的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 755,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "free",
+  "zh": "自由的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 756,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "full",
+  "zh": "滿的；飽的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 757,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "giant",
+  "zh": "巨大的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 758,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "great",
+  "zh": "很棒的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 759,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "large",
+  "zh": "大的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 760,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "last",
+  "zh": "最後的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 761,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lonely",
+  "zh": "孤單的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 762,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "more",
+  "zh": "更多的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 763,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "next",
+  "zh": "緊鄰的；貼近的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 764,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "past",
+  "zh": "過去的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 765,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "polite",
+  "zh": "有禮貌的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 766,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "poor",
+  "zh": "貧窮的；可憐的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 767,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shy",
+  "zh": "害羞的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 768,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "small",
+  "zh": "小的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 769,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "smart",
+  "zh": "聰明的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 770,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "some",
+  "zh": "一些",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 59,
+  "id": 771,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "strong",
+  "zh": "強壯的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 60,
+  "id": 772,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "surprised",
+  "zh": "感到驚訝的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 60,
+  "id": 773,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "third",
+  "zh": "第三的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 60,
+  "id": 774,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "top",
+  "zh": "最高的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 60,
+  "id": 775,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "yummy",
+  "zh": "美味的",
+  "grade": "5",
+  "category": "形容詞",
+  "page": 60,
+  "id": 776,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "again",
+  "zh": "再一次",
+  "grade": "5",
+  "category": "頻率副詞",
+  "page": 60,
+  "id": 777,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "always",
+  "zh": "總是",
+  "grade": "5",
+  "category": "頻率副詞",
+  "page": 60,
+  "id": 778,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "that",
+  "zh": "那個",
+  "grade": "5",
+  "category": "指示代名詞",
+  "page": 60,
+  "id": 779,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "these",
+  "zh": "這些",
+  "grade": "5",
+  "category": "指示代名詞",
+  "page": 60,
+  "id": 780,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "this",
+  "zh": "這個",
+  "grade": "5",
+  "category": "指示代名詞",
+  "page": 60,
+  "id": 781,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "those",
+  "zh": "那些",
+  "grade": "5",
+  "category": "指示代名詞",
+  "page": 60,
+  "id": 782,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "how",
+  "zh": "如何",
+  "grade": "5",
+  "category": "疑問詞",
+  "page": 61,
+  "id": 783,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "what",
+  "zh": "什麼",
+  "grade": "5",
+  "category": "疑問詞",
+  "page": 61,
+  "id": 784,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "when",
+  "zh": "何時",
+  "grade": "5",
+  "category": "疑問詞",
+  "page": 61,
+  "id": 785,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "where",
+  "zh": "哪裡",
+  "grade": "5",
+  "category": "疑問詞",
+  "page": 61,
+  "id": 786,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "who",
+  "zh": "誰",
+  "grade": "5",
+  "category": "疑問詞",
+  "page": 61,
+  "id": 787,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "why",
+  "zh": "為什麼",
+  "grade": "5",
+  "category": "疑問詞",
+  "page": 61,
+  "id": 788,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "centimeter",
+  "zh": "公分",
+  "grade": "5",
+  "category": "單位",
+  "page": 61,
+  "id": 789,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "group",
+  "zh": "一群；一組",
+  "grade": "5",
+  "category": "單位",
+  "page": 61,
+  "id": 790,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kilogram",
+  "zh": "公斤",
+  "grade": "5",
+  "category": "單位",
+  "page": 61,
+  "id": 791,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "minute",
+  "zh": "分鐘",
+  "grade": "5",
+  "category": "單位",
+  "page": 61,
+  "id": 792,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pair",
+  "zh": "一對；一雙",
+  "grade": "5",
+  "category": "單位",
+  "page": 61,
+  "id": 793,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "today",
+  "zh": "今天",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 794,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tonight",
+  "zh": "今晚",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 795,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tomorrow",
+  "zh": "明天",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 796,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "time",
+  "zh": "時間",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 797,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "now",
+  "zh": "現在",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 798,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "after",
+  "zh": "在⋯之後",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 799,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "before",
+  "zh": "在⋯之前",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 800,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ago",
+  "zh": "以前",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 801,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "date",
+  "zh": "日期",
+  "grade": "5",
+  "category": "時間",
+  "page": 62,
+  "id": 802,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "earth",
+  "zh": "地球",
+  "grade": "5",
+  "category": "自然",
+  "page": 62,
+  "id": 803,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hill",
+  "zh": "小山丘",
+  "grade": "5",
+  "category": "自然",
+  "page": 62,
+  "id": 804,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nature",
+  "zh": "自然",
+  "grade": "5",
+  "category": "自然",
+  "page": 62,
+  "id": 805,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seed",
+  "zh": "種子",
+  "grade": "5",
+  "category": "自然",
+  "page": 62,
+  "id": 806,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "typhoon",
+  "zh": "颱風",
+  "grade": "5",
+  "category": "自然",
+  "page": 62,
+  "id": 807,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wind",
+  "zh": "風",
+  "grade": "5",
+  "category": "自然",
+  "page": 62,
+  "id": 808,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "HSR",
+  "zh": "高鐵",
+  "grade": "5",
+  "category": "交通",
+  "page": 63,
+  "id": 809,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "MRT",
+  "zh": "捷運",
+  "grade": "5",
+  "category": "交通",
+  "page": 63,
+  "id": 810,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "railway",
+  "zh": "鐵路",
+  "grade": "5",
+  "category": "交通",
+  "page": 63,
+  "id": 811,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "scooter",
+  "zh": "機車",
+  "grade": "5",
+  "category": "交通",
+  "page": 63,
+  "id": 812,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "traffic",
+  "zh": "交通",
+  "grade": "5",
+  "category": "交通",
+  "page": 63,
+  "id": 813,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "country",
+  "zh": "國家",
+  "grade": "5",
+  "category": "國家",
+  "page": 63,
+  "id": 814,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Japan",
+  "zh": "日本",
+  "grade": "5",
+  "category": "國家",
+  "page": 63,
+  "id": 815,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "apartment",
+  "zh": "公寓",
+  "grade": "5",
+  "category": "建築",
+  "page": 63,
+  "id": 816,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "castle",
+  "zh": "城堡",
+  "grade": "5",
+  "category": "建築",
+  "page": 63,
+  "id": 817,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "church",
+  "zh": "教堂",
+  "grade": "5",
+  "category": "建築",
+  "page": 63,
+  "id": 818,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "gate",
+  "zh": "大門",
+  "grade": "5",
+  "category": "建築",
+  "page": 63,
+  "id": 819,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "gym",
+  "zh": "體育館",
+  "grade": "5",
+  "category": "建築",
+  "page": 64,
+  "id": 820,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hotel",
+  "zh": "旅館",
+  "grade": "5",
+  "category": "建築",
+  "page": 64,
+  "id": 821,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "museum",
+  "zh": "博物館",
+  "grade": "5",
+  "category": "建築",
+  "page": 64,
+  "id": 822,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "station",
+  "zh": "車站",
+  "grade": "5",
+  "category": "建築",
+  "page": 64,
+  "id": 823,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "businessman",
+  "zh": "商人",
+  "grade": "5",
+  "category": "職業",
+  "page": 64,
+  "id": 824,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "driver",
+  "zh": "駕駛",
+  "grade": "5",
+  "category": "職業",
+  "page": 64,
+  "id": 825,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "engineer",
+  "zh": "工程師",
+  "grade": "5",
+  "category": "職業",
+  "page": 64,
+  "id": 826,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "waiter",
+  "zh": "男服務生",
+  "grade": "5",
+  "category": "職業",
+  "page": 64,
+  "id": 827,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "waitress",
+  "zh": "女服務生",
+  "grade": "5",
+  "category": "職業",
+  "page": 64,
+  "id": 828,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "worker",
+  "zh": "工人",
+  "grade": "5",
+  "category": "職業",
+  "page": 64,
+  "id": 829,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bug",
+  "zh": "昆蟲",
+  "grade": "5",
+  "category": "動物",
+  "page": 64,
+  "id": 830,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dragon",
+  "zh": "龍",
+  "grade": "5",
+  "category": "動物",
+  "page": 64,
+  "id": 831,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hippo",
+  "zh": "河馬",
+  "grade": "5",
+  "category": "動物",
+  "page": 64,
+  "id": 832,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kangaroo",
+  "zh": "袋鼠",
+  "grade": "5",
+  "category": "動物",
+  "page": 64,
+  "id": 833,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "koala",
+  "zh": "無尾熊",
+  "grade": "5",
+  "category": "動物",
+  "page": 65,
+  "id": 834,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ox",
+  "zh": "公牛",
+  "grade": "5",
+  "category": "動物",
+  "page": 65,
+  "id": 835,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "body",
+  "zh": "身體",
+  "grade": "5",
+  "category": "身體部位",
+  "page": 65,
+  "id": 836,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lip",
+  "zh": "嘴唇",
+  "grade": "5",
+  "category": "身體部位",
+  "page": 65,
+  "id": 837,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nail",
+  "zh": "指甲",
+  "grade": "5",
+  "category": "身體部位",
+  "page": 65,
+  "id": 838,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "throat",
+  "zh": "喉嚨",
+  "grade": "5",
+  "category": "身體部位",
+  "page": 65,
+  "id": 839,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "housewife",
+  "zh": "家庭主婦",
+  "grade": "5",
+  "category": "人與家庭",
+  "page": 65,
+  "id": 840,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "husband",
+  "zh": "丈夫",
+  "grade": "5",
+  "category": "人與家庭",
+  "page": 65,
+  "id": 841,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "prince",
+  "zh": "王子",
+  "grade": "5",
+  "category": "人與家庭",
+  "page": 65,
+  "id": 842,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "princess",
+  "zh": "公主",
+  "grade": "5",
+  "category": "人與家庭",
+  "page": 65,
+  "id": 843,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sir",
+  "zh": "先生",
+  "grade": "5",
+  "category": "人與家庭",
+  "page": 65,
+  "id": 844,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wife",
+  "zh": "太太",
+  "grade": "5",
+  "category": "人與家庭",
+  "page": 65,
+  "id": 845,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "badminton",
+  "zh": "羽球",
+  "grade": "5",
+  "category": "運動",
+  "page": 66,
+  "id": 846,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dodge ball",
+  "zh": "躲避球",
+  "grade": "5",
+  "category": "運動",
+  "page": 66,
+  "id": 847,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "soccer",
+  "zh": "足球",
+  "grade": "5",
+  "category": "運動",
+  "page": 66,
+  "id": 848,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sport (s)",
+  "zh": "運動",
+  "grade": "5",
+  "category": "運動",
+  "page": 66,
+  "id": 849,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "barbecue",
+  "zh": "烤肉",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 850,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "butter",
+  "zh": "奶油",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 851,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "coke",
+  "zh": "可樂",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 852,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dumpling",
+  "zh": "水餃",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 853,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "French fries",
+  "zh": "薯條",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 854,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "grape",
+  "zh": "葡萄",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 855,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "meal",
+  "zh": "餐點",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 856,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "peach",
+  "zh": "水蜜桃",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 857,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pear",
+  "zh": "梨子",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 858,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pumpkin",
+  "zh": "南瓜",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 859,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "salt",
+  "zh": "鹽",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 860,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "spaghetti",
+  "zh": "義大利麵",
+  "grade": "5",
+  "category": "食物",
+  "page": 66,
+  "id": 861,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "strawberry",
+  "zh": "草莓",
+  "grade": "5",
+  "category": "食物",
+  "page": 67,
+  "id": 862,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "toast",
+  "zh": "吐司",
+  "grade": "5",
+  "category": "食物",
+  "page": 67,
+  "id": 863,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tomato",
+  "zh": "番茄",
+  "grade": "5",
+  "category": "食物",
+  "page": 67,
+  "id": 864,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "watermelon",
+  "zh": "西瓜",
+  "grade": "5",
+  "category": "食物",
+  "page": 67,
+  "id": 865,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "beach",
+  "zh": "海灘",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 866,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "corner",
+  "zh": "角落",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 867,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "front",
+  "zh": "前面",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 868,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "island",
+  "zh": "島",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 869,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lake",
+  "zh": "湖",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 870,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "land",
+  "zh": "陸地",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 871,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "outside",
+  "zh": "外面",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 872,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pool",
+  "zh": "水池；撞球",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 873,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "street",
+  "zh": "街",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 874,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "town",
+  "zh": "小鎮",
+  "grade": "5",
+  "category": "地點",
+  "page": 67,
+  "id": 875,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "clock",
+  "zh": "時鐘",
+  "grade": "5",
+  "category": "家具、家飾品",
+  "page": 68,
+  "id": 876,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sofa",
+  "zh": "沙發",
+  "grade": "5",
+  "category": "家具、家飾品",
+  "page": 68,
+  "id": 877,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "clothes",
+  "zh": "衣服",
+  "grade": "5",
+  "category": "衣服、配件",
+  "page": 68,
+  "id": 878,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ring",
+  "zh": "戒指",
+  "grade": "5",
+  "category": "衣服、配件",
+  "page": 68,
+  "id": 879,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wear",
+  "zh": "穿；戴",
+  "grade": "5",
+  "category": "衣服、配件",
+  "page": 68,
+  "id": 880,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Easter",
+  "zh": "復活節",
+  "grade": "5",
+  "category": "節慶",
+  "page": 68,
+  "id": 881,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Halloween",
+  "zh": "萬聖節",
+  "grade": "5",
+  "category": "節慶",
+  "page": 68,
+  "id": 882,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "gray (grey)",
+  "zh": "灰色（的）",
+  "grade": "5",
+  "category": "顏色",
+  "page": 69,
+  "id": 883,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "purple",
+  "zh": "紫色（的）",
+  "grade": "5",
+  "category": "顏色",
+  "page": 69,
+  "id": 884,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "e-mail",
+  "zh": "電子郵件",
+  "grade": "5",
+  "category": "科技",
+  "page": 69,
+  "id": 885,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fan",
+  "zh": "電扇",
+  "grade": "5",
+  "category": "科技",
+  "page": 69,
+  "id": 886,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "Internet",
+  "zh": "網際網路",
+  "grade": "5",
+  "category": "科技",
+  "page": 69,
+  "id": 887,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "robot",
+  "zh": "機器人",
+  "grade": "5",
+  "category": "科技",
+  "page": 69,
+  "id": 888,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "video",
+  "zh": "錄影帶",
+  "grade": "5",
+  "category": "科技",
+  "page": 69,
+  "id": 889,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dictionary",
+  "zh": "字典",
+  "grade": "5",
+  "category": "學校",
+  "page": 69,
+  "id": 890,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "friend",
+  "zh": "朋友",
+  "grade": "5",
+  "category": "學校",
+  "page": 69,
+  "id": 891,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "glue",
+  "zh": "膠水",
+  "grade": "5",
+  "category": "學校",
+  "page": 69,
+  "id": 892,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "learn",
+  "zh": "學習",
+  "grade": "5",
+  "category": "學校",
+  "page": 69,
+  "id": 893,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "letter",
+  "zh": "信；字母",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 894,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "marker",
+  "zh": "白板筆；彩色筆",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 895,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "page",
+  "zh": "頁",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 896,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "quiz",
+  "zh": "小考",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 897,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "science",
+  "zh": "自然",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 898,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seesaw",
+  "zh": "翹翹板",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 899,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "subject",
+  "zh": "科目",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 900,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "word",
+  "zh": "字",
+  "grade": "5",
+  "category": "學校",
+  "page": 70,
+  "id": 901,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "drum",
+  "zh": "鼓",
+  "grade": "5",
+  "category": "樂器",
+  "page": 70,
+  "id": 902,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "flute",
+  "zh": "長笛；橫笛",
+  "grade": "5",
+  "category": "樂器",
+  "page": 70,
+  "id": 903,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "guitar",
+  "zh": "吉他",
+  "grade": "5",
+  "category": "樂器",
+  "page": 70,
+  "id": 904,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "piano",
+  "zh": "鋼琴",
+  "grade": "5",
+  "category": "樂器",
+  "page": 70,
+  "id": 905,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "recorder",
+  "zh": "直笛",
+  "grade": "5",
+  "category": "樂器",
+  "page": 70,
+  "id": 906,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "violin",
+  "zh": "小提琴",
+  "grade": "5",
+  "category": "樂器",
+  "page": 70,
+  "id": 907,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fever",
+  "zh": "發燒",
+  "grade": "5",
+  "category": "健康",
+  "page": 71,
+  "id": 908,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "headache",
+  "zh": "頭痛",
+  "grade": "5",
+  "category": "健康",
+  "page": 71,
+  "id": 909,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sick",
+  "zh": "生病",
+  "grade": "5",
+  "category": "健康",
+  "page": 71,
+  "id": 910,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sore",
+  "zh": "疼痛的",
+  "grade": "5",
+  "category": "健康",
+  "page": 71,
+  "id": 911,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "north",
+  "zh": "北",
+  "grade": "5",
+  "category": "方向",
+  "page": 71,
+  "id": 912,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "south",
+  "zh": "南",
+  "grade": "5",
+  "category": "方向",
+  "page": 71,
+  "id": 913,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "east",
+  "zh": "東",
+  "grade": "5",
+  "category": "方向",
+  "page": 71,
+  "id": 914,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "west",
+  "zh": "西",
+  "grade": "5",
+  "category": "方向",
+  "page": 71,
+  "id": 915,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "a few",
+  "zh": "一些（可數）",
+  "grade": "6",
+  "category": "量詞",
+  "page": 72,
+  "id": 916,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "a little",
+  "zh": "一些（不可數）",
+  "grade": "6",
+  "category": "量詞",
+  "page": 72,
+  "id": 917,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "little",
+  "zh": "小的；很少的",
+  "grade": "6",
+  "category": "量詞",
+  "page": 72,
+  "id": 918,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "few",
+  "zh": "少數的",
+  "grade": "6",
+  "category": "量詞",
+  "page": 72,
+  "id": 919,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "about",
+  "zh": "關於；大約",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 72,
+  "id": 920,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "across",
+  "zh": "橫過；穿越",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 72,
+  "id": 921,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "along",
+  "zh": "沿著",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 72,
+  "id": 922,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "and",
+  "zh": "和",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 72,
+  "id": 923,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "as",
+  "zh": "作為；和⋯一樣",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 72,
+  "id": 924,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "at",
+  "zh": "在",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 72,
+  "id": 925,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "below",
+  "zh": "在⋯之下",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 926,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "except",
+  "zh": "除了⋯之外",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 927,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "however",
+  "zh": "然而",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 928,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "if",
+  "zh": "如果",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 929,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "into",
+  "zh": "進入",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 930,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "of",
+  "zh": "⋯的",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 931,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "off",
+  "zh": "離開；從⋯掉下",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 932,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "over",
+  "zh": "在⋯之上",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 933,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "since",
+  "zh": "自⋯以來",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 934,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "than",
+  "zh": "比較",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 935,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "though (although)",
+  "zh": "雖然",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 936,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "whether",
+  "zh": "是否",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 937,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "with",
+  "zh": "和；跟",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 938,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "without",
+  "zh": "沒有",
+  "grade": "6",
+  "category": "介系詞、連接詞",
+  "page": 73,
+  "id": 939,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "abroad",
+  "zh": "在國外",
+  "grade": "6",
+  "category": "副詞",
+  "page": 73,
+  "id": 940,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ahead",
+  "zh": "預先；在⋯之前",
+  "grade": "6",
+  "category": "副詞",
+  "page": 73,
+  "id": 941,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "almost",
+  "zh": "幾乎",
+  "grade": "6",
+  "category": "副詞",
+  "page": 73,
+  "id": 942,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "also",
+  "zh": "也",
+  "grade": "6",
+  "category": "副詞",
+  "page": 73,
+  "id": 943,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "away",
+  "zh": "不在；離開",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 944,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "either",
+  "zh": "兩者之一",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 945,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "else",
+  "zh": "其他的",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 946,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "just",
+  "zh": "只是；剛好",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 947,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "OK",
+  "zh": "可以；沒問題",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 948,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "so",
+  "zh": "如此地",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 949,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "soon",
+  "zh": "馬上",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 950,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "still",
+  "zh": "仍然",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 951,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "then",
+  "zh": "當時；然後",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 952,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "well",
+  "zh": "很好地",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 953,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "will",
+  "zh": "將",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 954,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "yet",
+  "zh": "尚未；然而",
+  "grade": "6",
+  "category": "副詞",
+  "page": 74,
+  "id": 955,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "act",
+  "zh": "動作；演",
+  "grade": "6",
+  "category": "動詞",
+  "page": 74,
+  "id": 956,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "attack",
+  "zh": "攻擊",
+  "grade": "6",
+  "category": "動詞",
+  "page": 74,
+  "id": 957,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "belong",
+  "zh": "屬於",
+  "grade": "6",
+  "category": "動詞",
+  "page": 74,
+  "id": 958,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bite",
+  "zh": "咬",
+  "grade": "6",
+  "category": "動詞",
+  "page": 74,
+  "id": 959,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "boil",
+  "zh": "煮；沸騰",
+  "grade": "6",
+  "category": "動詞",
+  "page": 74,
+  "id": 960,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "break",
+  "zh": "打破",
+  "grade": "6",
+  "category": "動詞",
+  "page": 74,
+  "id": 961,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bring",
+  "zh": "帶",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 962,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "build",
+  "zh": "建造",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 963,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "burn",
+  "zh": "焚燒",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 964,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "carry",
+  "zh": "攜帶",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 965,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "collect",
+  "zh": "蒐集",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 966,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cover",
+  "zh": "覆蓋",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 967,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cross",
+  "zh": "越過",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 968,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "deal",
+  "zh": "處理；對待",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 969,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dig",
+  "zh": "挖",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 970,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "drop",
+  "zh": "掉落",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 971,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fail",
+  "zh": "失敗",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 972,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "feed",
+  "zh": "餵",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 973,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fight",
+  "zh": "打架",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 974,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fix",
+  "zh": "修理",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 975,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "fry",
+  "zh": "煎（deep fry 炸）",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 976,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hang",
+  "zh": "懸掛",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 977,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "hunt",
+  "zh": "打獵",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 978,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "interview",
+  "zh": "面試",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 979,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kill",
+  "zh": "",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "note": "PDF原書缺中文譯，待補",
+  "id": 980,
+  "audio": null
+ },
+ {
+  "en": "kiss",
+  "zh": "親吻",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 981,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lead",
+  "zh": "領導",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 982,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lie",
+  "zh": "說謊；躺",
+  "grade": "6",
+  "category": "動詞",
+  "page": 75,
+  "id": 983,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "live",
+  "zh": "居住",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 984,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "may (might)",
+  "zh": "可能",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 985,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "miss",
+  "zh": "想念",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 986,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mop",
+  "zh": "用拖把拖洗",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 987,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "note",
+  "zh": "筆記；注意",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 988,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pass",
+  "zh": "通過",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 989,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "paste",
+  "zh": "貼",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 990,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pray",
+  "zh": "祈禱",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 991,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "prepare",
+  "zh": "準備",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 992,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "raise",
+  "zh": "提高；舉起",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 993,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rise",
+  "zh": "起身；升起",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 994,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "roll",
+  "zh": "捲；滾",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 995,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sail",
+  "zh": "航行",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 996,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "save",
+  "zh": "拯救",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 997,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "send",
+  "zh": "送；寄發",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 998,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shake",
+  "zh": "搖動；握（手）",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 999,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shall",
+  "zh": "將；應該",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 1000,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shine",
+  "zh": "照耀",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 1001,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "should",
+  "zh": "應該",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 1002,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shout",
+  "zh": "大叫",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 1003,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "show",
+  "zh": "表演",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 1004,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "skate",
+  "zh": "溜冰",
+  "grade": "6",
+  "category": "動詞",
+  "page": 76,
+  "id": 1005,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "smoke",
+  "zh": "抽菸",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1006,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sound",
+  "zh": "聽起來",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1007,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "spend",
+  "zh": "花費",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1008,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stay",
+  "zh": "停留",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1009,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "swing",
+  "zh": "擺盪；揮動",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1010,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "talk",
+  "zh": "說話",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1011,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "teach",
+  "zh": "教",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1012,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tell",
+  "zh": "告訴",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1013,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "throw",
+  "zh": "丟",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1014,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tie",
+  "zh": "繫；打結",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1015,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "treat",
+  "zh": "對待；請客",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1016,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "trick",
+  "zh": "詭計；捉弄",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1017,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "turn",
+  "zh": "轉動；轉向",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1018,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "type",
+  "zh": "打字",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1019,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "use",
+  "zh": "使用",
+  "grade": "6",
+  "category": "動詞",
+  "page": 77,
+  "id": 1020,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "action",
+  "zh": "動作",
+  "grade": "6",
+  "category": "名詞",
+  "page": 77,
+  "id": 1021,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "band",
+  "zh": "樂團；樂隊",
+  "grade": "6",
+  "category": "名詞",
+  "page": 77,
+  "id": 1022,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "base",
+  "zh": "底部；基礎",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1023,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "basket",
+  "zh": "籃子",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1024,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bath",
+  "zh": "洗澡",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1025,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "case",
+  "zh": "案例",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1026,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chess",
+  "zh": "西洋棋",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1027,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "comic",
+  "zh": "漫畫",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1028,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dot",
+  "zh": "點",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1029,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "envelope",
+  "zh": "信封",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1030,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "heat",
+  "zh": "熱氣",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1031,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "language",
+  "zh": "語言",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1032,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "life",
+  "zh": "生活",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1033,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "line",
+  "zh": "線",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1034,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mark",
+  "zh": "標記",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1035,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mask",
+  "zh": "面具",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1036,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "matter",
+  "zh": "事情",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1037,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "meeting",
+  "zh": "會議",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1038,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mind",
+  "zh": "想法；主意",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1039,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "notice",
+  "zh": "注意",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1040,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "oil",
+  "zh": "油",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1041,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "part",
+  "zh": "部份",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1042,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "party",
+  "zh": "派對",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1043,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "picture",
+  "zh": "照片；圖片",
+  "grade": "6",
+  "category": "名詞",
+  "page": 78,
+  "id": 1044,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pin",
+  "zh": "別針",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1045,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pipe",
+  "zh": "水管",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1046,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pleasure",
+  "zh": "樂趣；榮幸",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1047,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "program",
+  "zh": "節目；方程式",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1048,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rope",
+  "zh": "繩子",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1049,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "side",
+  "zh": "邊",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1050,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sight",
+  "zh": "視力；景象",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1051,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sign",
+  "zh": "簽名",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1052,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "slide",
+  "zh": "溜滑梯",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1053,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "snowman",
+  "zh": "雪人",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1054,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "square",
+  "zh": "正方形；廣場",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1055,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stamp",
+  "zh": "印章",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1056,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "straw",
+  "zh": "稻草",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1057,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "surprise",
+  "zh": "驚喜；驚訝",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1058,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "team",
+  "zh": "隊伍",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1059,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thing",
+  "zh": "物品",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1060,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "ticket",
+  "zh": "票",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1061,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tool",
+  "zh": "工具",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1062,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "towel",
+  "zh": "毛巾",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1063,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wall",
+  "zh": "牆",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1064,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "way",
+  "zh": "路；方法",
+  "grade": "6",
+  "category": "名詞",
+  "page": 79,
+  "id": 1065,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "able",
+  "zh": "能夠的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1066,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "all",
+  "zh": "全部的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1067,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bright",
+  "zh": "明亮的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1068,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "careful",
+  "zh": "小心的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1069,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "common",
+  "zh": "平常的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1070,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "convenient",
+  "zh": "方便的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1071,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "correct",
+  "zh": "正確的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1072,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "crazy",
+  "zh": "瘋狂的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1073,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dangerous",
+  "zh": "危險的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1074,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dark",
+  "zh": "黑暗的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1075,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "dead",
+  "zh": "死亡的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1076,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "different",
+  "zh": "不同的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1077,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "friendly",
+  "zh": "友善的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1078,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "foreign",
+  "zh": "外國的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1079,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "handsome",
+  "zh": "帥的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1080,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "heavy",
+  "zh": "重的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1081,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "kind",
+  "zh": "和藹的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1082,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "later",
+  "zh": "後來的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 80,
+  "id": 1083,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "least",
+  "zh": "最少的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1084,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "less",
+  "zh": "較少的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1085,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lovely",
+  "zh": "可愛的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1086,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "low",
+  "zh": "低的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1087,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mad",
+  "zh": "發狂的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1088,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mean",
+  "zh": "兇的；吝嗇的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1089,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "middle",
+  "zh": "中間的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1090,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "modern",
+  "zh": "現代的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1091,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "most",
+  "zh": "大部分的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1092,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "near",
+  "zh": "接近的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1093,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "other",
+  "zh": "其他的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1094,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "possible",
+  "zh": "可能的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1095,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "present",
+  "zh": "現場的；出席的；在場的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1096,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pretty",
+  "zh": "漂亮的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1097,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "proud",
+  "zh": "驕傲的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1098,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "public",
+  "zh": "公開的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1099,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "real",
+  "zh": "真的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1100,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "safe",
+  "zh": "安 的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1101,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "same",
+  "zh": "相同的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1102,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "scared",
+  "zh": "害怕的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1103,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "serious",
+  "zh": "嚴肅的；認真的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1104,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sharp",
+  "zh": "尖銳的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 81,
+  "id": 1105,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "simple",
+  "zh": "簡單的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1106,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "slim",
+  "zh": "纖細的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1107,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "straight",
+  "zh": "直的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1108,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "strange",
+  "zh": "奇怪的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1109,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stupid",
+  "zh": "愚笨的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1110,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "successful",
+  "zh": "成功的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1111,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sure",
+  "zh": "確定的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1112,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "terrible",
+  "zh": "可怕的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1113,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "thick",
+  "zh": "厚的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1114,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tidy",
+  "zh": "整潔的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1115,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "total",
+  "zh": "部的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1116,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "unhappy",
+  "zh": "不高興的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1117,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "weak",
+  "zh": "衰弱的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1118,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wise",
+  "zh": "明智的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1119,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "worried",
+  "zh": "擔心的",
+  "grade": "6",
+  "category": "形容詞",
+  "page": 82,
+  "id": 1120,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "seldom",
+  "zh": "很少；不常",
+  "grade": "6",
+  "category": "頻率副詞",
+  "page": 82,
+  "id": 1121,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "twice",
+  "zh": "兩次",
+  "grade": "6",
+  "category": "頻率副詞",
+  "page": 82,
+  "id": 1122,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sometimes",
+  "zh": "有時候",
+  "grade": "6",
+  "category": "頻率副詞",
+  "page": 83,
+  "id": 1123,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "anyone (anybody)",
+  "zh": "任何人",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1124,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "another",
+  "zh": "另一個",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1125,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "anything",
+  "zh": "任何物品；任何事情",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1126,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "each",
+  "zh": "每一個",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1127,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "everyone (everybody)",
+  "zh": "每個人",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1128,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "someone (somebody)",
+  "zh": "某人",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1129,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "everything",
+  "zh": "每樣物品；每件事情",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1130,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nobody",
+  "zh": "沒有人",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1131,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "nothing",
+  "zh": "無事；沒什麼",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1132,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "something",
+  "zh": "某事",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1133,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "somewhere",
+  "zh": "某地",
+  "grade": "6",
+  "category": "代名詞",
+  "page": 83,
+  "id": 1134,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "which",
+  "zh": "哪一個",
+  "grade": "6",
+  "category": "疑問句",
+  "page": 84,
+  "id": 1135,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "whose",
+  "zh": "誰的",
+  "grade": "6",
+  "category": "疑問句",
+  "page": 84,
+  "id": 1136,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "cent",
+  "zh": "分（貨幣單位）",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1137,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "gram",
+  "zh": "公克",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1138,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "inch",
+  "zh": "英吋",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1139,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mile",
+  "zh": "英哩",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1140,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "moment",
+  "zh": "片刻",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1141,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "piece",
+  "zh": "片；件；張",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1142,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pound",
+  "zh": "磅",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1143,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "set",
+  "zh": "組；套",
+  "grade": "6",
+  "category": "單位",
+  "page": 84,
+  "id": 1144,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "half",
+  "zh": "一半",
+  "grade": "6",
+  "category": "數字",
+  "page": 84,
+  "id": 1145,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "quarter",
+  "zh": "四分之一",
+  "grade": "6",
+  "category": "數字",
+  "page": 84,
+  "id": 1146,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "eve",
+  "zh": "前夕",
+  "grade": "6",
+  "category": "時間",
+  "page": 85,
+  "id": 1147,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "a.m.",
+  "zh": "上午",
+  "grade": "6",
+  "category": "時間",
+  "page": 85,
+  "id": 1148,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "p.m.",
+  "zh": "下午",
+  "grade": "6",
+  "category": "時間",
+  "page": 85,
+  "id": 1149,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "during",
+  "zh": "在⋯之間",
+  "grade": "6",
+  "category": "時間",
+  "page": 85,
+  "id": 1150,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mud",
+  "zh": "泥巴",
+  "grade": "6",
+  "category": "自然",
+  "page": 85,
+  "id": 1151,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "planet",
+  "zh": "行星",
+  "grade": "6",
+  "category": "自然",
+  "page": 85,
+  "id": 1152,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "plant",
+  "zh": "植物",
+  "grade": "6",
+  "category": "自然",
+  "page": 85,
+  "id": 1153,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rock",
+  "zh": "石頭",
+  "grade": "6",
+  "category": "自然",
+  "page": 85,
+  "id": 1154,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rose",
+  "zh": "玫瑰",
+  "grade": "6",
+  "category": "自然",
+  "page": 85,
+  "id": 1155,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "space",
+  "zh": "宇宙",
+  "grade": "6",
+  "category": "自然",
+  "page": 85,
+  "id": 1156,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wave",
+  "zh": "海浪",
+  "grade": "6",
+  "category": "自然",
+  "page": 85,
+  "id": 1157,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "balcony",
+  "zh": "陽台",
+  "grade": "6",
+  "category": "建築",
+  "page": 86,
+  "id": 1158,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "temple",
+  "zh": "寺廟",
+  "grade": "6",
+  "category": "建築",
+  "page": 86,
+  "id": 1159,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "actor",
+  "zh": "男演員",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1160,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "actress",
+  "zh": "女演員",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1161,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "boss",
+  "zh": "老闆",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1162,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chef",
+  "zh": "主廚",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1163,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lawyer",
+  "zh": "律師",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1164,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "player",
+  "zh": "選手",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1165,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "reporter",
+  "zh": "記者",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1166,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "salesman",
+  "zh": "售貨員",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1167,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "secretary",
+  "zh": "秘書",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1168,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shopkeeper",
+  "zh": "店主；老闆",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1169,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "soldier",
+  "zh": "士兵",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1170,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "writer",
+  "zh": "作家",
+  "grade": "6",
+  "category": "職業",
+  "page": 86,
+  "id": 1171,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "insect",
+  "zh": "昆蟲",
+  "grade": "6",
+  "category": "動物",
+  "page": 87,
+  "id": 1172,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "puppy",
+  "zh": "小狗",
+  "grade": "6",
+  "category": "動物",
+  "page": 87,
+  "id": 1173,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "rat",
+  "zh": "老鼠",
+  "grade": "6",
+  "category": "動物",
+  "page": 87,
+  "id": 1174,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "shark",
+  "zh": "鯊魚",
+  "grade": "6",
+  "category": "動物",
+  "page": 87,
+  "id": 1175,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tail",
+  "zh": "尾巴",
+  "grade": "6",
+  "category": "動物",
+  "page": 87,
+  "id": 1176,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "turkey",
+  "zh": "火雞",
+  "grade": "6",
+  "category": "動物",
+  "page": 87,
+  "id": 1177,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "whale",
+  "zh": "鯨魚",
+  "grade": "6",
+  "category": "動物",
+  "page": 87,
+  "id": 1178,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "foreigner",
+  "zh": "外國人",
+  "grade": "6",
+  "category": "人與家庭",
+  "page": 87,
+  "id": 1179,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "guy",
+  "zh": "傢伙；人",
+  "grade": "6",
+  "category": "人與家庭",
+  "page": 87,
+  "id": 1180,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "leader",
+  "zh": "領導者",
+  "grade": "6",
+  "category": "人與家庭",
+  "page": 87,
+  "id": 1181,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "neighbor",
+  "zh": "鄰居",
+  "grade": "6",
+  "category": "人與家庭",
+  "page": 87,
+  "id": 1182,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stranger",
+  "zh": "陌生人",
+  "grade": "6",
+  "category": "人與家庭",
+  "page": 87,
+  "id": 1183,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "roller skate (roller blade)",
+  "zh": "溜冰",
+  "grade": "6",
+  "category": "運動",
+  "page": 88,
+  "id": 1184,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "frisbee",
+  "zh": "飛盤",
+  "grade": "6",
+  "category": "運動",
+  "page": 88,
+  "id": 1185,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bean",
+  "zh": "豆子",
+  "grade": "6",
+  "category": "食物",
+  "page": 88,
+  "id": 1186,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "bun",
+  "zh": "小圓麵包",
+  "grade": "6",
+  "category": "食物",
+  "page": 88,
+  "id": 1187,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "guava",
+  "zh": "芭樂",
+  "grade": "6",
+  "category": "食物",
+  "page": 88,
+  "id": 1188,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "lettuce",
+  "zh": "萵苣",
+  "grade": "6",
+  "category": "食物",
+  "page": 88,
+  "id": 1189,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "papaya",
+  "zh": "木瓜",
+  "grade": "6",
+  "category": "食物",
+  "page": 88,
+  "id": 1190,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "steak",
+  "zh": "牛排",
+  "grade": "6",
+  "category": "食物",
+  "page": 88,
+  "id": 1191,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pond",
+  "zh": "池塘",
+  "grade": "6",
+  "category": "地點",
+  "page": 88,
+  "id": 1192,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sidewalk",
+  "zh": "人行道",
+  "grade": "6",
+  "category": "地點",
+  "page": 88,
+  "id": 1193,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "stair",
+  "zh": "樓梯",
+  "grade": "6",
+  "category": "地點",
+  "page": 89,
+  "id": 1194,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "yard",
+  "zh": "庭院",
+  "grade": "6",
+  "category": "地點",
+  "page": 89,
+  "id": 1195,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "blanket",
+  "zh": "毛毯；毯子",
+  "grade": "6",
+  "category": "家具、家飾品",
+  "page": 89,
+  "id": 1196,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "mat",
+  "zh": "地毯",
+  "grade": "6",
+  "category": "家具、家飾品",
+  "page": 89,
+  "id": 1197,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "sink",
+  "zh": "洗臉盆",
+  "grade": "6",
+  "category": "家具、家飾品",
+  "page": 89,
+  "id": 1198,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "tub",
+  "zh": "浴缸",
+  "grade": "6",
+  "category": "家具、家飾品",
+  "page": 89,
+  "id": 1199,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pocket",
+  "zh": "口袋",
+  "grade": "6",
+  "category": "衣服、配件",
+  "page": 89,
+  "id": 1200,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "wallet",
+  "zh": "錢包",
+  "grade": "6",
+  "category": "衣服、配件",
+  "page": 89,
+  "id": 1201,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "recorder",
+  "zh": "錄音機；錄影機",
+  "grade": "6",
+  "category": "科技",
+  "page": 89,
+  "id": 1202,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "monitor",
+  "zh": "螢幕",
+  "grade": "6",
+  "category": "科技",
+  "page": 89,
+  "id": 1203,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "club",
+  "zh": "社團",
+  "grade": "6",
+  "category": "學校",
+  "page": 90,
+  "id": 1204,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "course",
+  "zh": "課程",
+  "grade": "6",
+  "category": "學校",
+  "page": 90,
+  "id": 1205,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "junior high school",
+  "zh": "國中",
+  "grade": "6",
+  "category": "學校",
+  "page": 90,
+  "id": 1206,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "senior high school",
+  "zh": "高中",
+  "grade": "6",
+  "category": "學校",
+  "page": 90,
+  "id": 1207,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "chopsticks",
+  "zh": "筷子",
+  "grade": "6",
+  "category": "餐具",
+  "page": 90,
+  "id": 1208,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "glass",
+  "zh": "玻璃杯",
+  "grade": "6",
+  "category": "餐具",
+  "page": 90,
+  "id": 1209,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "plate",
+  "zh": "盤子",
+  "grade": "6",
+  "category": "餐具",
+  "page": 90,
+  "id": 1210,
+  "audio": null,
+  "note": null
+ },
+ {
+  "en": "pot",
+  "zh": "鍋子",
+  "grade": "6",
+  "category": "餐具",
+  "page": 90,
+  "id": 1211,
+  "audio": null,
+  "note": null
+ }
+]
