@@ -17,7 +17,7 @@ function show(id) {
   const r=current;
   history.replaceState(null,'','#'+id);
   el('word').textContent=r.en+'　'+r.zh;
-  el('info').textContent=r.grade+' 年級 · '+r.category+' · ID '+r.id+' · '+labels[r.status];
+  el('info').textContent=(r.grade===1?'低年級（一、二年級）':r.grade+' 年級')+' · '+r.category+' · ID '+r.id+' · '+labels[r.status];
   el('evidence').textContent=r.evidence || '尚無可採用的辨識結果';
   options(el('source'), [['','選擇錄音'], ...data.sources.filter(n=>Math.floor(n/100)===r.grade).map(n=>[n,n])]);
   el('source').value=r.source ?? '';

@@ -4,53 +4,53 @@
 
 | 年級 | ID | 英文 | 中文 | 原音 |
 | --- | --- | --- | --- | --- |
-| 低年級 | 168 | bear | 熊 | [播放](site/audio/0168-bear.mp3) |
-| 低年級 | 205 | grandmother (grandma) | 祖母；外祖母 | [播放](site/audio/0205-grandmother-grandma.mp3) |
-| 低年級 | 293 | math (mathematics) | 數學（課） | [播放](site/audio/0293-math-mathematics.mp3) |
-| 低年級 | 189 | ear | 耳朵 | [播放](site/audio/0189-ear.mp3) |
-| 低年級 | 246 | salad | 沙拉 | [播放](site/audio/0246-salad.mp3) |
-| 低年級 | 225 | baseball | 棒球 | [播放](site/audio/0225-baseball.mp3) |
-| 低年級 | 206 | grandfather (grandpa) | 祖父；外祖父 | [播放](site/audio/0206-grandfather-grandpa.mp3) |
-| 低年級 | 244 | pork | 豬肉 | [播放](site/audio/0244-pork.mp3) |
-| 低年級 | 296 | school | 學校 | [播放](site/audio/0296-school.mp3) |
-| 低年級 | 227 | tennis | 網球 | [播放](site/audio/0227-tennis.mp3) |
-| 三年級 | 352 | it (its, itself) | 牠；它 | [播放](site/audio/0352-it-its-itself.mp3) |
-| 三年級 | 386 | supermarket | 超市 | [播放](site/audio/0386-supermarket.mp3) |
-| 三年級 | 410 | pie | 派 | [播放](site/audio/0410-pie.mp3) |
-| 三年級 | 343 | true | 真的 | [播放](site/audio/0343-true.mp3) |
-| 三年級 | 311 | copy | 拷貝；抄襲 | [播放](site/audio/0311-copy.mp3) |
-| 三年級 | 413 | dining room | 餐廳 | [播放](site/audio/0413-dining-room.mp3) |
-| 三年級 | 407 | hot dog | 熱狗 | [播放](site/audio/0407-hot-dog.mp3) |
-| 三年級 | 375 | bicycle | 腳踏車 | [播放](site/audio/0375-bicycle.mp3) |
-| 三年級 | 385 | restaurant | 餐廳 | [播放](site/audio/0385-restaurant.mp3) |
-| 三年級 | 308 | under | 在⋯下面 | [播放](site/audio/0308-under.mp3) |
-| 四年級 | 456 | check | 檢查；打勾 | [播放](site/audio/reviewed/0456-403-14030-14480.mp3) |
-| 四年級 | 586 | winter | 冬天 | [播放](site/audio/reviewed/0586-415-11400-12070.mp3) |
-| 四年級 | 476 | practice | 練習 | [播放](site/audio/reviewed/0476-403-62650-63620.mp3) |
-| 四年級 | 628 | uniform | 制服 | [播放](site/audio/reviewed/0628-423-28950-30100.mp3) |
-| 四年級 | 570 | turtle | 烏龜 | [播放](site/audio/reviewed/0570-412-17880-18780.mp3) |
-| 四年級 | 633 | healthy | 健康的 | [播放](site/audio/reviewed/0633-425-3990-4890.mp3) |
-| 四年級 | 525 | tired | 疲倦的 | [播放](site/audio/reviewed/0525-405-52550-53870.mp3) |
-| 四年級 | 453 | believe | 相信 | [播放](site/audio/reviewed/0453-403-4230-5250.mp3) |
-| 四年級 | 549 | bookstore | 書店 | [播放](site/audio/reviewed/0549-410-7090-7910.mp3) |
-| 四年級 | 481 | touch | 觸碰 | [播放](site/audio/reviewed/0481-403-75290-76030.mp3) |
-| 五年級 | 658 | arrive | 抵達 | [播放](site/audio/reviewed/0658-504-3800-5520.mp3) |
-| 五年級 | 773 | surprised | 感到驚訝的 | [播放](site/audio/reviewed/0773-506-131490-132830.mp3) |
-| 五年級 | 803 | earth | 地球 | [播放](site/audio/reviewed/0803-512-1820-3220.mp3) |
-| 五年級 | 659 | ask | 問 | [播放](site/audio/reviewed/0659-504-7170-8060.mp3) |
-| 五年級 | 745 | difficult | 困難的 | [播放](site/audio/reviewed/0745-506-28290-29090.mp3) |
-| 五年級 | 858 | pear | 梨子 | [播放](site/audio/reviewed/0858-521-26290-27000.mp3) |
-| 五年級 | 688 | hike | 健行 | [播放](site/audio/reviewed/0688-504-119930-121140.mp3) |
-| 五年級 | 822 | museum | 博物館 | [播放](site/audio/reviewed/0822-515-21420-22320.mp3) |
-| 五年級 | 753 | expensive | 昂貴的 | [播放](site/audio/reviewed/0753-506-57220-58370.mp3) |
-| 五年級 | 661 | be (am, is, are, was, were, been) | 是；be動詞原型 | [播放](site/audio/reviewed/0661-504-13160-14020.mp3) |
-| 六年級 | 925 | at | 在 | [播放](site/audio/reviewed/0925-602-27370-28190.mp3) |
-| 六年級 | 965 | carry | 攜帶 | [播放](site/audio/reviewed/0965-604-37050-38260.mp3) |
-| 六年級 | 1062 | tool | 工具 | [播放](site/audio/reviewed/1062-605-165230-166950.mp3) |
-| 六年級 | 1098 | proud | 驕傲的 | [播放](site/audio/reviewed/1098-606-134210-135170.mp3) |
-| 六年級 | 1145 | half | 一半 | [播放](site/audio/reviewed/1145-611-2050-3170.mp3) |
-| 六年級 | 1120 | worried | 擔心的 | [播放](site/audio/reviewed/1120-606-222250-223090.mp3) |
-| 六年級 | 960 | boil | 煮；沸騰 | [播放](site/audio/reviewed/0960-604-18580-19320.mp3) |
-| 六年級 | 1055 | square | 正方形；廣場 | [播放](site/audio/reviewed/1055-605-135900-136990.mp3) |
-| 六年級 | 1018 | turn | 轉動；轉向 | [播放](site/audio/reviewed/1018-604-257450-258070.mp3) |
-| 六年級 | 958 | belong | 屬於 | [播放](site/audio/reviewed/0958-604-10050-11220.mp3) |
+| 低年級 | 182 | pet | 寵物 | [播放](site/audio/reviewed/0182-114-57350-57770.mp3) |
+| 低年級 | 94 | hour | 小時 | [播放](site/audio/reviewed/0094-105-2860-3740.mp3) |
+| 低年級 | 23 | push | 推 | [播放](site/audio/reviewed/0023-102-93160-94950.mp3) |
+| 低年級 | 5 | cry | 哭泣 | [播放](site/audio/reviewed/0005-102-11800-12690.mp3) |
+| 低年級 | 81 | quick | 快的 | [播放](site/audio/reviewed/0081-104-108980-111230.mp3) |
+| 低年級 | 61 | cold | 冷的 | [播放](site/audio/reviewed/0061-104-20290-21210.mp3) |
+| 低年級 | 186 | tiger | 老虎 | [播放](site/audio/reviewed/0186-114-70060-71890.mp3) |
+| 低年級 | 238 | lemon | 檸檬 | [播放](site/audio/reviewed/0238-119-39870-40720.mp3) |
+| 低年級 | 278 | pink | 粉紅色（的） | [播放](site/audio/reviewed/0278-124-23720-24450.mp3) |
+| 低年級 | 233 | dinner | 晚餐 | [播放](site/audio/reviewed/0233-119-19650-21480.mp3) |
+| 三年級 | 406 | hamburger | 漢堡 | [播放](site/audio/reviewed/0406-317-18710-19680.mp3) |
+| 三年級 | 386 | supermarket | 超市 | [播放](site/audio/reviewed/0386-313-15480-16630.mp3) |
+| 三年級 | 334 | boring | 乏味的 | [播放](site/audio/reviewed/0334-304-9250-10130.mp3) |
+| 三年級 | 384 | post office | 郵局 | [播放](site/audio/reviewed/0384-313-9480-10970.mp3) |
+| 三年級 | 380 | the USA | 美國 | [播放](site/audio/reviewed/0380-312-4580-5980.mp3) |
+| 三年級 | 373 | tree | 樹木 | [播放](site/audio/reviewed/0373-310-7200-7900.mp3) |
+| 三年級 | 329 | post card | 明信片 | [播放](site/audio/reviewed/0329-303-21880-22940.mp3) |
+| 三年級 | 432 | rule | 規則；統治 | [播放](site/audio/reviewed/0432-322-15430-16050.mp3) |
+| 三年級 | 433 | test | 考試 | [播放](site/audio/reviewed/0433-322-18980-19570.mp3) |
+| 三年級 | 326 | key | 鑰匙 | [播放](site/audio/reviewed/0326-303-13220-13880.mp3) |
+| 四年級 | 568 | snake | 蛇 | [播放](site/audio/reviewed/0568-412-12690-13840.mp3) |
+| 四年級 | 563 | singer | 歌手 | [播放](site/audio/reviewed/0563-411-28530-29220.mp3) |
+| 四年級 | 589 | jog | 慢跑 | [播放](site/audio/reviewed/0589-416-5100-5650.mp3) |
+| 四年級 | 449 | perhaps | 或許 | [播放](site/audio/reviewed/0449-402-14330-15860.mp3) |
+| 四年級 | 579 | teenager | 青少年 | [播放](site/audio/reviewed/0579-414-18300-19400.mp3) |
+| 四年級 | 480 | taste | 嚐起來 | [播放](site/audio/reviewed/0480-403-72970-73820.mp3) |
+| 四年級 | 489 | chance | 機會 | [播放](site/audio/reviewed/0489-404-11700-12560.mp3) |
+| 四年級 | 572 | knee | 膝蓋 | [播放](site/audio/reviewed/0572-413-2200-3360.mp3) |
+| 四年級 | 582 | spring | 春天 | [播放](site/audio/reviewed/0582-415-1930-2730.mp3) |
+| 四年級 | 541 | rainbow | 彩虹 | [播放](site/audio/reviewed/0541-408-6430-7280.mp3) |
+| 五年級 | 776 | yummy | 美味的 | [播放](site/audio/reviewed/0776-506-140650-142420.mp3) |
+| 五年級 | 687 | hate | 討厭 | [播放](site/audio/reviewed/0687-504-115780-117290.mp3) |
+| 五年級 | 788 | why | 為什麼 | [播放](site/audio/reviewed/0788-509-15490-16710.mp3) |
+| 五年級 | 812 | scooter | 機車 | [播放](site/audio/reviewed/0812-513-11840-12950.mp3) |
+| 五年級 | 741 | clear | 清澈的；晴朗的 | [播放](site/audio/reviewed/0741-506-12960-13650.mp3) |
+| 五年級 | 723 | joy | 喜悅、樂趣 | [播放](site/audio/reviewed/0723-505-55610-57810.mp3) |
+| 五年級 | 763 | more | 更多的 | [播放](site/audio/reviewed/0763-506-93640-94430.mp3) |
+| 五年級 | 798 | now | 現在 | [播放](site/audio/reviewed/0798-511-13030-13920.mp3) |
+| 五年級 | 683 | feel | 感覺 | [播放](site/audio/reviewed/0683-504-102340-103660.mp3) |
+| 五年級 | 833 | kangaroo | 袋鼠 | [播放](site/audio/reviewed/0833-517-10290-11390.mp3) |
+| 六年級 | 1081 | heavy | 重的 | [播放](site/audio/reviewed/1081-606-61520-63960.mp3) |
+| 六年級 | 1037 | matter | 事情 | [播放](site/audio/reviewed/1037-605-61120-61940.mp3) |
+| 六年級 | 1129 | someone (somebody) | 某人 | [播放](site/audio/reviewed/1129-608-26730-27500.mp3) |
+| 六年級 | 918 | little | 小的；很少的 | [播放](site/audio/reviewed/0918-601-11110-11920.mp3) |
+| 六年級 | 1180 | guy | 傢伙；人 | [播放](site/audio/reviewed/1180-617-7170-8650.mp3) |
+| 六年級 | 1048 | program | 節目；方程式 | [播放](site/audio/reviewed/1048-605-105790-107420.mp3) |
+| 六年級 | 1106 | simple | 簡單的 | [播放](site/audio/reviewed/1106-606-165200-167520.mp3) |
+| 六年級 | 1094 | other | 其他的 | [播放](site/audio/reviewed/1094-606-113860-115820.mp3) |
+| 六年級 | 1072 | correct | 正確的 | [播放](site/audio/reviewed/1072-606-26380-27160.mp3) |
+| 六年級 | 995 | roll | 捲；滾 | [播放](site/audio/reviewed/0995-604-159070-160710.mp3) |

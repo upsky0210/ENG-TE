@@ -39,7 +39,7 @@ def main():
     words = json.loads(WORDS.read_bytes())
     row = next((r for r in index["rows"] if r["id"] == args.id), None)
     if not row:
-        parser.error("這個 ID 不在四至六年級複核清單。")
+        parser.error("這個 ID 不在發音複核清單。")
     word = next(w for w in words if w["id"] == args.id)
     if args.withdraw:
         if any(value is not None for value in (args.source, args.start, args.end)):

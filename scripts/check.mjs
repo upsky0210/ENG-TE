@@ -30,10 +30,9 @@ for (const word of source) {
 }
 
 const audioReview = await json(new URL('audio-review/entries.json', site));
-const reviewedGrades = source.filter(word => Number(word.grade) >= 4);
-assert.equal(audioReview.rows.length, reviewedGrades.length);
+assert.equal(audioReview.rows.length, source.length);
 const reviewById = new Map(audioReview.rows.map(row => [row.id, row]));
-for (const word of reviewedGrades) {
+for (const word of source) {
   const row = reviewById.get(word.id);
   assert.ok(row && row.en === word.en && row.grade === Number(word.grade));
   assert.ok(['auto', 'manual', 'pending'].includes(row.status));
@@ -42,7 +41,10 @@ for (const word of reviewedGrades) {
   for (const path of [row.old, row.clip].filter(Boolean)) {
     assert.ok((await lstat(new URL(path, site))).size > 0, path);
   }
-  if (row.source) assert.ok(audioReview.sources.includes(row.source));
+  if (row.source) {
+    assert.ok(audioReview.sources.includes(row.source));
+    assert.equal(Math.floor(row.source / 100), row.grade, `詞條 ${row.id} 的錄音不在同一年級`);
+  }
 }
 for (const number of audioReview.sources) {
   assert.ok((await lstat(new URL(`audio-review/sources/${number}.m4a`, site))).size > 0);

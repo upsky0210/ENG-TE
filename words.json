@@ -6,7 +6,7 @@
   "category": "量詞",
   "page": 7,
   "id": 1,
-  "audio": "audio/0001-many.mp3",
+  "audio": "audio/reviewed/0001-101-3740-4610.mp3",
   "note": null
  },
  {
@@ -16,7 +16,7 @@
   "category": "量詞",
   "page": 7,
   "id": 2,
-  "audio": null,
+  "audio": "audio/reviewed/0002-101-8250-8710.mp3",
   "note": null
  },
  {
@@ -26,7 +26,7 @@
   "category": "動詞",
   "page": 7,
   "id": 3,
-  "audio": "audio/0003-buy.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -36,7 +36,7 @@
   "category": "動詞",
   "page": 7,
   "id": 4,
-  "audio": "audio/0004-climb.mp3",
+  "audio": "audio/reviewed/0004-102-7450-8470.mp3",
   "note": null
  },
  {
@@ -46,7 +46,7 @@
   "category": "動詞",
   "page": 7,
   "id": 5,
-  "audio": "audio/0005-cry.mp3",
+  "audio": "audio/reviewed/0005-102-11800-12690.mp3",
   "note": null
  },
  {
@@ -56,7 +56,7 @@
   "category": "動詞",
   "page": 7,
   "id": 6,
-  "audio": "audio/0006-dance.mp3",
+  "audio": "audio/reviewed/0006-102-16520-17130.mp3",
   "note": null
  },
  {
@@ -66,7 +66,7 @@
   "category": "動詞",
   "page": 7,
   "id": 7,
-  "audio": "audio/0007-draw.mp3",
+  "audio": "audio/reviewed/0007-102-20530-21550.mp3",
   "note": null
  },
  {
@@ -76,7 +76,7 @@
   "category": "動詞",
   "page": 7,
   "id": 8,
-  "audio": "audio/0008-drink.mp3",
+  "audio": "audio/reviewed/0008-102-24950-25570.mp3",
   "note": null
  },
  {
@@ -86,7 +86,7 @@
   "category": "動詞",
   "page": 7,
   "id": 9,
-  "audio": "audio/0009-finish.mp3",
+  "audio": "audio/reviewed/0009-102-29630-30620.mp3",
   "note": null
  },
  {
@@ -96,7 +96,7 @@
   "category": "動詞",
   "page": 7,
   "id": 10,
-  "audio": "audio/0010-fly.mp3",
+  "audio": "audio/reviewed/0010-102-32720-34750.mp3",
   "note": null
  },
  {
@@ -106,7 +106,7 @@
   "category": "動詞",
   "page": 8,
   "id": 11,
-  "audio": "audio/0011-go.mp3",
+  "audio": "audio/reviewed/0011-102-37090-39650.mp3",
   "note": null
  },
  {
@@ -116,7 +116,7 @@
   "category": "動詞",
   "page": 8,
   "id": 12,
-  "audio": "audio/0012-have-has.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -126,7 +126,7 @@
   "category": "動詞",
   "page": 8,
   "id": 13,
-  "audio": "audio/0013-hear.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -136,7 +136,7 @@
   "category": "動詞",
   "page": 8,
   "id": 14,
-  "audio": "audio/0014-help.mp3",
+  "audio": "audio/reviewed/0014-102-54500-55220.mp3",
   "note": null
  },
  {
@@ -146,7 +146,7 @@
   "category": "動詞",
   "page": 8,
   "id": 15,
-  "audio": "audio/0015-jump.mp3",
+  "audio": "audio/reviewed/0015-102-58720-59150.mp3",
   "note": null
  },
  {
@@ -156,7 +156,7 @@
   "category": "動詞",
   "page": 8,
   "id": 16,
-  "audio": "audio/0016-like.mp3",
+  "audio": "audio/reviewed/0016-102-62720-63250.mp3",
   "note": null
  },
  {
@@ -166,7 +166,7 @@
   "category": "動詞",
   "page": 8,
   "id": 17,
-  "audio": "audio/0017-listen.mp3",
+  "audio": "audio/reviewed/0017-102-65950-66990.mp3",
   "note": null
  },
  {
@@ -176,7 +176,7 @@
   "category": "動詞",
   "page": 8,
   "id": 18,
-  "audio": "audio/0018-look.mp3",
+  "audio": "audio/reviewed/0018-102-69750-70550.mp3",
   "note": null
  },
  {
@@ -186,7 +186,7 @@
   "category": "動詞",
   "page": 8,
   "id": 19,
-  "audio": "audio/0019-love.mp3",
+  "audio": "audio/reviewed/0019-102-75300-76190.mp3",
   "note": null
  },
  {
@@ -196,7 +196,7 @@
   "category": "動詞",
   "page": 8,
   "id": 20,
-  "audio": "audio/0020-make.mp3",
+  "audio": "audio/reviewed/0020-102-81070-81800.mp3",
   "note": null
  },
  {
@@ -206,7 +206,7 @@
   "category": "動詞",
   "page": 8,
   "id": 21,
-  "audio": "audio/0021-open.mp3",
+  "audio": "audio/reviewed/0021-102-86640-87600.mp3",
   "note": null
  },
  {
@@ -226,7 +226,7 @@
   "category": "動詞",
   "page": 8,
   "id": 23,
-  "audio": "audio/0023-push.mp3",
+  "audio": "audio/reviewed/0023-102-93160-94950.mp3",
   "note": null
  },
  {
@@ -236,7 +236,7 @@
   "category": "動詞",
   "page": 8,
   "id": 24,
-  "audio": "audio/0024-put.mp3",
+  "audio": "audio/reviewed/0024-102-97530-99000.mp3",
   "note": null
  },
  {
@@ -246,7 +246,7 @@
   "category": "動詞",
   "page": 8,
   "id": 25,
-  "audio": "audio/0025-read.mp3",
+  "audio": "audio/reviewed/0025-102-101180-103110.mp3",
   "note": null
  },
  {
@@ -256,7 +256,7 @@
   "category": "動詞",
   "page": 8,
   "id": 26,
-  "audio": "audio/0026-repeat.mp3",
+  "audio": "audio/reviewed/0026-102-106970-108050.mp3",
   "note": null
  },
  {
@@ -266,7 +266,7 @@
   "category": "動詞",
   "page": 8,
   "id": 27,
-  "audio": "audio/0027-ride.mp3",
+  "audio": "audio/reviewed/0027-102-109380-112540.mp3",
   "note": null
  },
  {
@@ -276,7 +276,7 @@
   "category": "動詞",
   "page": 8,
   "id": 28,
-  "audio": "audio/0028-run.mp3",
+  "audio": "audio/reviewed/0028-102-116110-117020.mp3",
   "note": null
  },
  {
@@ -286,7 +286,7 @@
   "category": "動詞",
   "page": 8,
   "id": 29,
-  "audio": "audio/0029-say.mp3",
+  "audio": "audio/reviewed/0029-102-120180-121790.mp3",
   "note": null
  },
  {
@@ -296,7 +296,7 @@
   "category": "動詞",
   "page": 8,
   "id": 30,
-  "audio": "audio/0030-see.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -306,7 +306,7 @@
   "category": "動詞",
   "page": 8,
   "id": 31,
-  "audio": "audio/0031-sing.mp3",
+  "audio": "audio/reviewed/0031-102-128850-130890.mp3",
   "note": null
  },
  {
@@ -316,7 +316,7 @@
   "category": "動詞",
   "page": 8,
   "id": 32,
-  "audio": "audio/0032-sit.mp3",
+  "audio": "audio/reviewed/0032-102-133700-135240.mp3",
   "note": null
  },
  {
@@ -326,7 +326,7 @@
   "category": "動詞",
   "page": 9,
   "id": 33,
-  "audio": "audio/0033-sleep.mp3",
+  "audio": "audio/reviewed/0033-102-138710-140130.mp3",
   "note": null
  },
  {
@@ -336,7 +336,7 @@
   "category": "動詞",
   "page": 9,
   "id": 34,
-  "audio": "audio/0034-smile.mp3",
+  "audio": "audio/reviewed/0034-102-143140-144110.mp3",
   "note": null
  },
  {
@@ -346,7 +346,7 @@
   "category": "動詞",
   "page": 9,
   "id": 35,
-  "audio": "audio/0035-speak.mp3",
+  "audio": "audio/reviewed/0035-102-145740-149070.mp3",
   "note": null
  },
  {
@@ -356,7 +356,7 @@
   "category": "動詞",
   "page": 9,
   "id": 36,
-  "audio": "audio/0036-stand.mp3",
+  "audio": "audio/reviewed/0036-102-150480-152930.mp3",
   "note": null
  },
  {
@@ -366,7 +366,7 @@
   "category": "動詞",
   "page": 9,
   "id": 37,
-  "audio": "audio/0037-stop.mp3",
+  "audio": "audio/reviewed/0037-102-154540-157090.mp3",
   "note": null
  },
  {
@@ -376,7 +376,7 @@
   "category": "動詞",
   "page": 9,
   "id": 38,
-  "audio": "audio/0038-swim.mp3",
+  "audio": "audio/reviewed/0038-102-158980-161490.mp3",
   "note": null
  },
  {
@@ -386,7 +386,7 @@
   "category": "動詞",
   "page": 9,
   "id": 39,
-  "audio": "audio/0039-take.mp3",
+  "audio": "audio/reviewed/0039-102-163120-165310.mp3",
   "note": null
  },
  {
@@ -396,7 +396,7 @@
   "category": "動詞",
   "page": 9,
   "id": 40,
-  "audio": "audio/0040-thank.mp3",
+  "audio": "audio/reviewed/0040-102-169770-170540.mp3",
   "note": null
  },
  {
@@ -406,7 +406,7 @@
   "category": "動詞",
   "page": 9,
   "id": 41,
-  "audio": "audio/0041-think.mp3",
+  "audio": "audio/reviewed/0041-102-173790-174330.mp3",
   "note": null
  },
  {
@@ -416,7 +416,7 @@
   "category": "動詞",
   "page": 9,
   "id": 42,
-  "audio": "audio/0042-want.mp3",
+  "audio": "audio/reviewed/0042-102-175770-178650.mp3",
   "note": null
  },
  {
@@ -426,7 +426,7 @@
   "category": "動詞",
   "page": 9,
   "id": 43,
-  "audio": "audio/0043-wash.mp3",
+  "audio": "audio/reviewed/0043-102-180190-182770.mp3",
   "note": null
  },
  {
@@ -436,7 +436,7 @@
   "category": "動詞",
   "page": 9,
   "id": 44,
-  "audio": "audio/0044-write.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -446,7 +446,7 @@
   "category": "名詞",
   "page": 9,
   "id": 45,
-  "audio": "audio/0045-box.mp3",
+  "audio": "audio/reviewed/0045-103-2430-4480.mp3",
   "note": null
  },
  {
@@ -456,7 +456,7 @@
   "category": "名詞",
   "page": 9,
   "id": 46,
-  "audio": "audio/0046-card.mp3",
+  "audio": "audio/reviewed/0046-103-7000-8060.mp3",
   "note": null
  },
  {
@@ -466,7 +466,7 @@
   "category": "名詞",
   "page": 9,
   "id": 47,
-  "audio": "audio/0047-doll.mp3",
+  "audio": "audio/reviewed/0047-103-11440-12450.mp3",
   "note": null
  },
  {
@@ -476,7 +476,7 @@
   "category": "名詞",
   "page": 9,
   "id": 48,
-  "audio": "audio/0048-dream.mp3",
+  "audio": "audio/reviewed/0048-103-16140-17050.mp3",
   "note": null
  },
  {
@@ -486,7 +486,7 @@
   "category": "名詞",
   "page": 9,
   "id": 49,
-  "audio": "audio/0049-game.mp3",
+  "audio": "audio/reviewed/0049-103-20190-21110.mp3",
   "note": null
  },
  {
@@ -496,7 +496,7 @@
   "category": "名詞",
   "page": 9,
   "id": 50,
-  "audio": "audio/0050-gift.mp3",
+  "audio": "audio/reviewed/0050-103-24130-25110.mp3",
   "note": null
  },
  {
@@ -506,7 +506,7 @@
   "category": "名詞",
   "page": 10,
   "id": 51,
-  "audio": "audio/0051-hope.mp3",
+  "audio": "audio/reviewed/0051-103-26790-29360.mp3",
   "note": null
  },
  {
@@ -516,7 +516,7 @@
   "category": "名詞",
   "page": 10,
   "id": 52,
-  "audio": "audio/0052-kite.mp3",
+  "audio": "audio/reviewed/0052-103-32550-33880.mp3",
   "note": null
  },
  {
@@ -526,7 +526,7 @@
   "category": "名詞",
   "page": 10,
   "id": 53,
-  "audio": "audio/0053-map.mp3",
+  "audio": "audio/reviewed/0053-103-36870-38330.mp3",
   "note": null
  },
  {
@@ -536,7 +536,7 @@
   "category": "名詞",
   "page": 10,
   "id": 54,
-  "audio": "audio/0054-money.mp3",
+  "audio": "audio/reviewed/0054-103-41920-42730.mp3",
   "note": null
  },
  {
@@ -546,7 +546,7 @@
   "category": "名詞",
   "page": 10,
   "id": 55,
-  "audio": "audio/0055-name.mp3",
+  "audio": "audio/reviewed/0055-103-45660-46720.mp3",
   "note": null
  },
  {
@@ -556,7 +556,7 @@
   "category": "名詞",
   "page": 10,
   "id": 56,
-  "audio": "audio/0056-story.mp3",
+  "audio": "audio/reviewed/0056-103-50080-50990.mp3",
   "note": null
  },
  {
@@ -566,7 +566,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 57,
-  "audio": "audio/0057-angry.mp3",
+  "audio": "audio/reviewed/0057-104-3860-4880.mp3",
   "note": null
  },
  {
@@ -576,7 +576,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 58,
-  "audio": "audio/0058-bad.mp3",
+  "audio": "audio/reviewed/0058-104-7790-8740.mp3",
   "note": null
  },
  {
@@ -586,7 +586,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 59,
-  "audio": "audio/0059-big.mp3",
+  "audio": "audio/reviewed/0059-104-11830-12400.mp3",
   "note": null
  },
  {
@@ -596,7 +596,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 60,
-  "audio": "audio/0060-busy.mp3",
+  "audio": "audio/reviewed/0060-104-15330-16940.mp3",
   "note": null
  },
  {
@@ -606,7 +606,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 61,
-  "audio": "audio/0061-cold.mp3",
+  "audio": "audio/reviewed/0061-104-20290-21210.mp3",
   "note": null
  },
  {
@@ -616,7 +616,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 62,
-  "audio": "audio/0062-cute.mp3",
+  "audio": "audio/reviewed/0062-104-23580-25080.mp3",
   "note": null
  },
  {
@@ -626,7 +626,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 63,
-  "audio": "audio/0063-easy.mp3",
+  "audio": "audio/reviewed/0063-104-28270-29720.mp3",
   "note": null
  },
  {
@@ -636,7 +636,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 64,
-  "audio": "audio/0064-fat.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -646,7 +646,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 65,
-  "audio": "audio/0065-favorite.mp3",
+  "audio": "audio/reviewed/0065-104-36710-37950.mp3",
   "note": null
  },
  {
@@ -656,7 +656,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 66,
-  "audio": "audio/0066-fine.mp3",
+  "audio": "audio/reviewed/0066-104-41490-42630.mp3",
   "note": null
  },
  {
@@ -666,7 +666,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 67,
-  "audio": "audio/0067-funny.mp3",
+  "audio": "audio/reviewed/0067-104-45090-46930.mp3",
   "note": null
  },
  {
@@ -676,7 +676,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 68,
-  "audio": "audio/0068-glad.mp3",
+  "audio": "audio/reviewed/0068-104-51930-52780.mp3",
   "note": null
  },
  {
@@ -686,7 +686,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 69,
-  "audio": "audio/0069-good.mp3",
+  "audio": "audio/reviewed/0069-104-56230-57430.mp3",
   "note": null
  },
  {
@@ -696,7 +696,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 70,
-  "audio": "audio/0070-happy.mp3",
+  "audio": "audio/reviewed/0070-104-58880-60790.mp3",
   "note": null
  },
  {
@@ -706,7 +706,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 71,
-  "audio": "audio/0071-hard.mp3",
+  "audio": "audio/reviewed/0071-104-64020-65350.mp3",
   "note": null
  },
  {
@@ -716,7 +716,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 72,
-  "audio": "audio/0072-high.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -726,7 +726,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 73,
-  "audio": "audio/0073-hot.mp3",
+  "audio": "audio/reviewed/0073-104-74650-75270.mp3",
   "note": null
  },
  {
@@ -736,7 +736,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 74,
-  "audio": "audio/0074-hungry.mp3",
+  "audio": "audio/reviewed/0074-104-79390-80400.mp3",
   "note": null
  },
  {
@@ -746,7 +746,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 75,
-  "audio": "audio/0075-late.mp3",
+  "audio": "audio/reviewed/0075-104-84090-85010.mp3",
   "note": null
  },
  {
@@ -756,7 +756,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 76,
-  "audio": "audio/0076-lazy.mp3",
+  "audio": "audio/reviewed/0076-104-88210-89580.mp3",
   "note": null
  },
  {
@@ -766,7 +766,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 77,
-  "audio": "audio/0077-left.mp3",
+  "audio": "audio/reviewed/0077-104-91250-93930.mp3",
   "note": null
  },
  {
@@ -776,7 +776,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 78,
-  "audio": "audio/0078-loud.mp3",
+  "audio": "audio/reviewed/0078-104-95900-98430.mp3",
   "note": null
  },
  {
@@ -786,7 +786,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 79,
-  "audio": "audio/0079-new.mp3",
+  "audio": "audio/reviewed/0079-104-101810-103290.mp3",
   "note": null
  },
  {
@@ -796,7 +796,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 80,
-  "audio": "audio/0080-old.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -806,7 +806,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 81,
-  "audio": "audio/0081-quick.mp3",
+  "audio": "audio/reviewed/0081-104-108980-111230.mp3",
   "note": null
  },
  {
@@ -816,7 +816,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 82,
-  "audio": "audio/0082-quiet.mp3",
+  "audio": "audio/reviewed/0082-104-114580-115610.mp3",
   "note": null
  },
  {
@@ -826,7 +826,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 83,
-  "audio": "audio/0083-ready.mp3",
+  "audio": "audio/reviewed/0083-104-118560-119810.mp3",
   "note": null
  },
  {
@@ -836,7 +836,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 84,
-  "audio": "audio/0084-right.mp3",
+  "audio": "audio/reviewed/0084-104-123840-124750.mp3",
   "note": null
  },
  {
@@ -846,7 +846,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 85,
-  "audio": "audio/0085-sad.mp3",
+  "audio": "audio/reviewed/0085-104-129710-130770.mp3",
   "note": null
  },
  {
@@ -856,7 +856,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 86,
-  "audio": "audio/0086-short.mp3",
+  "audio": "audio/reviewed/0086-104-132720-135080.mp3",
   "note": null
  },
  {
@@ -866,7 +866,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 87,
-  "audio": "audio/0087-slow.mp3",
+  "audio": "audio/reviewed/0087-104-139150-140290.mp3",
   "note": null
  },
  {
@@ -876,7 +876,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 88,
-  "audio": "audio/0088-sorry.mp3",
+  "audio": "audio/reviewed/0088-104-141750-144160.mp3",
   "note": null
  },
  {
@@ -886,7 +886,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 89,
-  "audio": "audio/0089-sweet.mp3",
+  "audio": "audio/reviewed/0089-104-146380-149210.mp3",
   "note": null
  },
  {
@@ -896,7 +896,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 90,
-  "audio": "audio/0090-tall.mp3",
+  "audio": "audio/reviewed/0090-104-150990-153560.mp3",
   "note": null
  },
  {
@@ -906,7 +906,7 @@
   "category": "形容詞",
   "page": 12,
   "id": 91,
-  "audio": "audio/0091-thirsty.mp3",
+  "audio": "audio/reviewed/0091-104-156900-158820.mp3",
   "note": null
  },
  {
@@ -916,7 +916,7 @@
   "category": "形容詞",
   "page": 12,
   "id": 92,
-  "audio": "audio/0092-wet.mp3",
+  "audio": "audio/reviewed/0092-104-162060-162630.mp3",
   "note": null
  },
  {
@@ -926,7 +926,7 @@
   "category": "形容詞",
   "page": 12,
   "id": 93,
-  "audio": "audio/0093-wrong.mp3",
+  "audio": "audio/reviewed/0093-104-164940-167160.mp3",
   "note": null
  },
  {
@@ -936,7 +936,7 @@
   "category": "單位",
   "page": 12,
   "id": 94,
-  "audio": "audio/0094-hour.mp3",
+  "audio": "audio/reviewed/0094-105-2860-3740.mp3",
   "note": null
  },
  {
@@ -946,7 +946,7 @@
   "category": "單位",
   "page": 12,
   "id": 95,
-  "audio": "audio/0095-second.mp3",
+  "audio": "audio/reviewed/0095-105-6110-7280.mp3",
   "note": null
  },
  {
@@ -956,7 +956,7 @@
   "category": "數字",
   "page": 12,
   "id": 96,
-  "audio": null,
+  "audio": "audio/reviewed/0096-106-3050-3720.mp3",
   "note": null
  },
  {
@@ -966,7 +966,7 @@
   "category": "數字",
   "page": 12,
   "id": 97,
-  "audio": null,
+  "audio": "audio/reviewed/0097-106-5890-6550.mp3",
   "note": null
  },
  {
@@ -976,7 +976,7 @@
   "category": "數字",
   "page": 12,
   "id": 98,
-  "audio": null,
+  "audio": "audio/reviewed/0098-106-8990-9820.mp3",
   "note": null
  },
  {
@@ -986,7 +986,7 @@
   "category": "數字",
   "page": 12,
   "id": 99,
-  "audio": null,
+  "audio": "audio/reviewed/0099-106-12020-12830.mp3",
   "note": null
  },
  {
@@ -996,7 +996,7 @@
   "category": "數字",
   "page": 12,
   "id": 100,
-  "audio": null,
+  "audio": "audio/reviewed/0100-106-15300-16150.mp3",
   "note": null
  },
  {
@@ -1016,7 +1016,7 @@
   "category": "數字",
   "page": 12,
   "id": 102,
-  "audio": null,
+  "audio": "audio/reviewed/0102-106-21480-22600.mp3",
   "note": null
  },
  {
@@ -1026,7 +1026,7 @@
   "category": "數字",
   "page": 12,
   "id": 103,
-  "audio": null,
+  "audio": "audio/reviewed/0103-106-25040-25530.mp3",
   "note": null
  },
  {
@@ -1036,7 +1036,7 @@
   "category": "數字",
   "page": 13,
   "id": 104,
-  "audio": null,
+  "audio": "audio/reviewed/0104-106-28350-29320.mp3",
   "note": null
  },
  {
@@ -1056,7 +1056,7 @@
   "category": "數字",
   "page": 13,
   "id": 106,
-  "audio": null,
+  "audio": "audio/reviewed/0106-106-36290-37310.mp3",
   "note": null
  },
  {
@@ -1066,7 +1066,7 @@
   "category": "數字",
   "page": 13,
   "id": 107,
-  "audio": null,
+  "audio": "audio/reviewed/0107-106-39680-40780.mp3",
   "note": null
  },
  {
@@ -1076,7 +1076,7 @@
   "category": "數字",
   "page": 13,
   "id": 108,
-  "audio": null,
+  "audio": "audio/reviewed/0108-106-43320-44500.mp3",
   "note": null
  },
  {
@@ -1086,7 +1086,7 @@
   "category": "數字",
   "page": 13,
   "id": 109,
-  "audio": null,
+  "audio": "audio/reviewed/0109-106-46810-48240.mp3",
   "note": null
  },
  {
@@ -1096,7 +1096,7 @@
   "category": "數字",
   "page": 13,
   "id": 110,
-  "audio": null,
+  "audio": "audio/reviewed/0110-106-50470-51840.mp3",
   "note": null
  },
  {
@@ -1106,7 +1106,7 @@
   "category": "數字",
   "page": 13,
   "id": 111,
-  "audio": null,
+  "audio": "audio/reviewed/0111-106-54060-55600.mp3",
   "note": null
  },
  {
@@ -1116,7 +1116,7 @@
   "category": "數字",
   "page": 13,
   "id": 112,
-  "audio": "audio/0112-seventeen.mp3",
+  "audio": "audio/reviewed/0112-106-57950-59390.mp3",
   "note": null
  },
  {
@@ -1126,7 +1126,7 @@
   "category": "數字",
   "page": 13,
   "id": 113,
-  "audio": "audio/0113-eighteen.mp3",
+  "audio": "audio/reviewed/0113-106-61920-63210.mp3",
   "note": null
  },
  {
@@ -1136,7 +1136,7 @@
   "category": "數字",
   "page": 13,
   "id": 114,
-  "audio": "audio/0114-nineteen.mp3",
+  "audio": "audio/reviewed/0114-106-65740-67090.mp3",
   "note": null
  },
  {
@@ -1146,7 +1146,7 @@
   "category": "數字",
   "page": 13,
   "id": 115,
-  "audio": "audio/0115-twenty.mp3",
+  "audio": "audio/reviewed/0115-106-69390-70640.mp3",
   "note": null
  },
  {
@@ -1156,7 +1156,7 @@
   "category": "時間",
   "page": 13,
   "id": 116,
-  "audio": null,
+  "audio": "audio/reviewed/0116-107-2890-4080.mp3",
   "note": null
  },
  {
@@ -1166,7 +1166,7 @@
   "category": "時間",
   "page": 13,
   "id": 117,
-  "audio": "audio/0117-monday.mp3",
+  "audio": "audio/reviewed/0117-107-6600-7830.mp3",
   "note": null
  },
  {
@@ -1176,7 +1176,7 @@
   "category": "時間",
   "page": 13,
   "id": 118,
-  "audio": "audio/0118-tuesday.mp3",
+  "audio": "audio/reviewed/0118-107-10890-11700.mp3",
   "note": null
  },
  {
@@ -1186,7 +1186,7 @@
   "category": "時間",
   "page": 13,
   "id": 119,
-  "audio": "audio/0119-wednesday.mp3",
+  "audio": "audio/reviewed/0119-107-15140-16310.mp3",
   "note": null
  },
  {
@@ -1196,7 +1196,7 @@
   "category": "時間",
   "page": 13,
   "id": 120,
-  "audio": "audio/0120-thursday.mp3",
+  "audio": "audio/reviewed/0120-107-19160-20080.mp3",
   "note": null
  },
  {
@@ -1206,7 +1206,7 @@
   "category": "時間",
   "page": 13,
   "id": 121,
-  "audio": "audio/0121-friday.mp3",
+  "audio": "audio/reviewed/0121-107-24020-25180.mp3",
   "note": null
  },
  {
@@ -1216,7 +1216,7 @@
   "category": "時間",
   "page": 14,
   "id": 122,
-  "audio": "audio/0122-saturday.mp3",
+  "audio": "audio/reviewed/0122-107-28210-28920.mp3",
   "note": null
  },
  {
@@ -1226,7 +1226,7 @@
   "category": "時間",
   "page": 14,
   "id": 123,
-  "audio": "audio/0123-day.mp3",
+  "audio": "audio/reviewed/0123-107-32560-33570.mp3",
   "note": null
  },
  {
@@ -1236,7 +1236,7 @@
   "category": "時間",
   "page": 14,
   "id": 124,
-  "audio": "audio/0124-morning.mp3",
+  "audio": "audio/reviewed/0124-107-35940-37730.mp3",
   "note": null
  },
  {
@@ -1246,7 +1246,7 @@
   "category": "時間",
   "page": 14,
   "id": 125,
-  "audio": "audio/0125-noon.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1256,7 +1256,7 @@
   "category": "時間",
   "page": 14,
   "id": 126,
-  "audio": "audio/0126-afternoon.mp3",
+  "audio": "audio/reviewed/0126-107-43600-45280.mp3",
   "note": null
  },
  {
@@ -1266,7 +1266,7 @@
   "category": "時間",
   "page": 14,
   "id": 127,
-  "audio": "audio/0127-evening.mp3",
+  "audio": "audio/reviewed/0127-107-47650-49680.mp3",
   "note": null
  },
  {
@@ -1276,7 +1276,7 @@
   "category": "時間",
   "page": 14,
   "id": 128,
-  "audio": "audio/0128-night.mp3",
+  "audio": "audio/reviewed/0128-107-51550-53050.mp3",
   "note": null
  },
  {
@@ -1286,7 +1286,7 @@
   "category": "自然",
   "page": 14,
   "id": 129,
-  "audio": "audio/0129-flower.mp3",
+  "audio": "audio/reviewed/0129-108-2610-3850.mp3",
   "note": null
  },
  {
@@ -1296,7 +1296,7 @@
   "category": "自然",
   "page": 14,
   "id": 130,
-  "audio": "audio/0130-moon.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1306,7 +1306,7 @@
   "category": "自然",
   "page": 14,
   "id": 131,
-  "audio": "audio/0131-rain.mp3",
+  "audio": "audio/reviewed/0131-108-9800-10740.mp3",
   "note": null
  },
  {
@@ -1316,7 +1316,7 @@
   "category": "自然",
   "page": 14,
   "id": 132,
-  "audio": "audio/0132-sky.mp3",
+  "audio": "audio/reviewed/0132-108-13280-14260.mp3",
   "note": null
  },
  {
@@ -1326,7 +1326,7 @@
   "category": "自然",
   "page": 14,
   "id": 133,
-  "audio": "audio/0133-snow.mp3",
+  "audio": "audio/reviewed/0133-108-17430-18380.mp3",
   "note": null
  },
  {
@@ -1336,7 +1336,7 @@
   "category": "自然",
   "page": 14,
   "id": 134,
-  "audio": "audio/0134-star.mp3",
+  "audio": "audio/reviewed/0134-108-21010-22110.mp3",
   "note": null
  },
  {
@@ -1346,7 +1346,7 @@
   "category": "自然",
   "page": 14,
   "id": 135,
-  "audio": "audio/0135-sun.mp3",
+  "audio": "audio/reviewed/0135-108-24960-26060.mp3",
   "note": null
  },
  {
@@ -1356,7 +1356,7 @@
   "category": "自然",
   "page": 14,
   "id": 136,
-  "audio": "audio/0136-water.mp3",
+  "audio": "audio/reviewed/0136-108-28900-29810.mp3",
   "note": null
  },
  {
@@ -1366,7 +1366,7 @@
   "category": "交通",
   "page": 15,
   "id": 137,
-  "audio": "audio/0137-airplane.mp3",
+  "audio": "audio/reviewed/0137-109-2280-4160.mp3",
   "note": null
  },
  {
@@ -1376,7 +1376,7 @@
   "category": "交通",
   "page": 15,
   "id": 138,
-  "audio": "audio/0138-bike.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1386,7 +1386,7 @@
   "category": "交通",
   "page": 15,
   "id": 139,
-  "audio": "audio/0139-boat.mp3",
+  "audio": "audio/reviewed/0139-109-10480-10930.mp3",
   "note": null
  },
  {
@@ -1396,7 +1396,7 @@
   "category": "交通",
   "page": 15,
   "id": 140,
-  "audio": "audio/0140-bus.mp3",
+  "audio": "audio/reviewed/0140-109-14150-15110.mp3",
   "note": null
  },
  {
@@ -1406,7 +1406,7 @@
   "category": "交通",
   "page": 15,
   "id": 141,
-  "audio": "audio/0141-car.mp3",
+  "audio": "audio/reviewed/0141-109-17870-18700.mp3",
   "note": null
  },
  {
@@ -1416,7 +1416,7 @@
   "category": "交通",
   "page": 15,
   "id": 142,
-  "audio": "audio/0142-ship.mp3",
+  "audio": "audio/reviewed/0142-109-21800-22380.mp3",
   "note": null
  },
  {
@@ -1426,7 +1426,7 @@
   "category": "交通",
   "page": 15,
   "id": 143,
-  "audio": "audio/0143-taxi.mp3",
+  "audio": "audio/reviewed/0143-109-25710-26690.mp3",
   "note": null
  },
  {
@@ -1436,7 +1436,7 @@
   "category": "交通",
   "page": 15,
   "id": 144,
-  "audio": "audio/0144-truck.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1446,7 +1446,7 @@
   "category": "國家、人民、語言",
   "page": 15,
   "id": 145,
-  "audio": "audio/0145-chinese.mp3",
+  "audio": "audio/reviewed/0145-110-5930-7040.mp3",
   "note": null
  },
  {
@@ -1456,7 +1456,7 @@
   "category": "國家、人民、語言",
   "page": 15,
   "id": 146,
-  "audio": "audio/0146-english.mp3",
+  "audio": "audio/reviewed/0146-110-13410-14820.mp3",
   "note": null
  },
  {
@@ -1466,7 +1466,7 @@
   "category": "國家、人民、語言",
   "page": 15,
   "id": 147,
-  "audio": "audio/0147-r-o-c.mp3",
+  "audio": "audio/reviewed/0147-110-21520-22630.mp3",
   "note": null
  },
  {
@@ -1476,7 +1476,7 @@
   "category": "國家、人民、語言",
   "page": 15,
   "id": 148,
-  "audio": "audio/0148-taiwan.mp3",
+  "audio": "audio/reviewed/0148-110-26580-27620.mp3",
   "note": null
  },
  {
@@ -1486,7 +1486,7 @@
   "category": "地點",
   "page": 16,
   "id": 149,
-  "audio": "audio/0149-theater.mp3",
+  "audio": "audio/reviewed/0149-111-2850-3690.mp3",
   "note": null
  },
  {
@@ -1496,7 +1496,7 @@
   "category": "地點",
   "page": 16,
   "id": 150,
-  "audio": null,
+  "audio": "audio/reviewed/0150-111-5930-7170.mp3",
   "note": null
  },
  {
@@ -1506,7 +1506,7 @@
   "category": "月份",
   "page": 16,
   "id": 151,
-  "audio": "audio/0151-january.mp3",
+  "audio": "audio/reviewed/0151-112-3380-4540.mp3",
   "note": null
  },
  {
@@ -1516,7 +1516,7 @@
   "category": "月份",
   "page": 16,
   "id": 152,
-  "audio": "audio/0152-february.mp3",
+  "audio": "audio/reviewed/0152-112-6180-6920.mp3",
   "note": null
  },
  {
@@ -1526,7 +1526,7 @@
   "category": "月份",
   "page": 16,
   "id": 153,
-  "audio": "audio/0153-march.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1536,7 +1536,7 @@
   "category": "月份",
   "page": 16,
   "id": 154,
-  "audio": "audio/0154-april.mp3",
+  "audio": "audio/reviewed/0154-112-13170-14270.mp3",
   "note": null
  },
  {
@@ -1546,7 +1546,7 @@
   "category": "月份",
   "page": 16,
   "id": 155,
-  "audio": "audio/0155-may.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1556,7 +1556,7 @@
   "category": "月份",
   "page": 16,
   "id": 156,
-  "audio": "audio/0156-june.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1566,7 +1566,7 @@
   "category": "月份",
   "page": 16,
   "id": 157,
-  "audio": "audio/0157-july.mp3",
+  "audio": "audio/reviewed/0157-112-22910-24740.mp3",
   "note": null
  },
  {
@@ -1576,7 +1576,7 @@
   "category": "月份",
   "page": 16,
   "id": 158,
-  "audio": "audio/0158-august.mp3",
+  "audio": "audio/reviewed/0158-112-27600-28510.mp3",
   "note": null
  },
  {
@@ -1586,7 +1586,7 @@
   "category": "月份",
   "page": 16,
   "id": 159,
-  "audio": "audio/0159-september.mp3",
+  "audio": "audio/reviewed/0159-112-30410-32550.mp3",
   "note": null
  },
  {
@@ -1596,7 +1596,7 @@
   "category": "月份",
   "page": 16,
   "id": 160,
-  "audio": "audio/0160-october.mp3",
+  "audio": "audio/reviewed/0160-112-34130-36050.mp3",
   "note": null
  },
  {
@@ -1606,7 +1606,7 @@
   "category": "月份",
   "page": 16,
   "id": 161,
-  "audio": "audio/0161-november.mp3",
+  "audio": "audio/reviewed/0161-112-37590-39740.mp3",
   "note": null
  },
  {
@@ -1616,7 +1616,7 @@
   "category": "月份",
   "page": 16,
   "id": 162,
-  "audio": "audio/0162-december.mp3",
+  "audio": "audio/reviewed/0162-112-41570-43180.mp3",
   "note": null
  },
  {
@@ -1626,7 +1626,7 @@
   "category": "職業",
   "page": 17,
   "id": 163,
-  "audio": null,
+  "audio": "audio/reviewed/0163-113-2590-3240.mp3",
   "note": null
  },
  {
@@ -1636,7 +1636,7 @@
   "category": "職業",
   "page": 17,
   "id": 164,
-  "audio": "audio/0164-doctor-dr.mp3",
+  "audio": "audio/reviewed/0164-113-5560-6410.mp3",
   "note": null
  },
  {
@@ -1646,7 +1646,7 @@
   "category": "職業",
   "page": 17,
   "id": 165,
-  "audio": "audio/0165-policeman.mp3",
+  "audio": "audio/reviewed/0165-113-8990-9910.mp3",
   "note": null
  },
  {
@@ -1656,7 +1656,7 @@
   "category": "職業",
   "page": 17,
   "id": 166,
-  "audio": null,
+  "audio": "audio/reviewed/0166-113-12560-13570.mp3",
   "note": null
  },
  {
@@ -1666,7 +1666,7 @@
   "category": "動物",
   "page": 17,
   "id": 167,
-  "audio": "audio/0167-animal.mp3",
+  "audio": "audio/reviewed/0167-114-2330-3850.mp3",
   "note": null
  },
  {
@@ -1676,7 +1676,7 @@
   "category": "動物",
   "page": 17,
   "id": 168,
-  "audio": "audio/0168-bear.mp3",
+  "audio": "audio/reviewed/0168-114-5840-6760.mp3",
   "note": null
  },
  {
@@ -1686,7 +1686,7 @@
   "category": "動物",
   "page": 17,
   "id": 169,
-  "audio": "audio/0169-bee.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1696,7 +1696,7 @@
   "category": "動物",
   "page": 17,
   "id": 170,
-  "audio": "audio/0170-bird.mp3",
+  "audio": "audio/reviewed/0170-114-13480-14240.mp3",
   "note": null
  },
  {
@@ -1706,7 +1706,7 @@
   "category": "動物",
   "page": 17,
   "id": 171,
-  "audio": "audio/0171-cat.mp3",
+  "audio": "audio/reviewed/0171-114-17180-17730.mp3",
   "note": null
  },
  {
@@ -1716,7 +1716,7 @@
   "category": "動物",
   "page": 17,
   "id": 172,
-  "audio": "audio/0172-chicken.mp3",
+  "audio": "audio/reviewed/0172-114-20330-21210.mp3",
   "note": null
  },
  {
@@ -1726,7 +1726,7 @@
   "category": "動物",
   "page": 17,
   "id": 173,
-  "audio": "audio/0173-dog.mp3",
+  "audio": "audio/reviewed/0173-114-23950-24650.mp3",
   "note": null
  },
  {
@@ -1736,7 +1736,7 @@
   "category": "動物",
   "page": 17,
   "id": 174,
-  "audio": "audio/0174-duck.mp3",
+  "audio": "audio/reviewed/0174-114-27100-27910.mp3",
   "note": null
  },
  {
@@ -1746,7 +1746,7 @@
   "category": "動物",
   "page": 17,
   "id": 175,
-  "audio": "audio/0175-elephant.mp3",
+  "audio": "audio/reviewed/0175-114-30880-31600.mp3",
   "note": null
  },
  {
@@ -1756,7 +1756,7 @@
   "category": "動物",
   "page": 17,
   "id": 176,
-  "audio": "audio/0176-fish.mp3",
+  "audio": "audio/reviewed/0176-114-34450-35290.mp3",
   "note": null
  },
  {
@@ -1766,7 +1766,7 @@
   "category": "動物",
   "page": 17,
   "id": 177,
-  "audio": "audio/0177-goat.mp3",
+  "audio": "audio/reviewed/0177-114-36660-38810.mp3",
   "note": null
  },
  {
@@ -1776,7 +1776,7 @@
   "category": "動物",
   "page": 17,
   "id": 178,
-  "audio": "audio/0178-horse.mp3",
+  "audio": "audio/reviewed/0178-114-41830-42820.mp3",
   "note": null
  },
  {
@@ -1786,7 +1786,7 @@
   "category": "動物",
   "page": 18,
   "id": 179,
-  "audio": "audio/0179-lion.mp3",
+  "audio": "audio/reviewed/0179-114-45480-46540.mp3",
   "note": null
  },
  {
@@ -1796,7 +1796,7 @@
   "category": "動物",
   "page": 18,
   "id": 180,
-  "audio": "audio/0180-monkey.mp3",
+  "audio": "audio/reviewed/0180-114-49430-50360.mp3",
   "note": null
  },
  {
@@ -1806,7 +1806,7 @@
   "category": "動物",
   "page": 18,
   "id": 181,
-  "audio": "audio/0181-mouse.mp3",
+  "audio": "audio/reviewed/0181-114-51670-54350.mp3",
   "note": null
  },
  {
@@ -1816,7 +1816,7 @@
   "category": "動物",
   "page": 18,
   "id": 182,
-  "audio": "audio/0182-pet.mp3",
+  "audio": "audio/reviewed/0182-114-57350-57770.mp3",
   "note": null
  },
  {
@@ -1826,7 +1826,7 @@
   "category": "動物",
   "page": 18,
   "id": 183,
-  "audio": "audio/0183-pig.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1836,7 +1836,7 @@
   "category": "動物",
   "page": 18,
   "id": 184,
-  "audio": "audio/0184-rabbit.mp3",
+  "audio": "audio/reviewed/0184-114-63650-65110.mp3",
   "note": null
  },
  {
@@ -1846,7 +1846,7 @@
   "category": "動物",
   "page": 18,
   "id": 185,
-  "audio": "audio/0185-sheep.mp3",
+  "audio": "audio/reviewed/0185-114-67140-68570.mp3",
   "note": null
  },
  {
@@ -1856,7 +1856,7 @@
   "category": "動物",
   "page": 18,
   "id": 186,
-  "audio": "audio/0186-tiger.mp3",
+  "audio": "audio/reviewed/0186-114-70060-71890.mp3",
   "note": null
  },
  {
@@ -1866,7 +1866,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 187,
-  "audio": "audio/0187-arm.mp3",
+  "audio": "audio/reviewed/0187-115-3610-4430.mp3",
   "note": null
  },
  {
@@ -1876,7 +1876,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 188,
-  "audio": "audio/0188-back.mp3",
+  "audio": "audio/reviewed/0188-115-6880-7300.mp3",
   "note": null
  },
  {
@@ -1886,7 +1886,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 189,
-  "audio": "audio/0189-ear.mp3",
+  "audio": "audio/reviewed/0189-115-10120-10850.mp3",
   "note": null
  },
  {
@@ -1896,7 +1896,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 190,
-  "audio": "audio/0190-eye.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -1906,7 +1906,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 191,
-  "audio": "audio/0191-face.mp3",
+  "audio": "audio/reviewed/0191-115-17330-18380.mp3",
   "note": null
  },
  {
@@ -1916,7 +1916,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 192,
-  "audio": "audio/0192-foot.mp3",
+  "audio": "audio/reviewed/0192-115-20720-21310.mp3",
   "note": null
  },
  {
@@ -1926,7 +1926,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 193,
-  "audio": "audio/0193-hair.mp3",
+  "audio": "audio/reviewed/0193-115-24600-25320.mp3",
   "note": null
  },
  {
@@ -1936,7 +1936,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 194,
-  "audio": "audio/0194-hand.mp3",
+  "audio": "audio/reviewed/0194-115-28470-29250.mp3",
   "note": null
  },
  {
@@ -1946,7 +1946,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 195,
-  "audio": "audio/0195-head.mp3",
+  "audio": "audio/reviewed/0195-115-31970-32630.mp3",
   "note": null
  },
  {
@@ -1956,7 +1956,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 196,
-  "audio": "audio/0196-heart.mp3",
+  "audio": "audio/reviewed/0196-115-34980-36390.mp3",
   "note": null
  },
  {
@@ -1966,7 +1966,7 @@
   "category": "身體部位",
   "page": 19,
   "id": 197,
-  "audio": "audio/0197-leg.mp3",
+  "audio": "audio/reviewed/0197-115-39020-39820.mp3",
   "note": null
  },
  {
@@ -1976,7 +1976,7 @@
   "category": "身體部位",
   "page": 19,
   "id": 198,
-  "audio": "audio/0198-nose.mp3",
+  "audio": "audio/reviewed/0198-115-42520-43620.mp3",
   "note": null
  },
  {
@@ -1986,7 +1986,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 199,
-  "audio": "audio/0199-baby.mp3",
+  "audio": "audio/reviewed/0199-116-2520-4480.mp3",
   "note": null
  },
  {
@@ -1996,7 +1996,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 200,
-  "audio": "audio/0200-boy.mp3",
+  "audio": "audio/reviewed/0200-116-6840-7870.mp3",
   "note": null
  },
  {
@@ -2006,7 +2006,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 201,
-  "audio": "audio/0201-brother.mp3",
+  "audio": "audio/reviewed/0201-116-10630-11410.mp3",
   "note": null
  },
  {
@@ -2016,7 +2016,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 202,
-  "audio": "audio/0202-child.mp3",
+  "audio": "audio/reviewed/0202-116-13950-14840.mp3",
   "note": null
  },
  {
@@ -2026,7 +2026,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 203,
-  "audio": "audio/0203-mother-mom-mommy.mp3",
+  "audio": "audio/reviewed/0203-116-16910-18480.mp3",
   "note": null
  },
  {
@@ -2036,7 +2036,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 204,
-  "audio": "audio/0204-father-dad-daddy.mp3",
+  "audio": "audio/reviewed/0204-116-23890-25220.mp3",
   "note": null
  },
  {
@@ -2046,7 +2046,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 205,
-  "audio": "audio/0205-grandmother-grandma.mp3",
+  "audio": "audio/reviewed/0205-116-30020-31290.mp3",
   "note": null
  },
  {
@@ -2056,7 +2056,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 206,
-  "audio": "audio/0206-grandfather-grandpa.mp3",
+  "audio": "audio/reviewed/0206-116-36720-37960.mp3",
   "note": null
  },
  {
@@ -2066,7 +2066,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 207,
-  "audio": "audio/0207-family.mp3",
+  "audio": "audio/reviewed/0207-116-42580-44550.mp3",
   "note": null
  },
  {
@@ -2076,7 +2076,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 208,
-  "audio": "audio/0208-girl.mp3",
+  "audio": "audio/reviewed/0208-116-47410-48130.mp3",
   "note": null
  },
  {
@@ -2086,7 +2086,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 209,
-  "audio": "audio/0209-kid.mp3",
+  "audio": "audio/reviewed/0209-116-50190-51500.mp3",
   "note": null
  },
  {
@@ -2096,7 +2096,7 @@
   "category": "人與家庭",
   "page": 19,
   "id": 210,
-  "audio": "audio/0210-king.mp3",
+  "audio": "audio/reviewed/0210-116-53820-55080.mp3",
   "note": null
  },
  {
@@ -2106,7 +2106,7 @@
   "category": "人與家庭",
   "page": 20,
   "id": 211,
-  "audio": "audio/0211-man.mp3",
+  "audio": "audio/reviewed/0211-116-56970-58860.mp3",
   "note": null
  },
  {
@@ -2116,7 +2116,7 @@
   "category": "人與家庭",
   "page": 20,
   "id": 212,
-  "audio": "audio/0212-miss.mp3",
+  "audio": "audio/reviewed/0212-116-61060-62830.mp3",
   "note": null
  },
  {
@@ -2126,7 +2126,7 @@
   "category": "人與家庭",
   "page": 20,
   "id": 213,
-  "audio": null,
+  "audio": "audio/reviewed/0213-116-64770-66440.mp3",
   "note": null
  },
  {
@@ -2136,7 +2136,7 @@
   "category": "人與家庭",
   "page": 20,
   "id": 214,
-  "audio": null,
+  "audio": "audio/reviewed/0214-116-69420-70680.mp3",
   "note": null
  },
  {
@@ -2156,7 +2156,7 @@
   "category": "人與家庭",
   "page": 20,
   "id": 216,
-  "audio": "audio/0216-queen.mp3",
+  "audio": "audio/reviewed/0216-116-76580-78020.mp3",
   "note": null
  },
  {
@@ -2166,7 +2166,7 @@
   "category": "人與家庭",
   "page": 20,
   "id": 217,
-  "audio": "audio/0217-sister.mp3",
+  "audio": "audio/reviewed/0217-116-80120-81750.mp3",
   "note": null
  },
  {
@@ -2176,7 +2176,7 @@
   "category": "氣候",
   "page": 20,
   "id": 218,
-  "audio": "audio/0218-cloudy.mp3",
+  "audio": "audio/reviewed/0218-117-3170-4130.mp3",
   "note": null
  },
  {
@@ -2186,7 +2186,7 @@
   "category": "氣候",
   "page": 20,
   "id": 219,
-  "audio": "audio/0219-sunny.mp3",
+  "audio": "audio/reviewed/0219-117-6560-7450.mp3",
   "note": null
  },
  {
@@ -2196,7 +2196,7 @@
   "category": "氣候",
   "page": 20,
   "id": 220,
-  "audio": "audio/0220-windy.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -2206,7 +2206,7 @@
   "category": "氣候",
   "page": 20,
   "id": 221,
-  "audio": "audio/0221-rainy.mp3",
+  "audio": "audio/reviewed/0221-117-14320-15290.mp3",
   "note": null
  },
  {
@@ -2216,7 +2216,7 @@
   "category": "氣候",
   "page": 20,
   "id": 222,
-  "audio": "audio/0222-snowy.mp3",
+  "audio": "audio/reviewed/0222-117-18230-19410.mp3",
   "note": null
  },
  {
@@ -2226,7 +2226,7 @@
   "category": "氣候",
   "page": 20,
   "id": 223,
-  "audio": "audio/0223-weather.mp3",
+  "audio": "audio/reviewed/0223-117-22490-23430.mp3",
   "note": null
  },
  {
@@ -2236,7 +2236,7 @@
   "category": "運動",
   "page": 21,
   "id": 224,
-  "audio": "audio/0224-ball.mp3",
+  "audio": "audio/reviewed/0224-118-2980-3740.mp3",
   "note": null
  },
  {
@@ -2246,7 +2246,7 @@
   "category": "運動",
   "page": 21,
   "id": 225,
-  "audio": "audio/0225-baseball.mp3",
+  "audio": "audio/reviewed/0225-118-6230-7290.mp3",
   "note": null
  },
  {
@@ -2256,7 +2256,7 @@
   "category": "運動",
   "page": 21,
   "id": 226,
-  "audio": "audio/0226-basketball.mp3",
+  "audio": "audio/reviewed/0226-118-9880-11220.mp3",
   "note": null
  },
  {
@@ -2266,7 +2266,7 @@
   "category": "運動",
   "page": 21,
   "id": 227,
-  "audio": "audio/0227-tennis.mp3",
+  "audio": "audio/reviewed/0227-118-13390-14320.mp3",
   "note": null
  },
  {
@@ -2276,7 +2276,7 @@
   "category": "食物",
   "page": 21,
   "id": 228,
-  "audio": "audio/0228-apple.mp3",
+  "audio": "audio/reviewed/0228-119-3240-3980.mp3",
   "note": null
  },
  {
@@ -2286,7 +2286,7 @@
   "category": "食物",
   "page": 21,
   "id": 229,
-  "audio": "audio/0229-banana.mp3",
+  "audio": "audio/reviewed/0229-119-5370-7190.mp3",
   "note": null
  },
  {
@@ -2296,7 +2296,7 @@
   "category": "食物",
   "page": 21,
   "id": 230,
-  "audio": "audio/0230-beef.mp3",
+  "audio": "audio/reviewed/0230-119-10190-11250.mp3",
   "note": null
  },
  {
@@ -2306,7 +2306,7 @@
   "category": "食物",
   "page": 21,
   "id": 231,
-  "audio": "audio/0231-cake.mp3",
+  "audio": "audio/reviewed/0231-119-12580-14580.mp3",
   "note": null
  },
  {
@@ -2316,7 +2316,7 @@
   "category": "食物",
   "page": 21,
   "id": 232,
-  "audio": "audio/0232-cheese.mp3",
+  "audio": "audio/reviewed/0232-119-16260-18590.mp3",
   "note": null
  },
  {
@@ -2326,7 +2326,7 @@
   "category": "食物",
   "page": 21,
   "id": 233,
-  "audio": "audio/0233-dinner.mp3",
+  "audio": "audio/reviewed/0233-119-19650-21480.mp3",
   "note": null
  },
  {
@@ -2336,7 +2336,7 @@
   "category": "食物",
   "page": 21,
   "id": 234,
-  "audio": "audio/0234-egg.mp3",
+  "audio": "audio/reviewed/0234-119-24220-24850.mp3",
   "note": null
  },
  {
@@ -2346,7 +2346,7 @@
   "category": "食物",
   "page": 21,
   "id": 235,
-  "audio": "audio/0235-food.mp3",
+  "audio": "audio/reviewed/0235-119-27030-28480.mp3",
   "note": null
  },
  {
@@ -2356,7 +2356,7 @@
   "category": "食物",
   "page": 21,
   "id": 236,
-  "audio": null,
+  "audio": "audio/reviewed/0236-119-31580-32500.mp3",
   "note": null
  },
  {
@@ -2366,7 +2366,7 @@
   "category": "食物",
   "page": 21,
   "id": 237,
-  "audio": null,
+  "audio": "audio/reviewed/0237-119-35660-36870.mp3",
   "note": null
  },
  {
@@ -2376,7 +2376,7 @@
   "category": "食物",
   "page": 21,
   "id": 238,
-  "audio": "audio/0238-lemon.mp3",
+  "audio": "audio/reviewed/0238-119-39870-40720.mp3",
   "note": null
  },
  {
@@ -2386,7 +2386,7 @@
   "category": "食物",
   "page": 21,
   "id": 239,
-  "audio": "audio/0239-lunch.mp3",
+  "audio": "audio/reviewed/0239-119-43920-44910.mp3",
   "note": null
  },
  {
@@ -2396,7 +2396,7 @@
   "category": "食物",
   "page": 22,
   "id": 240,
-  "audio": "audio/0240-milk.mp3",
+  "audio": "audio/reviewed/0240-119-48250-49070.mp3",
   "note": null
  },
  {
@@ -2406,7 +2406,7 @@
   "category": "食物",
   "page": 22,
   "id": 241,
-  "audio": "audio/0241-noodle-s.mp3",
+  "audio": "audio/reviewed/0241-119-51780-52720.mp3",
   "note": null
  },
  {
@@ -2416,7 +2416,7 @@
   "category": "食物",
   "page": 22,
   "id": 242,
-  "audio": "audio/0242-pizza.mp3",
+  "audio": "audio/reviewed/0242-119-55360-56150.mp3",
   "note": null
  },
  {
@@ -2426,7 +2426,7 @@
   "category": "食物",
   "page": 22,
   "id": 243,
-  "audio": "audio/0243-popcorn.mp3",
+  "audio": "audio/reviewed/0243-119-59310-60300.mp3",
   "note": null
  },
  {
@@ -2436,7 +2436,7 @@
   "category": "食物",
   "page": 22,
   "id": 244,
-  "audio": "audio/0244-pork.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -2446,7 +2446,7 @@
   "category": "食物",
   "page": 22,
   "id": 245,
-  "audio": "audio/0245-rice.mp3",
+  "audio": "audio/reviewed/0245-119-67100-67810.mp3",
   "note": null
  },
  {
@@ -2456,7 +2456,7 @@
   "category": "食物",
   "page": 22,
   "id": 246,
-  "audio": "audio/0246-salad.mp3",
+  "audio": "audio/reviewed/0246-119-71250-72530.mp3",
   "note": null
  },
  {
@@ -2466,7 +2466,7 @@
   "category": "食物",
   "page": 22,
   "id": 247,
-  "audio": "audio/0247-snack.mp3",
+  "audio": "audio/reviewed/0247-119-75130-76430.mp3",
   "note": null
  },
  {
@@ -2476,7 +2476,7 @@
   "category": "食物",
   "page": 22,
   "id": 248,
-  "audio": "audio/0248-sugar.mp3",
+  "audio": "audio/reviewed/0248-119-79140-80100.mp3",
   "note": null
  },
  {
@@ -2496,7 +2496,7 @@
   "category": "食物",
   "page": 22,
   "id": 250,
-  "audio": "audio/0250-vegetable.mp3",
+  "audio": "audio/reviewed/0250-119-86770-88050.mp3",
   "note": null
  },
  {
@@ -2506,7 +2506,7 @@
   "category": "地點",
   "page": 22,
   "id": 251,
-  "audio": "audio/0251-bathroom.mp3",
+  "audio": "audio/reviewed/0251-120-1550-3430.mp3",
   "note": null
  },
  {
@@ -2516,7 +2516,7 @@
   "category": "地點",
   "page": 22,
   "id": 252,
-  "audio": "audio/0252-bedroom.mp3",
+  "audio": "audio/reviewed/0252-120-5940-6720.mp3",
   "note": null
  },
  {
@@ -2526,7 +2526,7 @@
   "category": "地點",
   "page": 22,
   "id": 253,
-  "audio": "audio/0253-kitchen.mp3",
+  "audio": "audio/reviewed/0253-120-9360-10190.mp3",
   "note": null
  },
  {
@@ -2536,7 +2536,7 @@
   "category": "地點",
   "page": 22,
   "id": 254,
-  "audio": "audio/0254-park.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -2546,7 +2546,7 @@
   "category": "地點",
   "page": 22,
   "id": 255,
-  "audio": "audio/0255-playground.mp3",
+  "audio": "audio/reviewed/0255-120-16540-17780.mp3",
   "note": null
  },
  {
@@ -2556,7 +2556,7 @@
   "category": "地點",
   "page": 22,
   "id": 256,
-  "audio": "audio/0256-restroom.mp3",
+  "audio": "audio/reviewed/0256-120-21540-22340.mp3",
   "note": null
  },
  {
@@ -2566,7 +2566,7 @@
   "category": "家具",
   "page": 23,
   "id": 257,
-  "audio": "audio/0257-bed.mp3",
+  "audio": "audio/reviewed/0257-121-1880-3410.mp3",
   "note": null
  },
  {
@@ -2576,7 +2576,7 @@
   "category": "家具",
   "page": 23,
   "id": 258,
-  "audio": "audio/0258-chair.mp3",
+  "audio": "audio/reviewed/0258-121-5910-6790.mp3",
   "note": null
  },
  {
@@ -2586,7 +2586,7 @@
   "category": "家具",
   "page": 23,
   "id": 259,
-  "audio": "audio/0259-desk.mp3",
+  "audio": "audio/reviewed/0259-121-9770-10380.mp3",
   "note": null
  },
  {
@@ -2596,7 +2596,7 @@
   "category": "家具",
   "page": 23,
   "id": 260,
-  "audio": "audio/0260-door.mp3",
+  "audio": "audio/reviewed/0260-121-13250-14020.mp3",
   "note": null
  },
  {
@@ -2606,7 +2606,7 @@
   "category": "家具",
   "page": 23,
   "id": 261,
-  "audio": "audio/0261-table.mp3",
+  "audio": "audio/reviewed/0261-121-16800-17770.mp3",
   "note": null
  },
  {
@@ -2616,7 +2616,7 @@
   "category": "衣物、配件",
   "page": 23,
   "id": 262,
-  "audio": "audio/0262-bag.mp3",
+  "audio": "audio/reviewed/0262-122-4200-5090.mp3",
   "note": null
  },
  {
@@ -2626,7 +2626,7 @@
   "category": "衣物、配件",
   "page": 23,
   "id": 263,
-  "audio": "audio/0263-cap.mp3",
+  "audio": "audio/reviewed/0263-122-7780-8540.mp3",
   "note": null
  },
  {
@@ -2636,7 +2636,7 @@
   "category": "衣物、配件",
   "page": 23,
   "id": 264,
-  "audio": "audio/0264-coat.mp3",
+  "audio": "audio/reviewed/0264-122-11400-12170.mp3",
   "note": null
  },
  {
@@ -2646,7 +2646,7 @@
   "category": "衣物、配件",
   "page": 23,
   "id": 265,
-  "audio": "audio/0265-hat.mp3",
+  "audio": "audio/reviewed/0265-122-14980-15780.mp3",
   "note": null
  },
  {
@@ -2656,7 +2656,7 @@
   "category": "衣物、配件",
   "page": 23,
   "id": 266,
-  "audio": "audio/0266-jacket.mp3",
+  "audio": "audio/reviewed/0266-122-18490-19550.mp3",
   "note": null
  },
  {
@@ -2666,7 +2666,7 @@
   "category": "衣物、配件",
   "page": 23,
   "id": 267,
-  "audio": "audio/0267-umbrella.mp3",
+  "audio": "audio/reviewed/0267-122-21900-22750.mp3",
   "note": null
  },
  {
@@ -2676,7 +2676,7 @@
   "category": "衣物、配件",
   "page": 23,
   "id": 268,
-  "audio": "audio/0268-watch.mp3",
+  "audio": "audio/reviewed/0268-122-25330-26290.mp3",
   "note": null
  },
  {
@@ -2686,7 +2686,7 @@
   "category": "節日",
   "page": 24,
   "id": 269,
-  "audio": null,
+  "audio": "audio/reviewed/0269-123-2790-3870.mp3",
   "note": null
  },
  {
@@ -2696,7 +2696,7 @@
   "category": "節日",
   "page": 24,
   "id": 270,
-  "audio": "audio/0270-christmas.mp3",
+  "audio": "audio/reviewed/0270-123-5940-7030.mp3",
   "note": null
  },
  {
@@ -2706,7 +2706,7 @@
   "category": "節日",
   "page": 24,
   "id": 271,
-  "audio": "audio/0271-holiday.mp3",
+  "audio": "audio/reviewed/0271-123-9640-10570.mp3",
   "note": null
  },
  {
@@ -2716,7 +2716,7 @@
   "category": "顏色",
   "page": 24,
   "id": 272,
-  "audio": "audio/0272-black.mp3",
+  "audio": "audio/reviewed/0272-124-2830-3570.mp3",
   "note": null
  },
  {
@@ -2726,7 +2726,7 @@
   "category": "顏色",
   "page": 24,
   "id": 273,
-  "audio": "audio/0273-blue.mp3",
+  "audio": "audio/reviewed/0273-124-5240-6790.mp3",
   "note": null
  },
  {
@@ -2736,7 +2736,7 @@
   "category": "顏色",
   "page": 24,
   "id": 274,
-  "audio": "audio/0274-brown.mp3",
+  "audio": "audio/reviewed/0274-124-9350-10290.mp3",
   "note": null
  },
  {
@@ -2746,7 +2746,7 @@
   "category": "顏色",
   "page": 24,
   "id": 275,
-  "audio": "audio/0275-color.mp3",
+  "audio": "audio/reviewed/0275-124-12770-13580.mp3",
   "note": null
  },
  {
@@ -2756,7 +2756,7 @@
   "category": "顏色",
   "page": 24,
   "id": 276,
-  "audio": "audio/0276-green.mp3",
+  "audio": "audio/reviewed/0276-124-16120-16800.mp3",
   "note": null
  },
  {
@@ -2766,7 +2766,7 @@
   "category": "顏色",
   "page": 24,
   "id": 277,
-  "audio": "audio/0277-orange.mp3",
+  "audio": "audio/reviewed/0277-124-19920-21010.mp3",
   "note": null
  },
  {
@@ -2776,7 +2776,7 @@
   "category": "顏色",
   "page": 24,
   "id": 278,
-  "audio": "audio/0278-pink.mp3",
+  "audio": "audio/reviewed/0278-124-23720-24450.mp3",
   "note": null
  },
  {
@@ -2786,7 +2786,7 @@
   "category": "顏色",
   "page": 24,
   "id": 279,
-  "audio": "audio/0279-red.mp3",
+  "audio": "audio/reviewed/0279-124-27470-28130.mp3",
   "note": null
  },
  {
@@ -2796,7 +2796,7 @@
   "category": "顏色",
   "page": 24,
   "id": 280,
-  "audio": "audio/0280-white.mp3",
+  "audio": "audio/reviewed/0280-124-30930-31780.mp3",
   "note": null
  },
  {
@@ -2806,7 +2806,7 @@
   "category": "顏色",
   "page": 24,
   "id": 281,
-  "audio": "audio/0281-yellow.mp3",
+  "audio": "audio/reviewed/0281-124-34630-35580.mp3",
   "note": null
  },
  {
@@ -2816,7 +2816,7 @@
   "category": "科技",
   "page": 25,
   "id": 282,
-  "audio": "audio/0282-cell-phone.mp3",
+  "audio": "audio/reviewed/0282-125-2850-3930.mp3",
   "note": null
  },
  {
@@ -2826,7 +2826,7 @@
   "category": "科技",
   "page": 25,
   "id": 283,
-  "audio": "audio/0283-telephone-phone.mp3",
+  "audio": "audio/reviewed/0283-125-6060-7100.mp3",
   "note": null
  },
  {
@@ -2836,7 +2836,7 @@
   "category": "學校",
   "page": 25,
   "id": 284,
-  "audio": "audio/0284-art.mp3",
+  "audio": "audio/reviewed/0284-126-2910-3640.mp3",
   "note": null
  },
  {
@@ -2846,7 +2846,7 @@
   "category": "學校",
   "page": 25,
   "id": 285,
-  "audio": "audio/0285-book.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -2856,7 +2856,7 @@
   "category": "學校",
   "page": 25,
   "id": 286,
-  "audio": "audio/0286-class.mp3",
+  "audio": "audio/reviewed/0286-126-10270-11020.mp3",
   "note": null
  },
  {
@@ -2866,7 +2866,7 @@
   "category": "學校",
   "page": 25,
   "id": 287,
-  "audio": "audio/0287-eraser.mp3",
+  "audio": "audio/reviewed/0287-126-13800-14810.mp3",
   "note": null
  },
  {
@@ -2876,7 +2876,7 @@
   "category": "學校",
   "page": 25,
   "id": 288,
-  "audio": "audio/0288-homework.mp3",
+  "audio": "audio/reviewed/0288-126-18160-18920.mp3",
   "note": null
  },
  {
@@ -2886,7 +2886,7 @@
   "category": "學校",
   "page": 25,
   "id": 289,
-  "audio": "audio/0289-music.mp3",
+  "audio": "audio/reviewed/0289-126-21630-22500.mp3",
   "note": null
  },
  {
@@ -2896,7 +2896,7 @@
   "category": "學校",
   "page": 25,
   "id": 290,
-  "audio": "audio/0290-pen.mp3",
+  "audio": "audio/reviewed/0290-126-26680-27380.mp3",
   "note": null
  },
  {
@@ -2906,7 +2906,7 @@
   "category": "學校",
   "page": 25,
   "id": 291,
-  "audio": "audio/0291-pencil.mp3",
+  "audio": "audio/reviewed/0291-126-30300-31280.mp3",
   "note": null
  },
  {
@@ -2916,7 +2916,7 @@
   "category": "學校",
   "page": 25,
   "id": 292,
-  "audio": "audio/0292-pe-physical-education.mp3",
+  "audio": "audio/reviewed/0292-126-35350-37310.mp3",
   "note": null
  },
  {
@@ -2926,7 +2926,7 @@
   "category": "學校",
   "page": 25,
   "id": 293,
-  "audio": "audio/0293-math-mathematics.mp3",
+  "audio": "audio/reviewed/0293-126-39940-40960.mp3",
   "note": null
  },
  {
@@ -2936,7 +2936,7 @@
   "category": "學校",
   "page": 25,
   "id": 294,
-  "audio": "audio/0294-paper.mp3",
+  "audio": "audio/reviewed/0294-126-45620-46390.mp3",
   "note": null
  },
  {
@@ -2946,7 +2946,7 @@
   "category": "學校",
   "page": 25,
   "id": 295,
-  "audio": "audio/0295-ruler.mp3",
+  "audio": "audio/reviewed/0295-126-49180-50080.mp3",
   "note": null
  },
  {
@@ -2956,7 +2956,7 @@
   "category": "學校",
   "page": 26,
   "id": 296,
-  "audio": "audio/0296-school.mp3",
+  "audio": "audio/reviewed/0296-126-53210-54080.mp3",
   "note": null
  },
  {
@@ -2966,7 +2966,7 @@
   "category": "學校",
   "page": 26,
   "id": 297,
-  "audio": "audio/0297-student.mp3",
+  "audio": "audio/reviewed/0297-126-56770-57620.mp3",
   "note": null
  },
  {
@@ -2976,7 +2976,7 @@
   "category": "學校",
   "page": 26,
   "id": 298,
-  "audio": "audio/0298-study.mp3",
+  "audio": "audio/reviewed/0298-126-60670-61610.mp3",
   "note": null
  },
  {
@@ -2986,7 +2986,7 @@
   "category": "餐具",
   "page": 26,
   "id": 299,
-  "audio": "audio/0299-cup.mp3",
+  "audio": "audio/reviewed/0299-127-1940-3240.mp3",
   "note": null
  },
  {
@@ -2996,7 +2996,7 @@
   "category": "餐具",
   "page": 26,
   "id": 300,
-  "audio": "audio/0300-fork.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3006,7 +3006,7 @@
   "category": "餐具",
   "page": 26,
   "id": 301,
-  "audio": "audio/0301-knife.mp3",
+  "audio": "audio/reviewed/0301-127-8900-9850.mp3",
   "note": null
  },
  {
@@ -3016,7 +3016,7 @@
   "category": "餐具",
   "page": 26,
   "id": 302,
-  "audio": "audio/0302-spoon.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3026,7 +3026,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 303,
-  "audio": "audio/0303-behind.mp3",
+  "audio": "audio/reviewed/0303-301-1740-3320.mp3",
   "note": null
  },
  {
@@ -3036,7 +3036,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 304,
-  "audio": "audio/0304-for.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3046,7 +3046,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 305,
-  "audio": "audio/0305-in.mp3",
+  "audio": "audio/reviewed/0305-301-11080-11830.mp3",
   "note": null
  },
  {
@@ -3056,7 +3056,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 306,
-  "audio": "audio/0306-on.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3066,7 +3066,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 307,
-  "audio": "audio/0307-out.mp3",
+  "audio": "audio/reviewed/0307-301-19340-19920.mp3",
   "note": null
  },
  {
@@ -3076,7 +3076,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 308,
-  "audio": "audio/0308-under.mp3",
+  "audio": "audio/reviewed/0308-301-22990-23750.mp3",
   "note": null
  },
  {
@@ -3086,7 +3086,7 @@
   "category": "動詞",
   "page": 27,
   "id": 309,
-  "audio": "audio/0309-answer.mp3",
+  "audio": "audio/reviewed/0309-302-1650-3130.mp3",
   "note": null
  },
  {
@@ -3096,7 +3096,7 @@
   "category": "動詞",
   "page": 27,
   "id": 310,
-  "audio": "audio/0310-celebrate.mp3",
+  "audio": "audio/reviewed/0310-302-4880-6440.mp3",
   "note": null
  },
  {
@@ -3106,7 +3106,7 @@
   "category": "動詞",
   "page": 27,
   "id": 311,
-  "audio": "audio/0311-copy.mp3",
+  "audio": "audio/reviewed/0311-302-8640-9520.mp3",
   "note": null
  },
  {
@@ -3116,7 +3116,7 @@
   "category": "動詞",
   "page": 27,
   "id": 312,
-  "audio": "audio/0312-cut.mp3",
+  "audio": "audio/reviewed/0312-302-13290-13990.mp3",
   "note": null
  },
  {
@@ -3126,7 +3126,7 @@
   "category": "動詞",
   "page": 28,
   "id": 313,
-  "audio": "audio/0313-drive.mp3",
+  "audio": "audio/reviewed/0313-302-18320-19100.mp3",
   "note": null
  },
  {
@@ -3136,7 +3136,7 @@
   "category": "動詞",
   "page": 28,
   "id": 314,
-  "audio": "audio/0314-fall.mp3",
+  "audio": "audio/reviewed/0314-302-21310-22170.mp3",
   "note": null
  },
  {
@@ -3146,7 +3146,7 @@
   "category": "動詞",
   "page": 28,
   "id": 315,
-  "audio": "audio/0315-hit.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3156,7 +3156,7 @@
   "category": "動詞",
   "page": 28,
   "id": 316,
-  "audio": "audio/0316-hurry.mp3",
+  "audio": "audio/reviewed/0316-302-26730-27690.mp3",
   "note": null
  },
  {
@@ -3176,7 +3176,7 @@
   "category": "動詞",
   "page": 28,
   "id": 318,
-  "audio": "audio/0318-need.mp3",
+  "audio": "audio/reviewed/0318-302-33790-34640.mp3",
   "note": null
  },
  {
@@ -3186,7 +3186,7 @@
   "category": "動詞",
   "page": 28,
   "id": 319,
-  "audio": "audio/0319-pick.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3196,7 +3196,7 @@
   "category": "動詞",
   "page": 28,
   "id": 320,
-  "audio": "audio/0320-play.mp3",
+  "audio": "audio/reviewed/0320-302-40070-40890.mp3",
   "note": null
  },
  {
@@ -3206,7 +3206,7 @@
   "category": "動詞",
   "page": 28,
   "id": 321,
-  "audio": "audio/0321-walk.mp3",
+  "audio": "audio/reviewed/0321-302-42640-43220.mp3",
   "note": null
  },
  {
@@ -3216,7 +3216,7 @@
   "category": "動詞",
   "page": 28,
   "id": 322,
-  "audio": "audio/0322-win.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3226,7 +3226,7 @@
   "category": "名詞",
   "page": 28,
   "id": 323,
-  "audio": "audio/0323-excuse.mp3",
+  "audio": "audio/reviewed/0323-303-2360-3750.mp3",
   "note": null
  },
  {
@@ -3236,7 +3236,7 @@
   "category": "名詞",
   "page": 28,
   "id": 324,
-  "audio": "audio/0324-fire.mp3",
+  "audio": "audio/reviewed/0324-303-6600-7340.mp3",
   "note": null
  },
  {
@@ -3246,7 +3246,7 @@
   "category": "名詞",
   "page": 28,
   "id": 325,
-  "audio": "audio/0325-idea.mp3",
+  "audio": "audio/reviewed/0325-303-9090-9870.mp3",
   "note": null
  },
  {
@@ -3256,7 +3256,7 @@
   "category": "名詞",
   "page": 28,
   "id": 326,
-  "audio": "audio/0326-key.mp3",
+  "audio": "audio/reviewed/0326-303-13220-13880.mp3",
   "note": null
  },
  {
@@ -3266,7 +3266,7 @@
   "category": "名詞",
   "page": 28,
   "id": 327,
-  "audio": "audio/0327-sale.mp3",
+  "audio": "audio/reviewed/0327-303-16120-17000.mp3",
   "note": null
  },
  {
@@ -3276,7 +3276,7 @@
   "category": "名詞",
   "page": 28,
   "id": 328,
-  "audio": "audio/0328-movie.mp3",
+  "audio": "audio/reviewed/0328-303-19130-19980.mp3",
   "note": null
  },
  {
@@ -3286,7 +3286,7 @@
   "category": "名詞",
   "page": 28,
   "id": 329,
-  "audio": "audio/0329-post-card.mp3",
+  "audio": "audio/reviewed/0329-303-21880-22940.mp3",
   "note": null
  },
  {
@@ -3296,7 +3296,7 @@
   "category": "名詞",
   "page": 28,
   "id": 330,
-  "audio": "audio/0330-song.mp3",
+  "audio": "audio/reviewed/0330-303-25320-26050.mp3",
   "note": null
  },
  {
@@ -3306,7 +3306,7 @@
   "category": "名詞",
   "page": 29,
   "id": 331,
-  "audio": "audio/0331-toy.mp3",
+  "audio": "audio/reviewed/0331-303-27870-28530.mp3",
   "note": null
  },
  {
@@ -3316,7 +3316,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 332,
-  "audio": "audio/0332-beautiful.mp3",
+  "audio": "audio/reviewed/0332-304-2250-3710.mp3",
   "note": null
  },
  {
@@ -3326,7 +3326,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 333,
-  "audio": "audio/0333-bored.mp3",
+  "audio": "audio/reviewed/0333-304-5130-6580.mp3",
   "note": null
  },
  {
@@ -3336,7 +3336,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 334,
-  "audio": "audio/0334-boring.mp3",
+  "audio": "audio/reviewed/0334-304-9250-10130.mp3",
   "note": null
  },
  {
@@ -3346,7 +3346,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 335,
-  "audio": "audio/0335-cheap.mp3",
+  "audio": "audio/reviewed/0335-304-11430-12560.mp3",
   "note": null
  },
  {
@@ -3356,7 +3356,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 336,
-  "audio": "audio/0336-first.mp3",
+  "audio": "audio/reviewed/0336-304-14370-15440.mp3",
   "note": null
  },
  {
@@ -3366,7 +3366,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 337,
-  "audio": "audio/0337-hard-working.mp3",
+  "audio": "audio/reviewed/0337-304-16840-18670.mp3",
   "note": null
  },
  {
@@ -3376,7 +3376,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 338,
-  "audio": "audio/0338-helpful.mp3",
+  "audio": "audio/reviewed/0338-304-19960-21300.mp3",
   "note": null
  },
  {
@@ -3386,7 +3386,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 339,
-  "audio": "audio/0339-long.mp3",
+  "audio": "audio/reviewed/0339-304-23220-24450.mp3",
   "note": null
  },
  {
@@ -3396,7 +3396,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 340,
-  "audio": null,
+  "audio": "audio/reviewed/0340-304-25850-27170.mp3",
   "note": null
  },
  {
@@ -3406,7 +3406,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 341,
-  "audio": "audio/0341-round.mp3",
+  "audio": "audio/reviewed/0341-304-28480-29800.mp3",
   "note": null
  },
  {
@@ -3416,7 +3416,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 342,
-  "audio": "audio/0342-thin.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3426,7 +3426,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 343,
-  "audio": "audio/0343-true.mp3",
+  "audio": "audio/reviewed/0343-304-34170-34950.mp3",
   "note": null
  },
  {
@@ -3436,7 +3436,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 344,
-  "audio": null,
+  "audio": "audio/reviewed/0344-304-36700-37510.mp3",
   "note": null
  },
  {
@@ -3446,7 +3446,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 345,
-  "audio": "audio/0345-ugly.mp3",
+  "audio": "audio/reviewed/0345-304-39460-40300.mp3",
   "note": null
  },
  {
@@ -3456,7 +3456,7 @@
   "category": "代名詞",
   "page": 30,
   "id": 346,
-  "audio": "audio/0346-i-me-my-mine-myself.mp3",
+  "audio": "audio/reviewed/0346-305-2080-3250.mp3",
   "note": null
  },
  {
@@ -3466,7 +3466,7 @@
   "category": "代名詞",
   "page": 30,
   "id": 347,
-  "audio": "audio/0347-he-him-his-himself.mp3",
+  "audio": "audio/reviewed/0347-305-10650-11400.mp3",
   "note": null
  },
  {
@@ -3476,7 +3476,7 @@
   "category": "代名詞",
   "page": 30,
   "id": 348,
-  "audio": null,
+  "audio": "audio/reviewed/0348-305-21750-23180.mp3",
   "note": null
  },
  {
@@ -3486,7 +3486,7 @@
   "category": "代名詞",
   "page": 30,
   "id": 349,
-  "audio": "audio/0349-you-your-yours-yourselves.mp3",
+  "audio": "audio/reviewed/0349-305-24120-25850.mp3",
   "note": null
  },
  {
@@ -3496,7 +3496,7 @@
   "category": "代名詞",
   "page": 30,
   "id": 350,
-  "audio": "audio/0350-she-her-hers-herself.mp3",
+  "audio": "audio/reviewed/0350-305-36190-37190.mp3",
   "note": null
  },
  {
@@ -3506,7 +3506,7 @@
   "category": "代名詞",
   "page": 30,
   "id": 351,
-  "audio": "audio/0351-we-us-our-ours-ourselves.mp3",
+  "audio": "audio/reviewed/0351-305-43500-45020.mp3",
   "note": null
  },
  {
@@ -3516,7 +3516,7 @@
   "category": "代名詞",
   "page": 30,
   "id": 352,
-  "audio": "audio/0352-it-its-itself.mp3",
+  "audio": "audio/reviewed/0352-305-48530-49550.mp3",
   "note": null
  },
  {
@@ -3526,7 +3526,7 @@
   "category": "感嘆詞",
   "page": 30,
   "id": 353,
-  "audio": "audio/0353-hello.mp3",
+  "audio": "audio/reviewed/0353-306-4400-5280.mp3",
   "note": null
  },
  {
@@ -3536,7 +3536,7 @@
   "category": "感嘆詞",
   "page": 30,
   "id": 354,
-  "audio": "audio/0354-hi.mp3",
+  "audio": "audio/reviewed/0354-306-7140-7840.mp3",
   "note": null
  },
  {
@@ -3546,7 +3546,7 @@
   "category": "感嘆詞",
   "page": 31,
   "id": 355,
-  "audio": "audio/0355-hey.mp3",
+  "audio": "audio/reviewed/0355-306-9590-10460.mp3",
   "note": null
  },
  {
@@ -3556,7 +3556,7 @@
   "category": "冠詞",
   "page": 31,
   "id": 356,
-  "audio": "audio/0356-a.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3566,7 +3566,7 @@
   "category": "冠詞",
   "page": 31,
   "id": 357,
-  "audio": "audio/0357-an.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3576,7 +3576,7 @@
   "category": "冠詞",
   "page": 31,
   "id": 358,
-  "audio": null,
+  "audio": "audio/reviewed/0358-307-6810-7510.mp3",
   "note": null
  },
  {
@@ -3586,7 +3586,7 @@
   "category": "數字",
   "page": 31,
   "id": 359,
-  "audio": null,
+  "audio": "audio/reviewed/0359-308-2070-3090.mp3",
   "note": null
  },
  {
@@ -3626,7 +3626,7 @@
   "category": "數字",
   "page": 31,
   "id": 363,
-  "audio": null,
+  "audio": "audio/reviewed/0363-308-13770-14980.mp3",
   "note": null
  },
  {
@@ -3666,7 +3666,7 @@
   "category": "數字",
   "page": 32,
   "id": 367,
-  "audio": null,
+  "audio": "audio/reviewed/0367-308-25570-26590.mp3",
   "note": null
  },
  {
@@ -3686,7 +3686,7 @@
   "category": "時間",
   "page": 32,
   "id": 369,
-  "audio": "audio/0369-week.mp3",
+  "audio": "audio/reviewed/0369-309-1670-2980.mp3",
   "note": null
  },
  {
@@ -3696,7 +3696,7 @@
   "category": "時間",
   "page": 32,
   "id": 370,
-  "audio": "audio/0370-weekend.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3706,7 +3706,7 @@
   "category": "自然",
   "page": 32,
   "id": 371,
-  "audio": "audio/0371-air.mp3",
+  "audio": "audio/reviewed/0371-310-2020-3070.mp3",
   "note": null
  },
  {
@@ -3716,7 +3716,7 @@
   "category": "自然",
   "page": 32,
   "id": 372,
-  "audio": "audio/0372-mountain.mp3",
+  "audio": "audio/reviewed/0372-310-4700-5730.mp3",
   "note": null
  },
  {
@@ -3726,7 +3726,7 @@
   "category": "自然",
   "page": 32,
   "id": 373,
-  "audio": "audio/0373-tree.mp3",
+  "audio": "audio/reviewed/0373-310-7200-7900.mp3",
   "note": null
  },
  {
@@ -3736,7 +3736,7 @@
   "category": "自然",
   "page": 32,
   "id": 374,
-  "audio": "audio/0374-seed.mp3",
+  "audio": "audio/reviewed/0374-310-9980-10760.mp3",
   "note": null
  },
  {
@@ -3746,7 +3746,7 @@
   "category": "交通",
   "page": 32,
   "id": 375,
-  "audio": "audio/0375-bicycle.mp3",
+  "audio": "audio/reviewed/0375-311-1720-3390.mp3",
   "note": null
  },
  {
@@ -3756,7 +3756,7 @@
   "category": "交通",
   "page": 32,
   "id": 376,
-  "audio": "audio/0376-motorcycle.mp3",
+  "audio": "audio/reviewed/0376-311-5090-6190.mp3",
   "note": null
  },
  {
@@ -3766,7 +3766,7 @@
   "category": "交通",
   "page": 32,
   "id": 377,
-  "audio": "audio/0377-road.mp3",
+  "audio": "audio/reviewed/0377-311-8040-8930.mp3",
   "note": null
  },
  {
@@ -3776,7 +3776,7 @@
   "category": "交通",
   "page": 32,
   "id": 378,
-  "audio": "audio/0378-train.mp3",
+  "audio": "audio/reviewed/0378-311-10260-10990.mp3",
   "note": null
  },
  {
@@ -3786,7 +3786,7 @@
   "category": "國家",
   "page": 33,
   "id": 379,
-  "audio": "audio/0379-china.mp3",
+  "audio": "audio/reviewed/0379-312-1880-2810.mp3",
   "note": null
  },
  {
@@ -3796,7 +3796,7 @@
   "category": "國家",
   "page": 33,
   "id": 380,
-  "audio": null,
+  "audio": "audio/reviewed/0380-312-4580-5980.mp3",
   "note": null
  },
  {
@@ -3806,7 +3806,7 @@
   "category": "建築",
   "page": 33,
   "id": 381,
-  "audio": null,
+  "audio": "audio/reviewed/0381-313-1900-2640.mp3",
   "note": null
  },
  {
@@ -3816,7 +3816,7 @@
   "category": "建築",
   "page": 33,
   "id": 382,
-  "audio": "audio/0382-home.mp3",
+  "audio": "audio/reviewed/0382-313-4750-5520.mp3",
   "note": null
  },
  {
@@ -3826,7 +3826,7 @@
   "category": "建築",
   "page": 33,
   "id": 383,
-  "audio": "audio/0383-house.mp3",
+  "audio": "audio/reviewed/0383-313-6610-7850.mp3",
   "note": null
  },
  {
@@ -3836,7 +3836,7 @@
   "category": "建築",
   "page": 33,
   "id": 384,
-  "audio": "audio/0384-post-office.mp3",
+  "audio": "audio/reviewed/0384-313-9480-10970.mp3",
   "note": null
  },
  {
@@ -3846,7 +3846,7 @@
   "category": "建築",
   "page": 33,
   "id": 385,
-  "audio": "audio/0385-restaurant.mp3",
+  "audio": "audio/reviewed/0385-313-12790-14080.mp3",
   "note": null
  },
  {
@@ -3856,7 +3856,7 @@
   "category": "建築",
   "page": 33,
   "id": 386,
-  "audio": "audio/0386-supermarket.mp3",
+  "audio": "audio/reviewed/0386-313-15480-16630.mp3",
   "note": null
  },
  {
@@ -3866,7 +3866,7 @@
   "category": "動物",
   "page": 33,
   "id": 387,
-  "audio": "audio/0387-ant.mp3",
+  "audio": "audio/reviewed/0387-314-2240-2930.mp3",
   "note": null
  },
  {
@@ -3876,7 +3876,7 @@
   "category": "動物",
   "page": 33,
   "id": 388,
-  "audio": "audio/0388-cow.mp3",
+  "audio": "audio/reviewed/0388-314-4910-5870.mp3",
   "note": null
  },
  {
@@ -3886,7 +3886,7 @@
   "category": "動物",
   "page": 33,
   "id": 389,
-  "audio": "audio/0389-fox.mp3",
+  "audio": "audio/reviewed/0389-314-7300-8270.mp3",
   "note": null
  },
  {
@@ -3896,7 +3896,7 @@
   "category": "動物",
   "page": 33,
   "id": 390,
-  "audio": "audio/0390-hen.mp3",
+  "audio": "audio/reviewed/0390-314-9770-10650.mp3",
   "note": null
  },
  {
@@ -3906,7 +3906,7 @@
   "category": "身體部位",
   "page": 34,
   "id": 391,
-  "audio": "audio/0391-finger.mp3",
+  "audio": "audio/reviewed/0391-315-2010-2970.mp3",
   "note": null
  },
  {
@@ -3916,7 +3916,7 @@
   "category": "身體部位",
   "page": 34,
   "id": 392,
-  "audio": "audio/0392-mouth.mp3",
+  "audio": "audio/reviewed/0392-315-4470-5250.mp3",
   "note": null
  },
  {
@@ -3926,7 +3926,7 @@
   "category": "身體部位",
   "page": 34,
   "id": 393,
-  "audio": "audio/0393-neck.mp3",
+  "audio": "audio/reviewed/0393-315-6910-7680.mp3",
   "note": null
  },
  {
@@ -3936,7 +3936,7 @@
   "category": "身體部位",
   "page": 34,
   "id": 394,
-  "audio": "audio/0394-toe.mp3",
+  "audio": "audio/reviewed/0394-315-9190-9890.mp3",
   "note": null
  },
  {
@@ -3946,7 +3946,7 @@
   "category": "人與家庭",
   "page": 34,
   "id": 395,
-  "audio": null,
+  "audio": "audio/reviewed/0395-316-2190-3240.mp3",
   "note": null
  },
  {
@@ -3956,7 +3956,7 @@
   "category": "人與家庭",
   "page": 34,
   "id": 396,
-  "audio": "audio/0396-son.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -3966,7 +3966,7 @@
   "category": "人與家庭",
   "page": 34,
   "id": 397,
-  "audio": "audio/0397-people.mp3",
+  "audio": "audio/reviewed/0397-316-6990-7870.mp3",
   "note": null
  },
  {
@@ -3976,7 +3976,7 @@
   "category": "人與家庭",
   "page": 34,
   "id": 398,
-  "audio": "audio/0398-person.mp3",
+  "audio": "audio/reviewed/0398-316-9470-10330.mp3",
   "note": null
  },
  {
@@ -3996,7 +3996,7 @@
   "category": "食物",
   "page": 34,
   "id": 400,
-  "audio": null,
+  "audio": "audio/reviewed/0400-317-4080-4400.mp3",
   "note": null
  },
  {
@@ -4006,7 +4006,7 @@
   "category": "食物",
   "page": 34,
   "id": 401,
-  "audio": "audio/0401-candy.mp3",
+  "audio": "audio/reviewed/0401-317-6530-7230.mp3",
   "note": null
  },
  {
@@ -4016,7 +4016,7 @@
   "category": "食物",
   "page": 34,
   "id": 402,
-  "audio": "audio/0402-chocolate.mp3",
+  "audio": "audio/reviewed/0402-317-9100-9820.mp3",
   "note": null
  },
  {
@@ -4026,7 +4026,7 @@
   "category": "食物",
   "page": 35,
   "id": 403,
-  "audio": "audio/0403-coffee.mp3",
+  "audio": "audio/reviewed/0403-317-11640-12670.mp3",
   "note": null
  },
  {
@@ -4036,7 +4036,7 @@
   "category": "食物",
   "page": 35,
   "id": 404,
-  "audio": "audio/0404-cookie.mp3",
+  "audio": "audio/reviewed/0404-317-14240-14890.mp3",
   "note": null
  },
  {
@@ -4046,7 +4046,7 @@
   "category": "食物",
   "page": 35,
   "id": 405,
-  "audio": "audio/0405-ham.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -4056,7 +4056,7 @@
   "category": "食物",
   "page": 35,
   "id": 406,
-  "audio": "audio/0406-hamburger.mp3",
+  "audio": "audio/reviewed/0406-317-18710-19680.mp3",
   "note": null
  },
  {
@@ -4066,7 +4066,7 @@
   "category": "食物",
   "page": 35,
   "id": 407,
-  "audio": "audio/0407-hot-dog.mp3",
+  "audio": "audio/reviewed/0407-317-21310-22310.mp3",
   "note": null
  },
  {
@@ -4076,7 +4076,7 @@
   "category": "食物",
   "page": 35,
   "id": 408,
-  "audio": "audio/0408-meat.mp3",
+  "audio": "audio/reviewed/0408-317-23990-24960.mp3",
   "note": null
  },
  {
@@ -4086,7 +4086,7 @@
   "category": "食物",
   "page": 35,
   "id": 409,
-  "audio": "audio/0409-menu.mp3",
+  "audio": "audio/reviewed/0409-317-26210-27320.mp3",
   "note": null
  },
  {
@@ -4096,7 +4096,7 @@
   "category": "食物",
   "page": 35,
   "id": 410,
-  "audio": "audio/0410-pie.mp3",
+  "audio": "audio/reviewed/0410-317-28990-29660.mp3",
   "note": null
  },
  {
@@ -4106,7 +4106,7 @@
   "category": "食物",
   "page": 35,
   "id": 411,
-  "audio": "audio/0411-sandwich.mp3",
+  "audio": "audio/reviewed/0411-317-31480-32680.mp3",
   "note": null
  },
  {
@@ -4116,7 +4116,7 @@
   "category": "食物",
   "page": 35,
   "id": 412,
-  "audio": "audio/0412-soup.mp3",
+  "audio": "audio/reviewed/0412-317-34040-34790.mp3",
   "note": null
  },
  {
@@ -4126,7 +4126,7 @@
   "category": "地點",
   "page": 35,
   "id": 413,
-  "audio": "audio/0413-dining-room.mp3",
+  "audio": "audio/reviewed/0413-318-1390-2870.mp3",
   "note": null
  },
  {
@@ -4136,7 +4136,7 @@
   "category": "地點",
   "page": 35,
   "id": 414,
-  "audio": "audio/0414-living-room.mp3",
+  "audio": "audio/reviewed/0414-318-4550-5660.mp3",
   "note": null
  },
  {
@@ -4146,7 +4146,7 @@
   "category": "地點",
   "page": 35,
   "id": 415,
-  "audio": "audio/0415-office.mp3",
+  "audio": "audio/reviewed/0415-318-7240-8180.mp3",
   "note": null
  },
  {
@@ -4156,7 +4156,7 @@
   "category": "地點",
   "page": 35,
   "id": 416,
-  "audio": "audio/0416-room.mp3",
+  "audio": "audio/reviewed/0416-318-10110-10970.mp3",
   "note": null
  },
  {
@@ -4166,7 +4166,7 @@
   "category": "家具、家飾品",
   "page": 36,
   "id": 417,
-  "audio": "audio/0417-couch.mp3",
+  "audio": "audio/reviewed/0417-319-2890-3850.mp3",
   "note": null
  },
  {
@@ -4176,7 +4176,7 @@
   "category": "家具、家飾品",
   "page": 36,
   "id": 418,
-  "audio": null,
+  "audio": "audio/reviewed/0418-319-5340-6280.mp3",
   "note": null
  },
  {
@@ -4186,7 +4186,7 @@
   "category": "家具、家飾品",
   "page": 36,
   "id": 419,
-  "audio": "audio/0419-lamp.mp3",
+  "audio": null,
   "note": null
  },
  {
@@ -4196,7 +4196,7 @@
   "category": "家具、家飾品",
   "page": 36,
   "id": 420,
-  "audio": "audio/0420-window.mp3",
+  "audio": "audio/reviewed/0420-319-10480-11510.mp3",
   "note": null
  },
  {
@@ -4206,7 +4206,7 @@
   "category": "衣物、配件",
   "page": 36,
   "id": 421,
-  "audio": "audio/0421-dress.mp3",
+  "audio": "audio/reviewed/0421-320-2930-3930.mp3",
   "note": null
  },
  {
@@ -4216,7 +4216,7 @@
   "category": "衣物、配件",
   "page": 36,
   "id": 422,
-  "audio": "audio/0422-glasses.mp3",
+  "audio": "audio/reviewed/0422-320-6080-7240.mp3",
   "note": null
  },
  {
@@ -4226,7 +4226,7 @@
   "category": "衣物、配件",
   "page": 36,
   "id": 423,
-  "audio": "audio/0423-jeans.mp3",
+  "audio": "audio/reviewed/0423-320-8520-9710.mp3",
   "note": null
  },
  {
@@ -4236,7 +4236,7 @@
   "category": "衣物、配件",
   "page": 36,
   "id": 424,
-  "audio": "audio/0424-pants.mp3",
+  "audio": "audio/reviewed/0424-320-11390-11990.mp3",
   "note": null
  },
  {
@@ -4246,7 +4246,7 @@
   "category": "科技",
   "page": 36,
   "id": 425,
-  "audio": null,
+  "audio": "audio/reviewed/0425-321-1860-2980.mp3",
   "note": null
  },
  {
@@ -4256,7 +4256,7 @@
   "category": "科技",
   "page": 36,
   "id": 426,
-  "audio": null,
+  "audio": "audio/reviewed/0426-321-4490-5600.mp3",
   "note": null
  },
  {
@@ -4266,7 +4266,7 @@
   "category": "學校",
   "page": 37,
   "id": 427,
-  "audio": "audio/0427-blackboard.mp3",
+  "audio": "audio/reviewed/0427-322-1460-2980.mp3",
   "note": null
  },
  {
@@ -4286,7 +4286,7 @@
   "category": "學校",
   "page": 37,
   "id": 429,
-  "audio": "audio/0429-classmate.mp3",
+  "audio": "audio/reviewed/0429-322-7070-8320.mp3",
   "note": null
  },
  {
@@ -4296,7 +4296,7 @@
   "category": "學校",
   "page": 37,
   "id": 430,
-  "audio": "audio/0430-classroom.mp3",
+  "audio": "audio/reviewed/0430-322-10030-11060.mp3",
   "note": null
  },
  {
@@ -4306,7 +4306,7 @@
   "category": "學校",
   "page": 37,
   "id": 431,
-  "audio": "audio/0431-notebook.mp3",
+  "audio": "audio/reviewed/0431-322-12720-13510.mp3",
   "note": null
  },
  {
@@ -4316,7 +4316,7 @@
   "category": "學校",
   "page": 37,
   "id": 432,
-  "audio": null,
+  "audio": "audio/reviewed/0432-322-15430-16050.mp3",
   "note": null
  },
  {
@@ -4326,7 +4326,7 @@
   "category": "學校",
   "page": 37,
   "id": 433,
-  "audio": "audio/0433-test.mp3",
+  "audio": "audio/reviewed/0433-322-18980-19570.mp3",
   "note": null
  },
  {
@@ -4336,7 +4336,7 @@
   "category": "學校",
   "page": 37,
   "id": 434,
-  "audio": "audio/0434-whiteboard.mp3",
+  "audio": "audio/reviewed/0434-322-21370-22470.mp3",
   "note": null
  },
  {
@@ -4346,7 +4346,7 @@
   "category": "健康",
   "page": 37,
   "id": 435,
-  "audio": null,
+  "audio": "audio/reviewed/0435-323-2050-2950.mp3",
   "note": null
  },
  {
@@ -4356,7 +4356,7 @@
   "category": "健康",
   "page": 37,
   "id": 436,
-  "audio": "audio/0436-medicine.mp3",
+  "audio": null,
   "note": null
  },
  {
