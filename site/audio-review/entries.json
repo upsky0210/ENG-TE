@@ -6835,10 +6835,13 @@
    "start": 4.79,
    "end": 5.65,
    "context": 0,
-   "clip": "audio-review/candidates/0438-401-4790-5650.mp3",
+   "clip": "audio/synthetic/0438.mp3",
    "old": "audio/0438-fifth.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「th。」 · 切片 CTC「faith」 · 切片 Whisper「Thieves.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · fifth · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「th。」 · 切片 CTC「faith」 · 切片 Whisper「Thieves.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0438-401-4790-5650.mp3",
+   "spokenText": "fifth",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 439,
@@ -6850,10 +6853,13 @@
    "start": 7.27,
    "end": 7.86,
    "context": 0,
-   "clip": "audio-review/candidates/0439-401-7270-7860.mp3",
+   "clip": "audio/synthetic/0439.mp3",
    "old": "audio/0439-sixth.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「th。」 · 切片 Whisper「Thanks.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · sixth · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「th。」 · 切片 Whisper「Thanks.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0439-401-7270-7860.mp3",
+   "spokenText": "sixth",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 440,
@@ -6895,10 +6901,13 @@
    "start": 11.96,
    "end": 12.64,
    "context": 0,
-   "clip": "audio-review/candidates/0442-401-11960-12640.mp3",
+   "clip": "audio/synthetic/0442.mp3",
    "old": "audio/0442-ninth.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「th。」 · 切片 CTC「et」 · 切片 Whisper「Eat.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · ninth · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「th。」 · 切片 CTC「et」 · 切片 Whisper「Eat.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0442-401-11960-12640.mp3",
+   "spokenText": "ninth",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 443,
@@ -7180,10 +7189,13 @@
    "start": 27.53,
    "end": 28.3,
    "context": 25.55,
-   "clip": "audio-review/candidates/0461-403-27530-28300.mp3",
+   "clip": "audio/synthetic/0461.mp3",
    "old": "audio/0461-grow.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「grow，」 · 切片 CTC「grrel」 · 切片 Whisper「Growl.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · grow · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「grow，」 · 切片 CTC「grrel」 · 切片 Whisper「Growl.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0461-403-27530-28300.mp3",
+   "spokenText": "grow",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 462,
@@ -7270,10 +7282,13 @@
    "start": 41.49,
    "end": 41.95,
    "context": 39.25,
-   "clip": "audio-review/candidates/0467-403-41490-41950.mp3",
+   "clip": "audio/synthetic/0467.mp3",
    "old": "audio/0467-kick.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「kick,」 · 切片 Whisper「key.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · kick · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「kick,」 · 切片 Whisper「key.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0467-403-41490-41950.mp3",
+   "spokenText": "kick",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 468,
@@ -7285,10 +7300,13 @@
    "start": 43.66,
    "end": 44.15,
    "context": 41.57,
-   "clip": "audio-review/candidates/0468-403-43660-44150.mp3",
+   "clip": "audio/synthetic/0468.mp3",
    "old": "audio/0468-knock.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「knock,」 · 切片 CTC「non」 · 切片 Whisper「Not.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · knock · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「knock,」 · 切片 CTC「non」 · 切片 Whisper「Not.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0468-403-43660-44150.mp3",
+   "spokenText": "knock",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 469,
@@ -7300,10 +7318,13 @@
    "start": 45.74,
    "end": 46.45,
    "context": 43.81,
-   "clip": "audio-review/candidates/0469-403-45740-46450.mp3",
+   "clip": "audio/synthetic/0469.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「no,」 · 切片 CTC「no」 · 切片 Whisper「No.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · know · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「no,」 · 切片 CTC「no」 · 切片 Whisper「No.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0469-403-45740-46450.mp3",
+   "spokenText": "know",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 470,
@@ -7345,10 +7366,13 @@
    "start": 53.72,
    "end": 54.64,
    "context": 50.47,
-   "clip": "audio-review/candidates/0472-403-53720-54640.mp3",
+   "clip": "audio/synthetic/0472.mp3",
    "old": "audio/0472-lose.mp3",
-   "status": "pending",
-   "evidence": "切片 CTC「lose」 · 切片 Whisper「Do's.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · lose (/luz/) · Microsoft Zira (en-US) · 原音比對紀錄：切片 CTC「lose」 · 切片 Whisper「Do's.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0472-403-53720-54640.mp3",
+   "spokenText": "lose (/luz/)",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 473,
@@ -7360,10 +7384,13 @@
    "start": 55.93,
    "end": 56.51,
    "context": 50.47,
-   "clip": "audio-review/candidates/0473-403-55930-56510.mp3",
+   "clip": "audio/synthetic/0473.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「nod,」 · 切片 CTC「none」 · 切片 Whisper「Not.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · nod · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「nod,」 · 切片 CTC「none」 · 切片 Whisper「Not.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0473-403-55930-56510.mp3",
+   "spokenText": "nod",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 474,
@@ -7540,10 +7567,13 @@
    "start": 1.63,
    "end": 2.6,
    "context": 0,
-   "clip": "audio-review/candidates/0485-404-1630-2600.mp3",
+   "clip": "audio/synthetic/0485.mp3",
    "old": "audio/0485-block.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「block，。」 · 切片 CTC「la」 · 切片 Whisper「Blah.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · block · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「block，。」 · 切片 CTC「la」 · 切片 Whisper「Blah.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0485-404-1630-2600.mp3",
+   "spokenText": "block",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 486,
@@ -7645,10 +7675,12 @@
    "start": null,
    "end": null,
    "context": 16.79,
-   "clip": null,
+   "clip": "audio/synthetic/0492.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · fun · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "fun",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 493,
@@ -7690,10 +7722,13 @@
    "start": 26.42,
    "end": 27.53,
    "context": 24.71,
-   "clip": "audio-review/candidates/0495-404-26420-27530.mp3",
+   "clip": "audio/synthetic/0495.mp3",
    "old": "audio/0495-hobby.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「hobbit，。」 · 切片 CTC「habit」 · 切片 Whisper「Hop it.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · hobby · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「hobbit，。」 · 切片 CTC「habit」 · 切片 Whisper「Hop it.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0495-404-26420-27530.mp3",
+   "spokenText": "hobby",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 496,
@@ -7765,10 +7800,13 @@
    "start": 39.95,
    "end": 41.35,
    "context": 38.41,
-   "clip": "audio-review/candidates/0500-404-39950-41350.mp3",
+   "clip": "audio/synthetic/0500.mp3",
    "old": "audio/0500-package.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「package」 · 切片 CTC「de packit」 · 切片 Whisper「in packet.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · package · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「package」 · 切片 CTC「de packit」 · 切片 Whisper「in packet.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0500-404-39950-41350.mp3",
+   "spokenText": "package",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 501,
@@ -8035,10 +8073,13 @@
    "start": 35.37,
    "end": 36.72,
    "context": 34.05,
-   "clip": "audio-review/candidates/0518-405-35370-36720.mp3",
+   "clip": "audio/synthetic/0518.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「medium」 · 切片 CTC「we gin」 · 切片 Whisper「Median」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · medium · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「medium」 · 切片 CTC「we gin」 · 切片 Whisper「Median」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0518-405-35370-36720.mp3",
+   "spokenText": "medium",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 519,
@@ -8080,10 +8121,13 @@
    "start": 42.65,
    "end": 43.66,
    "context": 40.77,
-   "clip": "audio-review/candidates/0521-405-42650-43660.mp3",
+   "clip": "audio/synthetic/0521.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「Won」 · 切片 CTC「oh」 · 切片 Whisper「Oh」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · own · Kokoro v1.0 am_michael · 原音比對紀錄：整節辨識「Won」 · 切片 CTC「oh」 · 切片 Whisper「Oh」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0521-405-42650-43660.mp3",
+   "spokenText": "own",
+   "voice": "Kokoro v1.0 am_michael"
   },
   {
    "id": 522,
@@ -8170,10 +8214,12 @@
    "start": null,
    "end": null,
    "context": 56.17,
-   "clip": null,
+   "clip": "audio/synthetic/0527.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · warm · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "warm",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 528,
@@ -8275,10 +8321,13 @@
    "start": 4.81,
    "end": 5.89,
    "context": 2.61,
-   "clip": "audio-review/candidates/0534-407-4810-5890.mp3",
+   "clip": "audio/synthetic/0534.mp3",
    "old": "audio/0534-o-clock.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「o'clock，」 · 切片 CTC「the clock」 · 切片 Whisper「A clock.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · o’clock · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「o'clock，」 · 切片 CTC「the clock」 · 切片 Whisper「A clock.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0534-407-4810-5890.mp3",
+   "spokenText": "o’clock",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 535,
@@ -8335,10 +8384,13 @@
    "start": 15.55,
    "end": 16.51,
    "context": 13.43,
-   "clip": "audio-review/candidates/0538-407-15550-16510.mp3",
+   "clip": "audio/synthetic/0538.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「year，」 · 切片 CTC「ere」 · 切片 Whisper「ear」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · year · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「year，」 · 切片 CTC「ere」 · 切片 Whisper「ear」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0538-407-15550-16510.mp3",
+   "spokenText": "year",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 539,
@@ -8395,10 +8447,13 @@
    "start": 8.76,
    "end": 9.54,
    "context": 6.87,
-   "clip": "audio-review/candidates/0542-408-8760-9540.mp3",
+   "clip": "audio/synthetic/0542.mp3",
    "old": "audio/0542-river.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「river,」 · 切片 CTC「rever」 · 切片 Whisper「Reaver」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · river · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「river,」 · 切片 CTC「rever」 · 切片 Whisper「Reaver」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0542-408-8760-9540.mp3",
+   "spokenText": "river",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 543,
@@ -8515,10 +8570,13 @@
    "start": 9.74,
    "end": 10.32,
    "context": 7.57,
-   "clip": "audio-review/candidates/0550-410-9740-10320.mp3",
+   "clip": "audio/synthetic/0550.mp3",
    "old": "audio/0550-bridge.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Bridge，,」 · 切片 CTC「brief」 · 切片 Whisper「Bree.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bridge · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Bridge，,」 · 切片 CTC「brief」 · 切片 Whisper「Bree.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0550-410-9740-10320.mp3",
+   "spokenText": "bridge",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 551,
@@ -8755,10 +8813,13 @@
    "start": 7.89,
    "end": 8.41,
    "context": 5.63,
-   "clip": "audio-review/candidates/0566-412-7890-8410.mp3",
+   "clip": "audio/synthetic/0566.mp3",
    "old": "audio/0566-frog.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「frog，」 · 切片 CTC「fro」 · 切片 Whisper「From」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · frog · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「frog，」 · 切片 CTC「fro」 · 切片 Whisper「From」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0566-412-7890-8410.mp3",
+   "spokenText": "frog",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 567,
@@ -8905,10 +8966,13 @@
    "start": 1.92,
    "end": 3.27,
    "context": 0,
-   "clip": "audio-review/candidates/0576-414-1920-3270.mp3",
+   "clip": "audio/synthetic/0576.mp3",
    "old": "audio/0576-aunt.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Ant」 · 切片 CTC「gem ant」 · 切片 Whisper「End.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · aunt · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「Ant」 · 切片 CTC「gem ant」 · 切片 Whisper「End.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0576-414-1920-3270.mp3",
+   "spokenText": "aunt",
+   "voice": "Kokoro v1.0 af_heart"
   },
   {
    "id": 577,
@@ -8980,10 +9044,12 @@
    "start": null,
    "end": null,
    "context": 21.83,
-   "clip": null,
+   "clip": "audio/synthetic/0581.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · woman · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "woman",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 582,
@@ -9325,10 +9391,13 @@
    "start": 8.12,
    "end": 8.65,
    "context": 6.11,
-   "clip": "audio-review/candidates/0604-420-8120-8650.mp3",
+   "clip": "audio/synthetic/0604.mp3",
    "old": "audio/0604-shirt.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「shirt,」 · 切片 CTC「cure」 · 切片 Whisper「Sure.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · shirt · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「shirt,」 · 切片 CTC「cure」 · 切片 Whisper「Sure.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0604-420-8120-8650.mp3",
+   "spokenText": "shirt",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 605,
@@ -9370,10 +9439,13 @@
    "start": 15.17,
    "end": 15.69,
    "context": 13.15,
-   "clip": "audio-review/candidates/0607-420-15170-15690.mp3",
+   "clip": "audio/synthetic/0607.mp3",
    "old": "audio/0607-socks.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「socks,」 · 切片 CTC「sou」 · 切片 Whisper「SUCK」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · socks · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「socks,」 · 切片 CTC「sou」 · 切片 Whisper「SUCK」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0607-420-15170-15690.mp3",
+   "spokenText": "socks",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 608,
@@ -9415,10 +9487,13 @@
    "start": 24.2,
    "end": 24.76,
    "context": 20.57,
-   "clip": "audio-review/candidates/0610-420-24200-24760.mp3",
+   "clip": "audio/synthetic/0610.mp3",
    "old": "audio/0610-vest.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「vest,」 · 切片 CTC「bess」 · 切片 Whisper「This.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · vest · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「vest,」 · 切片 CTC「bess」 · 切片 Whisper「This.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0610-420-24200-24760.mp3",
+   "spokenText": "vest",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 611,
@@ -9475,10 +9550,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0614.mp3",
    "old": "audio/0614-camera.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · camera · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "camera",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 615,
@@ -9565,10 +9642,13 @@
    "start": 7.27,
    "end": 7.91,
    "context": 5.11,
-   "clip": "audio-review/candidates/0620-423-7270-7910.mp3",
+   "clip": "audio/synthetic/0620.mp3",
    "old": "audio/0620-grade.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「grade，,」 · 切片 CTC「grave」 · 切片 Whisper「Great.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · grade · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「grade，,」 · 切片 CTC「grave」 · 切片 Whisper「Great.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0620-423-7270-7910.mp3",
+   "spokenText": "grade",
+   "voice": "Kokoro v1.0 af_heart"
   },
   {
    "id": 621,
@@ -9610,10 +9690,13 @@
    "start": 16.14,
    "end": 16.91,
    "context": 14.11,
-   "clip": "audio-review/candidates/0623-423-16140-16910.mp3",
+   "clip": "audio/synthetic/0623.mp3",
    "old": "audio/0623-lesson.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「listen，,」 · 切片 CTC「lesson」 · 切片 Whisper「Listen.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · lesson · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「listen，,」 · 切片 CTC「lesson」 · 切片 Whisper「Listen.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0623-423-16140-16910.mp3",
+   "spokenText": "lesson",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 624,
@@ -9715,10 +9798,13 @@
    "start": 1.82,
    "end": 2.97,
    "context": 0,
-   "clip": "audio-review/candidates/0630-424-1820-2970.mp3",
+   "clip": "audio/synthetic/0630.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「bob、」 · 切片 CTC「bah」 · 切片 Whisper「ball」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bowl · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「bob、」 · 切片 CTC「bah」 · 切片 Whisper「ball」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0630-424-1820-2970.mp3",
+   "spokenText": "bowl",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 631,
@@ -9775,10 +9861,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0634.mp3",
    "old": "audio/0634-any.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · any · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "any",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 635,
@@ -10075,10 +10163,13 @@
    "start": 17.88,
    "end": 18.75,
    "context": 15.09,
-   "clip": "audio-review/candidates/0654-503-17880-18750.mp3",
+   "clip": "audio/synthetic/0654.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「To.」 · 切片 CTC「soon」 · 切片 Whisper「Two.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · too · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「To.」 · 切片 CTC「soon」 · 切片 Whisper「Two.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0654-503-17880-18750.mp3",
+   "spokenText": "too",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 655,
@@ -10225,10 +10316,13 @@
    "start": 28.31,
    "end": 30.92,
    "context": 27.11,
-   "clip": "audio-review/candidates/0664-504-28310-30920.mp3",
+   "clip": "audio/synthetic/0664.mp3",
    "old": "audio/0664-blow.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Blow」 · 切片 CTC「shoot blow」 · 切片 Whisper「She blow」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · blow · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Blow」 · 切片 CTC「shoot blow」 · 切片 Whisper「She blow」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0664-504-28310-30920.mp3",
+   "spokenText": "blow",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 665,
@@ -10285,10 +10379,13 @@
    "start": 43.25,
    "end": 45.42,
    "context": 40.39,
-   "clip": "audio-review/candidates/0668-504-43250-45420.mp3",
+   "clip": "audio/synthetic/0668.mp3",
    "old": "audio/0668-can-could.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Can CUT」 · 切片 CTC「can't good」 · 切片 Whisper「can, could」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · can, could · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Can CUT」 · 切片 CTC「can't good」 · 切片 Whisper「can, could」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0668-504-43250-45420.mp3",
+   "spokenText": "can, could",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 669,
@@ -10450,10 +10547,12 @@
    "start": null,
    "end": null,
    "context": 82.29,
-   "clip": null,
+   "clip": "audio/synthetic/0679.mp3",
    "old": "audio/0679-die.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · die · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "die",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 680,
@@ -10525,10 +10624,13 @@
    "start": 105.42,
    "end": 106.72,
    "context": 103.17,
-   "clip": "audio-review/candidates/0684-504-105420-106720.mp3",
+   "clip": "audio/synthetic/0684.mp3",
    "old": "audio/0684-find.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Find」 · 切片 CTC「y」 · 切片 Whisper「Fine.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · find · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Find」 · 切片 CTC「y」 · 切片 Whisper「Fine.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0684-504-105420-106720.mp3",
+   "spokenText": "find",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 685,
@@ -10615,10 +10717,12 @@
    "start": null,
    "end": null,
    "context": 109.73,
-   "clip": null,
+   "clip": "audio/synthetic/0690.mp3",
    "old": "audio/0690-invite.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · invite · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "invite",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 691,
@@ -10735,10 +10839,13 @@
    "start": 152.41,
    "end": 153.41,
    "context": 146.63,
-   "clip": "audio-review/candidates/0698-504-152410-153410.mp3",
+   "clip": "audio/synthetic/0698.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「sell」 · 切片 CTC「fail」 · 切片 Whisper「still」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · sell · Kokoro v1.0 am_michael · 原音比對紀錄：整節辨識「sell」 · 切片 CTC「fail」 · 切片 Whisper「still」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0698-504-152410-153410.mp3",
+   "spokenText": "sell",
+   "voice": "Kokoro v1.0 am_michael"
   },
   {
    "id": 699,
@@ -10870,10 +10977,13 @@
    "start": 4.0,
    "end": 5.17,
    "context": 2.23,
-   "clip": "audio-review/candidates/0707-505-4000-5170.mp3",
+   "clip": "audio/synthetic/0707.mp3",
    "old": "audio/0707-bell.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Bell」 · 切片 CTC「bal」 · 切片 Whisper「Bail」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bell · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Bell」 · 切片 CTC「bal」 · 切片 Whisper「Bail」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0707-505-4000-5170.mp3",
+   "spokenText": "bell",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 708,
@@ -10915,10 +11025,13 @@
    "start": 12.85,
    "end": 13.95,
    "context": 10.15,
-   "clip": "audio-review/candidates/0710-505-12850-13950.mp3",
+   "clip": "audio/synthetic/0710.mp3",
    "old": "audio/0710-candle.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Candle」 · 切片 CTC「cantholf」 · 切片 Whisper「Kento.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · candle · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Candle」 · 切片 CTC「cantholf」 · 切片 Whisper「Kento.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0710-505-12850-13950.mp3",
+   "spokenText": "candle",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 711,
@@ -10945,10 +11058,13 @@
    "start": 19.57,
    "end": 20.34,
    "context": 16.67,
-   "clip": "audio-review/candidates/0712-505-19570-20340.mp3",
+   "clip": "audio/synthetic/0712.mp3",
    "old": "audio/0712-comb.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Com」 · 切片 CTC「calm」 · 切片 Whisper「Calm.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · comb (/koʊm/) · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Com」 · 切片 CTC「calm」 · 切片 Whisper「Calm.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0712-505-19570-20340.mp3",
+   "spokenText": "comb (/koʊm/)",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 713,
@@ -11230,10 +11346,13 @@
    "start": 83.88,
    "end": 86.01,
    "context": 81.49,
-   "clip": "audio-review/candidates/0731-505-83880-86010.mp3",
+   "clip": "audio/synthetic/0731.mp3",
    "old": "audio/0731-price.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Price」 · 切片 CTC「an price」 · 切片 Whisper「And price.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · price · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Price」 · 切片 CTC「an price」 · 切片 Whisper「And price.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0731-505-83880-86010.mp3",
+   "spokenText": "price",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 732,
@@ -11425,10 +11544,12 @@
    "start": null,
    "end": null,
    "context": 21.63,
-   "clip": null,
+   "clip": "audio/synthetic/0744.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · dear · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "dear",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 745,
@@ -11455,10 +11576,13 @@
    "start": 31.07,
    "end": 32.81,
    "context": 28.97,
-   "clip": "audio-review/candidates/0746-506-31070-32810.mp3",
+   "clip": "audio/synthetic/0746.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「dirty」 · 切片 CTC「dirntee」 · 切片 Whisper「30.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · dirty · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「dirty」 · 切片 CTC「dirntee」 · 切片 Whisper「30.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0746-506-31070-32810.mp3",
+   "spokenText": "dirty",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 747,
@@ -11620,10 +11744,13 @@
    "start": 70.91,
    "end": 71.79,
    "context": 67.71,
-   "clip": "audio-review/candidates/0757-506-70910-71790.mp3",
+   "clip": "audio/synthetic/0757.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「full,」 · 切片 CTC「fool」 · 切片 Whisper「Fool.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · full · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「full,」 · 切片 CTC「fool」 · 切片 Whisper「Fool.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0757-506-70910-71790.mp3",
+   "spokenText": "full",
+   "voice": "Kokoro v1.0 af_heart"
   },
   {
    "id": 758,
@@ -11965,10 +12092,13 @@
    "start": 5.62,
    "end": 6.42,
    "context": 3.51,
-   "clip": "audio-review/candidates/0780-508-5620-6420.mp3",
+   "clip": "audio/synthetic/0780.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「these，」 · 切片 CTC「leav」 · 切片 Whisper「Lease.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · these · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「these，」 · 切片 CTC「leav」 · 切片 Whisper「Lease.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0780-508-5620-6420.mp3",
+   "spokenText": "these",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 781,
@@ -12325,10 +12455,13 @@
    "start": 4.91,
    "end": 5.83,
    "context": 2.73,
-   "clip": "audio-review/candidates/0804-512-4910-5830.mp3",
+   "clip": "audio/synthetic/0804.mp3",
    "old": "audio/0804-hill.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「hill,」 · 切片 CTC「hel」 · 切片 Whisper「Heel」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · hill · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「hill,」 · 切片 CTC「hel」 · 切片 Whisper「Heel」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0804-512-4910-5830.mp3",
+   "spokenText": "hill",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 805,
@@ -12370,10 +12503,13 @@
    "start": 14.45,
    "end": 15.6,
    "context": 11.81,
-   "clip": "audio-review/candidates/0807-512-14450-15600.mp3",
+   "clip": "audio/synthetic/0807.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「typhoon,」 · 切片 CTC「time ful」 · 切片 Whisper「Chai Fu」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · typhoon · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「typhoon,」 · 切片 CTC「time ful」 · 切片 Whisper「Chai Fu」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0807-512-14450-15600.mp3",
+   "spokenText": "typhoon",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 808,
@@ -12385,10 +12521,13 @@
    "start": 17.5,
    "end": 18.2,
    "context": 15.13,
-   "clip": "audio-review/candidates/0808-512-17500-18200.mp3",
+   "clip": "audio/synthetic/0808.mp3",
    "old": "audio/0808-wind.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「wind,」 · 切片 CTC「wit」 · 切片 Whisper「Win.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · wind (/wɪnd/) · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「wind,」 · 切片 CTC「wit」 · 切片 Whisper「Win.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0808-512-17500-18200.mp3",
+   "spokenText": "wind (/wɪnd/)",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 809,
@@ -12565,10 +12704,13 @@
    "start": 15.75,
    "end": 16.01,
    "context": 12.27,
-   "clip": "audio-review/candidates/0820-515-15750-16010.mp3",
+   "clip": "audio/synthetic/0820.mp3",
    "old": "audio/0820-gym.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Gym」 · 切片 Whisper「team.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · gym · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Gym」 · 切片 Whisper「team.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0820-515-15750-16010.mp3",
+   "spokenText": "gym",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 821,
@@ -12715,10 +12857,13 @@
    "start": 1.28,
    "end": 2.39,
    "context": 0,
-   "clip": "audio-review/candidates/0830-517-1280-2390.mp3",
+   "clip": "audio/synthetic/0830.mp3",
    "old": "audio/0830-bug.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Bug，」 · 切片 CTC「buth」 · 切片 Whisper「Buh」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bug · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Bug，」 · 切片 CTC「buth」 · 切片 Whisper「Buh」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0830-517-1280-2390.mp3",
+   "spokenText": "bug",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 831,
@@ -12970,10 +13115,13 @@
    "start": 4.73,
    "end": 5.85,
    "context": 2.69,
-   "clip": "audio-review/candidates/0847-520-4730-5850.mp3",
+   "clip": "audio/synthetic/0847.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「Dodgebow」 · 切片 CTC「dutch bull」 · 切片 Whisper「Touch bowl.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · dodge ball · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Dodgebow」 · 切片 CTC「dutch bull」 · 切片 Whisper「Touch bowl.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0847-520-4730-5850.mp3",
+   "spokenText": "dodge ball",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 848,
@@ -12985,10 +13133,13 @@
    "start": 7.99,
    "end": 8.81,
    "context": 5.45,
-   "clip": "audio-review/candidates/0848-520-7990-8810.mp3",
+   "clip": "audio/synthetic/0848.mp3",
    "old": "audio/0848-soccer.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Sucker」 · 切片 CTC「sto er」 · 切片 Whisper「Sucker」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · soccer · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Sucker」 · 切片 CTC「sto er」 · 切片 Whisper「Sucker」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0848-520-7990-8810.mp3",
+   "spokenText": "soccer",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 849,
@@ -13060,10 +13211,13 @@
    "start": 10.03,
    "end": 11.06,
    "context": 7.67,
-   "clip": "audio-review/candidates/0853-521-10030-11060.mp3",
+   "clip": "audio/synthetic/0853.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「Dumpling，」 · 切片 CTC「don't wait」 · 切片 Whisper「Don't play.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · dumpling · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Dumpling，」 · 切片 CTC「don't wait」 · 切片 Whisper「Don't play.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0853-521-10030-11060.mp3",
+   "spokenText": "dumpling",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 854,
@@ -13150,10 +13304,13 @@
    "start": 27.68,
    "end": 30.11,
    "context": 23.01,
-   "clip": "audio-review/candidates/0859-521-27680-30110.mp3",
+   "clip": "audio/synthetic/0859.mp3",
    "old": "audio/0859-pumpkin.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Pumpkin」 · 切片 CTC「two poum king」 · 切片 Whisper「Zi, Pumpkin」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · pumpkin · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Pumpkin」 · 切片 CTC「two poum king」 · 切片 Whisper「Zi, Pumpkin」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0859-521-27680-30110.mp3",
+   "spokenText": "pumpkin",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 860,
@@ -13165,10 +13322,13 @@
    "start": 30.91,
    "end": 33.44,
    "context": 29.67,
-   "clip": "audio-review/candidates/0860-521-30910-33440.mp3",
+   "clip": "audio/synthetic/0860.mp3",
    "old": "audio/0860-salt.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Salt」 · 切片 CTC「wan ot」 · 切片 Whisper「Qua Thought」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · salt · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Salt」 · 切片 CTC「wan ot」 · 切片 Whisper「Qua Thought」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0860-521-30910-33440.mp3",
+   "spokenText": "salt",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 861,
@@ -13225,10 +13385,13 @@
    "start": 43.79,
    "end": 46.03,
    "context": 42.71,
-   "clip": "audio-review/candidates/0864-521-43790-46030.mp3",
+   "clip": "audio/synthetic/0864.mp3",
    "old": "audio/0864-tomato.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Tomato」 · 切片 CTC「the tomato」 · 切片 Whisper「zi tomato」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · tomato · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Tomato」 · 切片 CTC「the tomato」 · 切片 Whisper「zi tomato」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0864-521-43790-46030.mp3",
+   "spokenText": "tomato",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 865,
@@ -13660,10 +13823,13 @@
    "start": 10.35,
    "end": 11.09,
    "context": 7.95,
-   "clip": "audio-review/candidates/0893-528-10350-11090.mp3",
+   "clip": "audio/synthetic/0893.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「learn，」 · 切片 CTC「te」 · 切片 Whisper「dirt」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · learn · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「learn，」 · 切片 CTC「te」 · 切片 Whisper「dirt」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0893-528-10350-11090.mp3",
+   "spokenText": "learn",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 894,
@@ -13750,10 +13916,12 @@
    "start": null,
    "end": null,
    "context": 27.77,
-   "clip": null,
+   "clip": "audio/synthetic/0899.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · seesaw · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "seesaw",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 900,
@@ -14110,10 +14278,13 @@
    "start": 18.17,
    "end": 19.56,
    "context": 15.43,
-   "clip": "audio-review/candidates/0923-602-18170-19560.mp3",
+   "clip": "audio/synthetic/0923.mp3",
    "old": "audio/0923-and.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「and，」 · 切片 CTC「and the」 · 切片 Whisper「End.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · and · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「and，」 · 切片 CTC「and the」 · 切片 Whisper「End.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0923-602-18170-19560.mp3",
+   "spokenText": "and",
+   "voice": "Kokoro v1.0 af_heart"
   },
   {
    "id": 924,
@@ -14230,10 +14401,13 @@
    "start": 51.26,
    "end": 52.29,
    "context": 48.65,
-   "clip": "audio-review/candidates/0931-602-51260-52290.mp3",
+   "clip": "audio/synthetic/0931.mp3",
    "old": "audio/0931-of.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「off」 · 切片 CTC「oh」 · 切片 Whisper「Off.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · of · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「off」 · 切片 CTC「oh」 · 切片 Whisper「Off.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0931-602-51260-52290.mp3",
+   "spokenText": "of",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 932,
@@ -14260,10 +14434,13 @@
    "start": 60.81,
    "end": 62.66,
    "context": 55.35,
-   "clip": "audio-review/candidates/0933-602-60810-62660.mp3",
+   "clip": "audio/synthetic/0933.mp3",
    "old": "audio/0933-over.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「all over」 · 切片 CTC「olver」 · 切片 Whisper「Oliver.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · over · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「all over」 · 切片 CTC「olver」 · 切片 Whisper「Oliver.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0933-602-60810-62660.mp3",
+   "spokenText": "over",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 934,
@@ -14290,10 +14467,13 @@
    "start": 71.49,
    "end": 72.65,
    "context": 67.51,
-   "clip": "audio-review/candidates/0935-602-71490-72650.mp3",
+   "clip": "audio/synthetic/0935.mp3",
    "old": "audio/0935-than.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「then」 · 切片 CTC「then」 · 切片 Whisper「then」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · than · Kokoro v1.0 am_michael · 原音比對紀錄：整節辨識「then」 · 切片 CTC「then」 · 切片 Whisper「then」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0935-602-71490-72650.mp3",
+   "spokenText": "than",
+   "voice": "Kokoro v1.0 am_michael"
   },
   {
    "id": 936,
@@ -14320,10 +14500,13 @@
    "start": 80.91,
    "end": 82.04,
    "context": 77.73,
-   "clip": "audio-review/candidates/0937-602-80910-82040.mp3",
+   "clip": "audio/synthetic/0937.mp3",
    "old": "audio/0937-whether.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「whether」 · 切片 CTC「rather」 · 切片 Whisper「weather」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · whether · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「whether」 · 切片 CTC「rather」 · 切片 Whisper「weather」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0937-602-80910-82040.mp3",
+   "spokenText": "whether",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 938,
@@ -14515,10 +14698,13 @@
    "start": 43.82,
    "end": 45.89,
    "context": 41.69,
-   "clip": "audio-review/candidates/0950-603-43820-45890.mp3",
+   "clip": "audio/synthetic/0950.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「soon」 · 切片 CTC「son」 · 切片 Whisper「Sun.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · soon · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「soon」 · 切片 CTC「son」 · 切片 Whisper「Sun.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0950-603-43820-45890.mp3",
+   "spokenText": "soon",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 951,
@@ -14530,10 +14716,13 @@
    "start": 46.94,
    "end": 49.32,
    "context": 45.43,
-   "clip": "audio-review/candidates/0951-603-46940-49320.mp3",
+   "clip": "audio/synthetic/0951.mp3",
    "old": "audio/0951-still.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「still」 · 切片 CTC「steel」 · 切片 Whisper「Steel.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · still · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「still」 · 切片 CTC「steel」 · 切片 Whisper「Steel.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0951-603-46940-49320.mp3",
+   "spokenText": "still",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 952,
@@ -14575,10 +14764,12 @@
    "start": null,
    "end": null,
    "context": 57.73,
-   "clip": null,
+   "clip": "audio/synthetic/0954.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · will · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "will",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 955,
@@ -14695,10 +14886,13 @@
    "start": 26.34,
    "end": 27.35,
    "context": 23.19,
-   "clip": "audio-review/candidates/0962-604-26340-27350.mp3",
+   "clip": "audio/synthetic/0962.mp3",
    "old": "audio/0962-bring.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「bring，」 · 切片 CTC「rol」 · 切片 Whisper「Brie.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bring · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「bring，」 · 切片 CTC「rol」 · 切片 Whisper「Brie.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0962-604-26340-27350.mp3",
+   "spokenText": "bring",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 963,
@@ -14845,10 +15039,13 @@
    "start": 64.72,
    "end": 65.59,
    "context": 61.61,
-   "clip": "audio-review/candidates/0972-604-64720-65590.mp3",
+   "clip": "audio/synthetic/0972.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「fell,」 · 切片 CTC「fell」 · 切片 Whisper「fell」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · fail · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「fell,」 · 切片 CTC「fell」 · 切片 Whisper「fell」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0972-604-64720-65590.mp3",
+   "spokenText": "fail",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 973,
@@ -15205,10 +15402,13 @@
    "start": 163.45,
    "end": 165.77,
    "context": 160.23,
-   "clip": "audio-review/candidates/0996-604-163450-165770.mp3",
+   "clip": "audio/synthetic/0996.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「sell」 · 切片 CTC「sail」 · 切片 Whisper「cell」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · sail · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「sell」 · 切片 CTC「sail」 · 切片 Whisper「cell」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0996-604-163450-165770.mp3",
+   "spokenText": "sail",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 997,
@@ -15265,10 +15465,12 @@
    "start": null,
    "end": null,
    "context": 177.95,
-   "clip": null,
+   "clip": "audio/synthetic/1000.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · shall · Kokoro v1.0 am_michael · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "shall",
+   "voice": "Kokoro v1.0 am_michael"
   },
   {
    "id": 1001,
@@ -15295,10 +15497,13 @@
    "start": 190.92,
    "end": 191.91,
    "context": 188.03,
-   "clip": "audio-review/candidates/1002-604-190920-191910.mp3",
+   "clip": "audio/synthetic/1002.mp3",
    "old": "audio/1002-should.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「shoot」 · 切片 CTC「shoot」 · 切片 Whisper「Shoot.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · should · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「shoot」 · 切片 CTC「shoot」 · 切片 Whisper「Shoot.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1002-604-190920-191910.mp3",
+   "spokenText": "should",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1003,
@@ -15445,10 +15650,13 @@
    "start": 230.2,
    "end": 231.9,
    "context": 227.59,
-   "clip": "audio-review/candidates/1012-604-230200-231900.mp3",
+   "clip": "audio/synthetic/1012.mp3",
    "old": "audio/1012-teach.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「teach」 · 切片 CTC「kink」 · 切片 Whisper「Peach.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · teach · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「teach」 · 切片 CTC「kink」 · 切片 Whisper「Peach.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1012-604-230200-231900.mp3",
+   "spokenText": "teach",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1013,
@@ -15475,10 +15683,13 @@
    "start": 237.89,
    "end": 239.53,
    "context": 235.31,
-   "clip": "audio-review/candidates/1014-604-237890-239530.mp3",
+   "clip": "audio/synthetic/1014.mp3",
    "old": "audio/1014-throw.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「throw」 · 切片 CTC「so」 · 切片 Whisper「Thorl.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · throw · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「throw」 · 切片 CTC「so」 · 切片 Whisper「Thorl.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1014-604-237890-239530.mp3",
+   "spokenText": "throw",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1015,
@@ -15655,10 +15866,13 @@
    "start": 21.97,
    "end": 22.65,
    "context": 18.87,
-   "clip": "audio-review/candidates/1026-605-21970-22650.mp3",
+   "clip": "audio/synthetic/1026.mp3",
    "old": "audio/1026-case.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「case，」 · 切片 CTC「cayes」 · 切片 Whisper「Kays」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · case · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「case，」 · 切片 CTC「cayes」 · 切片 Whisper「Kays」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1026-605-21970-22650.mp3",
+   "spokenText": "case",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1027,
@@ -15760,10 +15974,13 @@
    "start": 47.06,
    "end": 47.84,
    "context": 43.79,
-   "clip": "audio-review/candidates/1033-605-47060-47840.mp3",
+   "clip": "audio/synthetic/1033.mp3",
    "old": "audio/1033-life.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「live」 · 切片 CTC「lie」 · 切片 Whisper「Live.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · life · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「live」 · 切片 CTC「lie」 · 切片 Whisper「Live.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1033-605-47060-47840.mp3",
+   "spokenText": "life",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1034,
@@ -16045,10 +16262,13 @@
    "start": 118.48,
    "end": 119.88,
    "context": 115.83,
-   "clip": "audio-review/candidates/1052-605-118480-119880.mp3",
+   "clip": "audio/synthetic/1052.mp3",
    "old": "audio/1052-sign.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「side」 · 切片 CTC「fight」 · 切片 Whisper「Sight」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · sign · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「side」 · 切片 CTC「fight」 · 切片 Whisper「Sight」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1052-605-118480-119880.mp3",
+   "spokenText": "sign",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1053,
@@ -16120,10 +16340,13 @@
    "start": 146.07,
    "end": 146.81,
    "context": 141.67,
-   "clip": "audio-review/candidates/1057-605-146070-146810.mp3",
+   "clip": "audio/synthetic/1057.mp3",
    "old": "audio/1057-straw.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「straw」 · 切片 CTC「straw」 · 切片 Whisper「Stroll」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · straw · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「straw」 · 切片 CTC「straw」 · 切片 Whisper「Stroll」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1057-605-146070-146810.mp3",
+   "spokenText": "straw",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1058,
@@ -16180,10 +16403,13 @@
    "start": 161.85,
    "end": 163.36,
    "context": 159.39,
-   "clip": "audio-review/candidates/1061-605-161850-163360.mp3",
+   "clip": "audio/synthetic/1061.mp3",
    "old": "audio/1061-ticket.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「ticket」 · 切片 CTC「take it」 · 切片 Whisper「Take it!」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · ticket · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「ticket」 · 切片 CTC「take it」 · 切片 Whisper「Take it!」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1061-605-161850-163360.mp3",
+   "spokenText": "ticket",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1062,
@@ -16270,10 +16496,12 @@
    "start": null,
    "end": null,
    "context": 2.77,
-   "clip": null,
+   "clip": "audio/synthetic/1067.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · all · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "all",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1068,
@@ -16450,10 +16678,13 @@
    "start": 54.74,
    "end": 55.96,
    "context": 51.01,
-   "clip": "audio-review/candidates/1079-606-54740-55960.mp3",
+   "clip": "audio/synthetic/1079.mp3",
    "old": "audio/1079-foreign.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「foreign,」 · 切片 CTC「forren」 · 切片 Whisper「For rent.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · foreign · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「foreign,」 · 切片 CTC「forren」 · 切片 Whisper「For rent.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1079-606-54740-55960.mp3",
+   "spokenText": "foreign",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1080,
@@ -16615,10 +16846,13 @@
    "start": 98.92,
    "end": 100.41,
    "context": 89.93,
-   "clip": "audio-review/candidates/1090-606-98920-100410.mp3",
+   "clip": "audio/synthetic/1090.mp3",
    "old": "audio/1090-middle.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「middle,」 · 切片 CTC「neidl」 · 切片 Whisper「Meadow.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · middle · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「middle,」 · 切片 CTC「neidl」 · 切片 Whisper「Meadow.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1090-606-98920-100410.mp3",
+   "spokenText": "middle",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1091,
@@ -16780,10 +17014,13 @@
    "start": 144.83,
    "end": 146.56,
    "context": 142.49,
-   "clip": "audio-review/candidates/1101-606-144830-146560.mp3",
+   "clip": "audio/synthetic/1101.mp3",
    "old": "audio/1101-safe.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「safe」 · 切片 CTC「say」 · 切片 Whisper「Save.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · safe · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「safe」 · 切片 CTC「say」 · 切片 Whisper「Save.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1101-606-144830-146560.mp3",
+   "spokenText": "safe",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1102,
@@ -16870,10 +17107,13 @@
    "start": 169.83,
    "end": 171.32,
    "context": 167.13,
-   "clip": "audio-review/candidates/1107-606-169830-171320.mp3",
+   "clip": "audio/synthetic/1107.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「slim」 · 切片 CTC「slain」 · 切片 Whisper「Sling.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · slim · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「slim」 · 切片 CTC「slain」 · 切片 Whisper「Sling.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1107-606-169830-171320.mp3",
+   "spokenText": "slim",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1108,
@@ -16915,10 +17155,12 @@
    "start": null,
    "end": null,
    "context": 178.91,
-   "clip": null,
+   "clip": "audio/synthetic/1110.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · stupid · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "stupid",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1111,
@@ -17320,10 +17562,13 @@
    "start": 1.42,
    "end": 2.78,
    "context": 0,
-   "clip": "audio-review/candidates/1137-610-1420-2780.mp3",
+   "clip": "audio/synthetic/1137.mp3",
    "old": "audio/1137-cent.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「cent，」 · 切片 CTC「sens」 · 切片 Whisper「Sent.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · cent · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「cent，」 · 切片 CTC「sens」 · 切片 Whisper「Sent.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1137-610-1420-2780.mp3",
+   "spokenText": "cent",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1138,
@@ -17395,10 +17640,13 @@
    "start": 22.17,
    "end": 22.84,
    "context": 18.99,
-   "clip": "audio-review/candidates/1142-610-22170-22840.mp3",
+   "clip": "audio/synthetic/1142.mp3",
    "old": "audio/1142-piece.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「piece，」 · 切片 Whisper「Peace.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · piece · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「piece，」 · 切片 Whisper「Peace.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1142-610-22170-22840.mp3",
+   "spokenText": "piece",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1143,
@@ -17560,10 +17808,13 @@
    "start": 9.95,
    "end": 11.08,
    "context": 6.89,
-   "clip": "audio-review/candidates/1153-613-9950-11080.mp3",
+   "clip": "audio/synthetic/1153.mp3",
    "old": "audio/1153-plant.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「plant,」 · 切片 CTC「plen」 · 切片 Whisper「Plain.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · plant (/plænt/) · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「plant,」 · 切片 CTC「plen」 · 切片 Whisper「Plain.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1153-613-9950-11080.mp3",
+   "spokenText": "plant (/plænt/)",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1154,
@@ -17680,10 +17931,13 @@
    "start": 4.62,
    "end": 6.83,
    "context": 2.45,
-   "clip": "audio-review/candidates/1161-615-4620-6830.mp3",
+   "clip": "audio/synthetic/1161.mp3",
    "old": "audio/1161-actress.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Actress，」 · 切片 CTC「attrice」 · 切片 Whisper「Act 3.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · actress · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Actress，」 · 切片 CTC「attrice」 · 切片 Whisper「Act 3.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1161-615-4620-6830.mp3",
+   "spokenText": "actress",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1162,
@@ -17890,10 +18144,13 @@
    "start": 14.07,
    "end": 14.62,
    "context": 10.65,
-   "clip": "audio-review/candidates/1175-616-14070-14620.mp3",
+   "clip": "audio/synthetic/1175.mp3",
    "old": "audio/1175-shark.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「shark」 · 切片 CTC「shy」 · 切片 Whisper「Sorry.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · shark · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「shark」 · 切片 CTC「shy」 · 切片 Whisper「Sorry.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1175-616-14070-14620.mp3",
+   "spokenText": "shark",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1176,
@@ -17905,10 +18162,13 @@
    "start": 17.63,
    "end": 18.25,
    "context": 14.27,
-   "clip": "audio-review/candidates/1176-616-17630-18250.mp3",
+   "clip": "audio/synthetic/1176.mp3",
    "old": "audio/1176-tail.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「tail」 · 切片 CTC「tell」 · 切片 Whisper「Tell.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · tail · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「tail」 · 切片 CTC「tell」 · 切片 Whisper「Tell.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1176-616-17630-18250.mp3",
+   "spokenText": "tail",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1177,
@@ -17935,10 +18195,12 @@
    "start": null,
    "end": null,
    "context": 21.39,
-   "clip": null,
+   "clip": "audio/synthetic/1178.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · whale · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "whale",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1179,
@@ -18055,10 +18317,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/1186.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bean · Kokoro v1.0 af_bella · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "bean",
+   "voice": "Kokoro v1.0 af_bella"
   },
   {
    "id": 1187,
@@ -18070,10 +18334,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/1187.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bun · Kokoro v1.0 af_sarah · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "bun",
+   "voice": "Kokoro v1.0 af_sarah"
   },
   {
    "id": 1188,
@@ -18100,10 +18366,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/1189.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · lettuce · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "spokenText": "lettuce",
+   "voice": "Kokoro v1.0 af_heart"
   },
   {
    "id": 1190,
@@ -18175,10 +18443,13 @@
    "start": 10.5,
    "end": 11.88,
    "context": 7.67,
-   "clip": "audio-review/candidates/1194-620-10500-11880.mp3",
+   "clip": "audio/synthetic/1194.mp3",
    "old": "audio/1194-stair.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「stair」 · 切片 CTC「there」 · 切片 Whisper「Stay here.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · stair · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「stair」 · 切片 CTC「there」 · 切片 Whisper「Stay here.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1194-620-10500-11880.mp3",
+   "spokenText": "stair",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1195,
@@ -18235,10 +18506,13 @@
    "start": 13.47,
    "end": 14.24,
    "context": 9.45,
-   "clip": "audio-review/candidates/1198-621-13470-14240.mp3",
+   "clip": "audio/synthetic/1198.mp3",
    "old": "audio/1198-sink.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Sink，」 · 切片 CTC「thing」 · 切片 Whisper「Sing.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · sink · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Sink，」 · 切片 CTC「thing」 · 切片 Whisper「Sing.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/1198-621-13470-14240.mp3",
+   "spokenText": "sink",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1199,
@@ -18265,10 +18539,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/1200.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "對應主題的原始錄音尚未定位"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · pocket · Microsoft Zira (en-US) · 原音比對紀錄：對應主題的原始錄音尚未定位",
+   "spokenText": "pocket",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1201,
@@ -18280,10 +18556,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/1201.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "對應主題的原始錄音尚未定位"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · wallet · Microsoft Zira (en-US) · 原音比對紀錄：對應主題的原始錄音尚未定位",
+   "spokenText": "wallet",
+   "voice": "Microsoft Zira (en-US)"
   },
   {
    "id": 1202,
