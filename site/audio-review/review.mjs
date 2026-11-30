@@ -1,7 +1,7 @@
 const el = id => document.getElementById(id);
 const player = el('player');
 const data = await fetch('entries.json').then(response => response.json());
-const labels = {auto:'自動核對通過',pending:'待複核',manual:'人工確認'};
+const labels = {auto:'自動核對通過',pending:'待複核',manual:'人工確認',synthetic:'合成發音'};
 const rows = new Map(data.rows.map(row => [String(row.id),row]));
 const options = (select, items) => select.replaceChildren(...items.map(([value,label]) => new Option(label,value)));
 
@@ -24,6 +24,8 @@ function show(id) {
   el('start').value=r.start ?? r.context ?? 0;
   el('end').value=r.end ?? (Number(el('start').value)+1);
   el('clip').disabled=!r.clip;
+  el('clip').textContent=r.clip?.startsWith('audio/synthetic/')?'播放合成發音':'播放本次切片';
+  el('candidate').hidden=!r.originalCandidate;
   el('old').disabled=!r.old;
   el('context').disabled=!r.source;
   update();
@@ -49,6 +51,7 @@ async function play(url){
 const sourceUrl=n=>'sources/'+n+'.m4a';
 el('old').onclick=()=>play('../'+current.old);
 el('clip').onclick=()=>play('../'+current.clip);
+el('candidate').onclick=()=>play('../'+current.originalCandidate);
 el('context').onclick=()=>{const start=current.start??current.context??0;play(sourceUrl(current.source)+'#t='+Math.max(0,start-1.6)+','+((current.end??start+3)+2));};
 el('sample').onclick=()=>play(sourceUrl(el('source').value)+'#t='+el('start').value+','+el('end').value);
 el('whole').onclick=()=>play(sourceUrl(el('source').value));

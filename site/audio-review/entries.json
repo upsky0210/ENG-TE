@@ -172,10 +172,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0003.mp3",
    "old": "audio/0003-buy.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · buy · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "buy"
   },
   {
    "id": 4,
@@ -307,10 +309,13 @@
    "start": 43.76,
    "end": 44.59,
    "context": 39.15,
-   "clip": "audio-review/candidates/0012-102-43760-44590.mp3",
+   "clip": "audio/synthetic/0012.mp3",
    "old": "audio/0012-have-has.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「have,」 · 切片 CTC「haf」 · 切片 Whisper「Half.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · have, has · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「have,」 · 切片 CTC「haf」 · 切片 Whisper「Half.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0012-102-43760-44590.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "have, has"
   },
   {
    "id": 13,
@@ -322,10 +327,13 @@
    "start": 50.11,
    "end": 50.9,
    "context": 44.13,
-   "clip": "audio-review/candidates/0013-102-50110-50900.mp3",
+   "clip": "audio/synthetic/0013.mp3",
    "old": "audio/0013-hear.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「here,」 · 切片 CTC「ye」 · 切片 Whisper「Here.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · hear · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「here,」 · 切片 CTC「ye」 · 切片 Whisper「Here.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0013-102-50110-50900.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "hear"
   },
   {
    "id": 14,
@@ -457,10 +465,13 @@
    "start": 88.9,
    "end": 91.35,
    "context": 86.93,
-   "clip": "audio-review/candidates/0022-102-88900-91350.mp3",
+   "clip": "audio/synthetic/0022.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「Pull」 · 切片 Whisper「tool」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · pull · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「Pull」 · 切片 Whisper「tool」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0022-102-88900-91350.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "pull"
   },
   {
    "id": 23,
@@ -577,10 +588,13 @@
    "start": 124.67,
    "end": 126.33,
    "context": 121.39,
-   "clip": "audio-review/candidates/0030-102-124670-126330.mp3",
+   "clip": "audio/synthetic/0030.mp3",
    "old": "audio/0030-see.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「see」 · 切片 CTC「fee」 · 切片 Whisper「C」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · see · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「see」 · 切片 CTC「fee」 · 切片 Whisper「C」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0030-102-124670-126330.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "see"
   },
   {
    "id": 31,
@@ -787,10 +801,13 @@
    "start": 183.82,
    "end": 186.78,
    "context": 182.27,
-   "clip": "audio-review/candidates/0044-102-183820-186780.mp3",
+   "clip": "audio/synthetic/0044.mp3",
    "old": "audio/0044-write.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Write」 · 切片 CTC「r」 · 切片 Whisper「E right.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · write · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「Write」 · 切片 CTC「r」 · 切片 Whisper「E right.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0044-102-183820-186780.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "write"
   },
   {
    "id": 45,
@@ -1087,10 +1104,12 @@
    "start": null,
    "end": null,
    "context": 29.27,
-   "clip": null,
+   "clip": "audio/synthetic/0064.mp3",
    "old": "audio/0064-fat.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · fat · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Microsoft Zira (en-US)",
+   "spokenText": "fat"
   },
   {
    "id": 65,
@@ -1207,10 +1226,13 @@
    "start": 69.88,
    "end": 71.21,
    "context": 64.85,
-   "clip": "audio-review/candidates/0072-104-69880-71210.mp3",
+   "clip": "audio/synthetic/0072.mp3",
    "old": "audio/0072-high.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「high,」 · 切片 Whisper「Hi.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · high · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「high,」 · 切片 Whisper「Hi.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0072-104-69880-71210.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "high"
   },
   {
    "id": 73,
@@ -1327,10 +1349,13 @@
    "start": 104.89,
    "end": 107.47,
    "context": 102.79,
-   "clip": "audio-review/candidates/0080-104-104890-107470.mp3",
+   "clip": "audio/synthetic/0080.mp3",
    "old": "audio/0080-old.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Old」 · 切片 Whisper「Ode」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · old · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「Old」 · 切片 Whisper「Ode」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0080-104-104890-107470.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "old"
   },
   {
    "id": 81,
@@ -1642,10 +1667,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0101.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · six · Kokoro v1.0 af_bella · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_bella",
+   "spokenText": "six"
   },
   {
    "id": 102,
@@ -1702,10 +1729,13 @@
    "start": 32.03,
    "end": 32.93,
    "context": 0,
-   "clip": "audio-review/candidates/0105-106-32030-32930.mp3",
+   "clip": "audio/synthetic/0105.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "切片 CTC「ten」 · 切片 Whisper「10.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · ten · Kokoro v1.0 af_heart · 原音比對紀錄：切片 CTC「ten」 · 切片 Whisper「10.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0105-106-32030-32930.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "ten"
   },
   {
    "id": 106,
@@ -2002,10 +2032,12 @@
    "start": null,
    "end": null,
    "context": 37.23,
-   "clip": null,
+   "clip": "audio/synthetic/0125.mp3",
    "old": "audio/0125-noon.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · noon · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "noon"
   },
   {
    "id": 126,
@@ -2077,10 +2109,12 @@
    "start": null,
    "end": null,
    "context": 3.35,
-   "clip": null,
+   "clip": "audio/synthetic/0130.mp3",
    "old": "audio/0130-moon.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · moon · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "moon"
   },
   {
    "id": 131,
@@ -2197,10 +2231,13 @@
    "start": 6.38,
    "end": 7.18,
    "context": 3.81,
-   "clip": "audio-review/candidates/0138-109-6380-7180.mp3",
+   "clip": "audio/synthetic/0138.mp3",
    "old": "audio/0138-bike.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「bike，」 · 切片 CTC「i」 · 切片 Whisper「Bye!」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bike · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「bike，」 · 切片 CTC「i」 · 切片 Whisper「Bye!」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0138-109-6380-7180.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "bike"
   },
   {
    "id": 139,
@@ -2287,10 +2324,12 @@
    "start": null,
    "end": null,
    "context": 26.23,
-   "clip": null,
+   "clip": "audio/synthetic/0144.mp3",
    "old": "audio/0144-truck.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · truck · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Microsoft Zira (en-US)",
+   "spokenText": "truck"
   },
   {
    "id": 145,
@@ -2422,10 +2461,13 @@
    "start": 9.56,
    "end": 10.31,
    "context": 6.55,
-   "clip": "audio-review/candidates/0153-112-9560-10310.mp3",
+   "clip": "audio/synthetic/0153.mp3",
    "old": "audio/0153-march.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「March,」 · 切片 CTC「mark」 · 切片 Whisper「Mark.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · March · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「March,」 · 切片 CTC「mark」 · 切片 Whisper「Mark.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0153-112-9560-10310.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "March"
   },
   {
    "id": 154,
@@ -2452,10 +2494,13 @@
    "start": 16.87,
    "end": 17.68,
    "context": 13.81,
-   "clip": "audio-review/candidates/0155-112-16870-17680.mp3",
+   "clip": "audio/synthetic/0155.mp3",
    "old": "audio/0155-may.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「May,」 · 切片 CTC「may」 · 切片 Whisper「Maine.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · May · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「May,」 · 切片 CTC「may」 · 切片 Whisper「Maine.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0155-112-16870-17680.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "May"
   },
   {
    "id": 156,
@@ -2467,10 +2512,13 @@
    "start": 19.38,
    "end": 21.15,
    "context": 17.21,
-   "clip": "audio-review/candidates/0156-112-19380-21150.mp3",
+   "clip": "audio/synthetic/0156.mp3",
    "old": "audio/0156-june.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「June」 · 切片 CTC「gon」 · 切片 Whisper「Jun.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · June · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「June」 · 切片 CTC「gon」 · 切片 Whisper「Jun.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0156-112-19380-21150.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "June"
   },
   {
    "id": 157,
@@ -2662,10 +2710,13 @@
    "start": 9.57,
    "end": 10.3,
    "context": 6.37,
-   "clip": "audio-review/candidates/0169-114-9570-10300.mp3",
+   "clip": "audio/synthetic/0169.mp3",
    "old": "audio/0169-bee.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「b」 · 切片 CTC「he」 · 切片 Whisper「B.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bee · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「b」 · 切片 CTC「he」 · 切片 Whisper「B.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0169-114-9570-10300.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "bee"
   },
   {
    "id": 170,
@@ -2872,10 +2923,13 @@
    "start": 59.8,
    "end": 61.52,
    "context": 57.63,
-   "clip": "audio-review/candidates/0183-114-59800-61520.mp3",
+   "clip": "audio/synthetic/0183.mp3",
    "old": "audio/0183-pig.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「pig」 · 切片 Whisper「Pink.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · pig · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「pig」 · 切片 Whisper「Pink.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0183-114-59800-61520.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "pig"
   },
   {
    "id": 184,
@@ -2977,10 +3031,13 @@
    "start": 13.58,
    "end": 14.4,
    "context": 10.35,
-   "clip": "audio-review/candidates/0190-115-13580-14400.mp3",
+   "clip": "audio/synthetic/0190.mp3",
    "old": "audio/0190-eye.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「eye，,」 · 切片 CTC「i」 · 切片 Whisper「I.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · eye · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「eye，,」 · 切片 CTC「i」 · 切片 Whisper「I.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0190-115-13580-14400.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "eye"
   },
   {
    "id": 191,
@@ -3352,10 +3409,13 @@
    "start": 72.69,
    "end": 74.35,
    "context": 62.37,
-   "clip": "audio-review/candidates/0215-116-72690-74350.mp3",
+   "clip": "audio/synthetic/0215.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「miss」 · 切片 CTC「miss」 · 切片 Whisper「Miss.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · Ms. (/mɪz/) · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「miss」 · 切片 CTC「miss」 · 切片 Whisper「Miss.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0215-116-72690-74350.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "Ms. (/mɪz/)"
   },
   {
    "id": 216,
@@ -3427,10 +3487,13 @@
    "start": 10.38,
    "end": 11.39,
    "context": 6.95,
-   "clip": "audio-review/candidates/0220-117-10380-11390.mp3",
+   "clip": "audio/synthetic/0220.mp3",
    "old": "audio/0220-windy.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Windy，」 · 切片 CTC「wendeed」 · 切片 Whisper「Wendy」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · windy · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「Windy，」 · 切片 CTC「wendeed」 · 切片 Whisper「Wendy」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0220-117-10380-11390.mp3",
+   "voice": "Microsoft Zira (en-US)",
+   "spokenText": "windy"
   },
   {
    "id": 221,
@@ -3787,10 +3850,13 @@
    "start": 63.12,
    "end": 63.93,
    "context": 55.77,
-   "clip": "audio-review/candidates/0244-119-63120-63930.mp3",
+   "clip": "audio/synthetic/0244.mp3",
    "old": "audio/0244-pork.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「pork,」 · 切片 CTC「for」 · 切片 Whisper「PORT」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · pork · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「pork,」 · 切片 CTC「for」 · 切片 Whisper「PORT」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0244-119-63120-63930.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "pork"
   },
   {
    "id": 245,
@@ -3862,10 +3928,12 @@
    "start": null,
    "end": null,
    "context": 79.51,
-   "clip": null,
+   "clip": "audio/synthetic/0249.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · tea · Microsoft Zira (en-US) · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Microsoft Zira (en-US)",
+   "spokenText": "tea"
   },
   {
    "id": 250,
@@ -3937,10 +4005,13 @@
    "start": 12.83,
    "end": 13.51,
    "context": 9.43,
-   "clip": "audio-review/candidates/0254-120-12830-13510.mp3",
+   "clip": "audio/synthetic/0254.mp3",
    "old": "audio/0254-park.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「park，」 · 切片 CTC「hard」 · 切片 Whisper「Part.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · park · Kokoro v1.0 af_sarah · 原音比對紀錄：整節辨識「park，」 · 切片 CTC「hard」 · 切片 Whisper「Part.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0254-120-12830-13510.mp3",
+   "voice": "Kokoro v1.0 af_sarah",
+   "spokenText": "park"
   },
   {
    "id": 255,
@@ -4402,10 +4473,13 @@
    "start": 7.31,
    "end": 7.9,
    "context": 0,
-   "clip": "audio-review/candidates/0285-126-7310-7900.mp3",
+   "clip": "audio/synthetic/0285.mp3",
    "old": "audio/0285-book.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「book，」 · 切片 Whisper「But...」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · book · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「book，」 · 切片 Whisper「But...」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0285-126-7310-7900.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "book"
   },
   {
    "id": 286,
@@ -4627,10 +4701,13 @@
    "start": 5.52,
    "end": 6.38,
    "context": 2.81,
-   "clip": "audio-review/candidates/0300-127-5520-6380.mp3",
+   "clip": "audio/synthetic/0300.mp3",
    "old": "audio/0300-fork.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「fork，」 · 切片 CTC「thorit」 · 切片 Whisper「For it.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · fork · Microsoft Zira (en-US) · 原音比對紀錄：整節辨識「fork，」 · 切片 CTC「thorit」 · 切片 Whisper「For it.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0300-127-5520-6380.mp3",
+   "voice": "Microsoft Zira (en-US)",
+   "spokenText": "fork"
   },
   {
    "id": 301,
@@ -4657,10 +4734,13 @@
    "start": 12.03,
    "end": 12.75,
    "context": 9.11,
-   "clip": "audio-review/candidates/0302-127-12030-12750.mp3",
+   "clip": "audio/synthetic/0302.mp3",
    "old": "audio/0302-spoon.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「spoon，」 · 切片 CTC「spun」 · 切片 Whisper「Spun!」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · spoon · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「spoon，」 · 切片 CTC「spun」 · 切片 Whisper「Spun!」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0302-127-12030-12750.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "spoon"
   },
   {
    "id": 303,
@@ -4687,10 +4767,13 @@
    "start": 6.9,
    "end": 7.84,
    "context": 2.93,
-   "clip": "audio-review/candidates/0304-301-6900-7840.mp3",
+   "clip": "audio/synthetic/0304.mp3",
    "old": "audio/0304-for.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「for，」 · 切片 CTC「fuller」 · 切片 Whisper「Fuller」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · for (/fɔɹ/) · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「for，」 · 切片 CTC「fuller」 · 切片 Whisper「Fuller」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0304-301-6900-7840.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "for (/fɔɹ/)"
   },
   {
    "id": 305,
@@ -4717,10 +4800,13 @@
    "start": 15.3,
    "end": 15.98,
    "context": 11.33,
-   "clip": "audio-review/candidates/0306-301-15300-15980.mp3",
+   "clip": "audio/synthetic/0306.mp3",
    "old": "audio/0306-on.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「on，」 · 切片 CTC「come」 · 切片 Whisper「Ong」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · on · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「on，」 · 切片 CTC「come」 · 切片 Whisper「Ong」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0306-301-15300-15980.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "on"
   },
   {
    "id": 307,
@@ -4852,10 +4938,13 @@
    "start": 24.27,
    "end": 24.71,
    "context": 21.71,
-   "clip": "audio-review/candidates/0315-302-24270-24710.mp3",
+   "clip": "audio/synthetic/0315.mp3",
    "old": "audio/0315-hit.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Hit，」 · 切片 Whisper「Heat.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · hit · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「Hit，」 · 切片 Whisper「Heat.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0315-302-24270-24710.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "hit"
   },
   {
    "id": 316,
@@ -4882,10 +4971,12 @@
    "start": null,
    "end": null,
    "context": 27.21,
-   "clip": null,
+   "clip": "audio/synthetic/0317.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · laugh · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "laugh"
   },
   {
    "id": 318,
@@ -4912,10 +5003,13 @@
    "start": 36.39,
    "end": 37.22,
    "context": 34.33,
-   "clip": "audio-review/candidates/0319-302-36390-37220.mp3",
+   "clip": "audio/synthetic/0319.mp3",
    "old": "audio/0319-pick.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「pick,」 · 切片 CTC「pa」 · 切片 Whisper「Peak.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · pick · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「pick,」 · 切片 CTC「pa」 · 切片 Whisper「Peak.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0319-302-36390-37220.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "pick"
   },
   {
    "id": 320,
@@ -4957,10 +5051,13 @@
    "start": 45.14,
    "end": 45.78,
    "context": 42.87,
-   "clip": "audio-review/candidates/0322-302-45140-45780.mp3",
+   "clip": "audio/synthetic/0322.mp3",
    "old": "audio/0322-win.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「win,」 · 切片 CTC「quen」 · 切片 Whisper「Wee!」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · win · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「win,」 · 切片 CTC「quen」 · 切片 Whisper「Wee!」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0322-302-45140-45780.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "win"
   },
   {
    "id": 323,
@@ -5257,10 +5354,12 @@
    "start": null,
    "end": null,
    "context": 29.19,
-   "clip": null,
+   "clip": "audio/synthetic/0342.mp3",
    "old": "audio/0342-thin.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · thin · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "thin"
   },
   {
    "id": 343,
@@ -5467,10 +5566,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0356.mp3",
    "old": "audio/0356-a.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · a (/eɪ/) · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "a (/eɪ/)"
   },
   {
    "id": 357,
@@ -5482,10 +5583,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0357.mp3",
    "old": "audio/0357-an.mp3",
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · an (/æn/) · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "an (/æn/)"
   },
   {
    "id": 358,
@@ -5527,10 +5630,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0360.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · forty · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "forty"
   },
   {
    "id": 361,
@@ -5542,10 +5647,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0361.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · fifty · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "fifty"
   },
   {
    "id": 362,
@@ -5557,10 +5664,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0362.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · sixty · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "sixty"
   },
   {
    "id": 363,
@@ -5587,10 +5696,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0364.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · eighty · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "eighty"
   },
   {
    "id": 365,
@@ -5602,10 +5713,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0365.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · ninety · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "ninety"
   },
   {
    "id": 366,
@@ -5617,10 +5730,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0366.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · hundred · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "hundred"
   },
   {
    "id": 367,
@@ -5647,10 +5762,12 @@
    "start": null,
    "end": null,
    "context": 0,
-   "clip": null,
+   "clip": "audio/synthetic/0368.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · million · Kokoro v1.0 af_heart · 原音比對紀錄：辨識或切點仍需人工確認",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "million"
   },
   {
    "id": 369,
@@ -5677,10 +5794,13 @@
    "start": 3.04,
    "end": 5.07,
    "context": 2.11,
-   "clip": "audio-review/candidates/0370-309-3040-5070.mp3",
+   "clip": "audio/synthetic/0370.mp3",
    "old": "audio/0370-weekend.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「weekend」 · 切片 CTC「joe we kin」 · 切片 Whisper「Joe weekend.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · weekend · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「weekend」 · 切片 CTC「joe we kin」 · 切片 Whisper「Joe weekend.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0370-309-3040-5070.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "weekend"
   },
   {
    "id": 371,
@@ -6067,10 +6187,13 @@
    "start": 5.03,
    "end": 5.51,
    "context": 2.89,
-   "clip": "audio-review/candidates/0396-316-5030-5510.mp3",
+   "clip": "audio/synthetic/0396.mp3",
    "old": "audio/0396-son.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Son,」 · 切片 CTC「tun」 · 切片 Whisper「Sun」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · son · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「Son,」 · 切片 CTC「tun」 · 切片 Whisper「Sun」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0396-316-5030-5510.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "son"
   },
   {
    "id": 397,
@@ -6112,10 +6235,13 @@
    "start": 1.51,
    "end": 2.51,
    "context": 0,
-   "clip": "audio-review/candidates/0399-317-1510-2510.mp3",
+   "clip": "audio/synthetic/0399.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「bread，」 · 切片 CTC「breat」 · 切片 Whisper「Great.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · bread · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「bread，」 · 切片 CTC「breat」 · 切片 Whisper「Great.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0399-317-1510-2510.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "bread"
   },
   {
    "id": 400,
@@ -6202,10 +6328,13 @@
    "start": 16.43,
    "end": 17.18,
    "context": 14.39,
-   "clip": "audio-review/candidates/0405-317-16430-17180.mp3",
+   "clip": "audio/synthetic/0405.mp3",
    "old": "audio/0405-ham.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「hame，」 · 切片 Whisper「Him.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · ham · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「hame，」 · 切片 Whisper「Him.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0405-317-16430-17180.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "ham"
   },
   {
    "id": 406,
@@ -6412,10 +6541,13 @@
    "start": 7.9,
    "end": 8.73,
    "context": 3.41,
-   "clip": "audio-review/candidates/0419-319-7900-8730.mp3",
+   "clip": "audio/synthetic/0419.mp3",
    "old": "audio/0419-lamp.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「lamp，」 · 切片 CTC「len」 · 切片 Whisper「Lim」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · lamp · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「lamp，」 · 切片 CTC「len」 · 切片 Whisper「Lim」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0419-319-7900-8730.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "lamp"
   },
   {
    "id": 420,
@@ -6547,10 +6679,13 @@
    "start": 4.52,
    "end": 5.02,
    "context": 2.55,
-   "clip": "audio-review/candidates/0428-322-4520-5020.mp3",
+   "clip": "audio/synthetic/0428.mp3",
    "old": null,
-   "status": "pending",
-   "evidence": "整節辨識「chalk，」 · 切片 CTC「to」 · 切片 Whisper「Cho.」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · chalk · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「chalk，」 · 切片 CTC「to」 · 切片 Whisper「Cho.」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0428-322-4520-5020.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "chalk"
   },
   {
    "id": 429,
@@ -6667,10 +6802,13 @@
    "start": 5.38,
    "end": 6.34,
    "context": 2.45,
-   "clip": "audio-review/candidates/0436-323-5380-6340.mp3",
+   "clip": "audio/synthetic/0436.mp3",
    "old": "audio/0436-medicine.mp3",
-   "status": "pending",
-   "evidence": "整節辨識「Medicine」 · 切片 CTC「maisen」 · 切片 Whisper「Madison」 · 辨識或切點仍需人工確認"
+   "status": "synthetic",
+   "evidence": "美式英語合成發音 · medicine · Kokoro v1.0 af_heart · 原音比對紀錄：整節辨識「Medicine」 · 切片 CTC「maisen」 · 切片 Whisper「Madison」 · 辨識或切點仍需人工確認",
+   "originalCandidate": "audio-review/candidates/0436-323-5380-6340.mp3",
+   "voice": "Kokoro v1.0 af_heart",
+   "spokenText": "medicine"
   },
   {
    "id": 437,

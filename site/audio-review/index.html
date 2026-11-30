@@ -7,11 +7,11 @@ main{max-width:860px;margin:24px auto;padding:16px}section{margin:16px 0}label{d
 </style>
 <main><a href="../">回到探險隊</a><h1>各年級發音複核</h1>
 <section><label>年級<select id="grade"><option value="1">低年級（一、二年級）</option><option value="3">三年級</option><option>4</option><option>5</option><option>6</option></select></label>
-<label>狀態<select id="filter"><option value="all">全部</option><option value="pending">待複核</option><option value="auto">自動核對通過</option><option value="manual">人工確認</option></select></label>
+<label>狀態<select id="filter"><option value="all">全部</option><option value="pending">待複核</option><option value="auto">自動核對通過</option><option value="manual">人工確認</option><option value="synthetic">合成發音</option></select></label>
 <label>找單字或 ID<input id="search" type="search"></label>
 <select id="entry" aria-label="選擇詞條"></select><button id="prev">上一字</button><button id="next">下一字</button></section>
 <section class="panel" id="detail" hidden><h2 id="word"></h2><p id="info"></p><p id="evidence"></p>
-<button id="clip">播放本次切片</button><button id="old">播放舊版切片</button><button id="context">聽原音前後文</button>
+<button id="clip">播放本次切片</button><button id="candidate" hidden>播放原音候選切片</button><button id="old">播放舊版切片</button><button id="context">聽原音前後文</button>
 <audio id="player" controls preload="none"></audio>
 <h3>從整節錄音調整時間</h3><label>錄音編號<select id="source"></select></label><label>起點（秒）<input type="number" step=".01" min="0" id="start"></label><label>終點（秒）<input type="number" step=".01" min="0" id="end"></label><button id="sample">試聽這一段</button><button id="whole">播放整節</button>
 <p>聽清英文首尾並確認沒有混入中文後，可在專案根目錄執行下列指令套用。</p><code id="command"></code></section><p role="status" id="message"></p>

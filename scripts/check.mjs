@@ -35,10 +35,16 @@ const reviewById = new Map(audioReview.rows.map(row => [row.id, row]));
 for (const word of source) {
   const row = reviewById.get(word.id);
   assert.ok(row && row.en === word.en && row.grade === Number(word.grade));
-  assert.ok(['auto', 'manual', 'pending'].includes(row.status));
-  if (row.status !== 'pending') assert.ok(row.clip && row.source && row.end > row.start);
+  assert.ok(['auto', 'manual', 'pending', 'synthetic'].includes(row.status));
+  if (row.status === 'auto' || row.status === 'manual') {
+    assert.ok(row.clip && row.source && row.end > row.start);
+  }
+  if (row.status === 'synthetic') {
+    assert.match(row.clip, /^audio\/synthetic\/\d+\.mp3$/);
+    assert.ok(row.spokenText && row.voice);
+  }
   assert.equal(word.audio, row.status === 'pending' ? null : row.clip);
-  for (const path of [row.old, row.clip].filter(Boolean)) {
+  for (const path of [row.old, row.clip, row.originalCandidate].filter(Boolean)) {
     assert.ok((await lstat(new URL(path, site))).size > 0, path);
   }
   if (row.source) {

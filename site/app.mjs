@@ -11,7 +11,11 @@ const route = (...parts) => `#${parts.join('/')}`;
 const back = (href, label) => `<a class="back" href="${href}">← ${label}</a>`;
 const english = value => `<span lang="en">${html(value)}</span>`;
 const sense = word => word.zh ? html(word.zh) : '手冊未附中文';
-const sound = (word, label = '聽發音') => word.audio ? `<button class="secondary audio-button" type="button" data-audio="${html(word.id)}"><span aria-hidden="true">🔊</span> ${label}</button>` : '';
+function sound(word, label = '聽發音') {
+  if (!word.audio) return '';
+  const origin = word.audio.startsWith('audio/synthetic/') ? '（合成）' : '';
+  return `<button class="secondary audio-button" type="button" data-audio="${html(word.id)}"><span aria-hidden="true">🔊</span> ${label}${origin}</button>`;
+}
 const letter = 'ABCD';
 const player = new Audio();
 let toastTimer;

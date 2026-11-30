@@ -26,7 +26,7 @@
   "category": "動詞",
   "page": 7,
   "id": 3,
-  "audio": null,
+  "audio": "audio/synthetic/0003.mp3",
   "note": null
  },
  {
@@ -116,7 +116,7 @@
   "category": "動詞",
   "page": 8,
   "id": 12,
-  "audio": null,
+  "audio": "audio/synthetic/0012.mp3",
   "note": null
  },
  {
@@ -126,7 +126,7 @@
   "category": "動詞",
   "page": 8,
   "id": 13,
-  "audio": null,
+  "audio": "audio/synthetic/0013.mp3",
   "note": null
  },
  {
@@ -216,7 +216,7 @@
   "category": "動詞",
   "page": 8,
   "id": 22,
-  "audio": null,
+  "audio": "audio/synthetic/0022.mp3",
   "note": null
  },
  {
@@ -296,7 +296,7 @@
   "category": "動詞",
   "page": 8,
   "id": 30,
-  "audio": null,
+  "audio": "audio/synthetic/0030.mp3",
   "note": null
  },
  {
@@ -436,7 +436,7 @@
   "category": "動詞",
   "page": 9,
   "id": 44,
-  "audio": null,
+  "audio": "audio/synthetic/0044.mp3",
   "note": null
  },
  {
@@ -636,7 +636,7 @@
   "category": "形容詞",
   "page": 10,
   "id": 64,
-  "audio": null,
+  "audio": "audio/synthetic/0064.mp3",
   "note": null
  },
  {
@@ -716,7 +716,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 72,
-  "audio": null,
+  "audio": "audio/synthetic/0072.mp3",
   "note": null
  },
  {
@@ -796,7 +796,7 @@
   "category": "形容詞",
   "page": 11,
   "id": 80,
-  "audio": null,
+  "audio": "audio/synthetic/0080.mp3",
   "note": null
  },
  {
@@ -1006,7 +1006,7 @@
   "category": "數字",
   "page": 12,
   "id": 101,
-  "audio": null,
+  "audio": "audio/synthetic/0101.mp3",
   "note": null
  },
  {
@@ -1046,7 +1046,7 @@
   "category": "數字",
   "page": 13,
   "id": 105,
-  "audio": null,
+  "audio": "audio/synthetic/0105.mp3",
   "note": null
  },
  {
@@ -1246,7 +1246,7 @@
   "category": "時間",
   "page": 14,
   "id": 125,
-  "audio": null,
+  "audio": "audio/synthetic/0125.mp3",
   "note": null
  },
  {
@@ -1296,7 +1296,7 @@
   "category": "自然",
   "page": 14,
   "id": 130,
-  "audio": null,
+  "audio": "audio/synthetic/0130.mp3",
   "note": null
  },
  {
@@ -1376,7 +1376,7 @@
   "category": "交通",
   "page": 15,
   "id": 138,
-  "audio": null,
+  "audio": "audio/synthetic/0138.mp3",
   "note": null
  },
  {
@@ -1436,7 +1436,7 @@
   "category": "交通",
   "page": 15,
   "id": 144,
-  "audio": null,
+  "audio": "audio/synthetic/0144.mp3",
   "note": null
  },
  {
@@ -1526,7 +1526,7 @@
   "category": "月份",
   "page": 16,
   "id": 153,
-  "audio": null,
+  "audio": "audio/synthetic/0153.mp3",
   "note": null
  },
  {
@@ -1546,7 +1546,7 @@
   "category": "月份",
   "page": 16,
   "id": 155,
-  "audio": null,
+  "audio": "audio/synthetic/0155.mp3",
   "note": null
  },
  {
@@ -1556,7 +1556,7 @@
   "category": "月份",
   "page": 16,
   "id": 156,
-  "audio": null,
+  "audio": "audio/synthetic/0156.mp3",
   "note": null
  },
  {
@@ -1686,7 +1686,7 @@
   "category": "動物",
   "page": 17,
   "id": 169,
-  "audio": null,
+  "audio": "audio/synthetic/0169.mp3",
   "note": null
  },
  {
@@ -1826,7 +1826,7 @@
   "category": "動物",
   "page": 18,
   "id": 183,
-  "audio": null,
+  "audio": "audio/synthetic/0183.mp3",
   "note": null
  },
  {
@@ -1896,7 +1896,7 @@
   "category": "身體部位",
   "page": 18,
   "id": 190,
-  "audio": null,
+  "audio": "audio/synthetic/0190.mp3",
   "note": null
  },
  {
@@ -2146,7 +2146,7 @@
   "category": "人與家庭",
   "page": 20,
   "id": 215,
-  "audio": null,
+  "audio": "audio/synthetic/0215.mp3",
   "note": null
  },
  {
@@ -2196,7 +2196,7 @@
   "category": "氣候",
   "page": 20,
   "id": 220,
-  "audio": null,
+  "audio": "audio/synthetic/0220.mp3",
   "note": null
  },
  {
@@ -2436,7 +2436,7 @@
   "category": "食物",
   "page": 22,
   "id": 244,
-  "audio": null,
+  "audio": "audio/synthetic/0244.mp3",
   "note": null
  },
  {
@@ -2486,7 +2486,7 @@
   "category": "食物",
   "page": 22,
   "id": 249,
-  "audio": null,
+  "audio": "audio/synthetic/0249.mp3",
   "note": null
  },
  {
@@ -2536,7 +2536,7 @@
   "category": "地點",
   "page": 22,
   "id": 254,
-  "audio": null,
+  "audio": "audio/synthetic/0254.mp3",
   "note": null
  },
  {
@@ -2846,7 +2846,7 @@
   "category": "學校",
   "page": 25,
   "id": 285,
-  "audio": null,
+  "audio": "audio/synthetic/0285.mp3",
   "note": null
  },
  {
@@ -2996,7 +2996,7 @@
   "category": "餐具",
   "page": 26,
   "id": 300,
-  "audio": null,
+  "audio": "audio/synthetic/0300.mp3",
   "note": null
  },
  {
@@ -3016,7 +3016,7 @@
   "category": "餐具",
   "page": 26,
   "id": 302,
-  "audio": null,
+  "audio": "audio/synthetic/0302.mp3",
   "note": null
  },
  {
@@ -3036,7 +3036,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 304,
-  "audio": null,
+  "audio": "audio/synthetic/0304.mp3",
   "note": null
  },
  {
@@ -3056,7 +3056,7 @@
   "category": "介系詞",
   "page": 27,
   "id": 306,
-  "audio": null,
+  "audio": "audio/synthetic/0306.mp3",
   "note": null
  },
  {
@@ -3146,7 +3146,7 @@
   "category": "動詞",
   "page": 28,
   "id": 315,
-  "audio": null,
+  "audio": "audio/synthetic/0315.mp3",
   "note": null
  },
  {
@@ -3166,7 +3166,7 @@
   "category": "動詞",
   "page": 28,
   "id": 317,
-  "audio": null,
+  "audio": "audio/synthetic/0317.mp3",
   "note": null
  },
  {
@@ -3186,7 +3186,7 @@
   "category": "動詞",
   "page": 28,
   "id": 319,
-  "audio": null,
+  "audio": "audio/synthetic/0319.mp3",
   "note": null
  },
  {
@@ -3216,7 +3216,7 @@
   "category": "動詞",
   "page": 28,
   "id": 322,
-  "audio": null,
+  "audio": "audio/synthetic/0322.mp3",
   "note": null
  },
  {
@@ -3416,7 +3416,7 @@
   "category": "形容詞",
   "page": 29,
   "id": 342,
-  "audio": null,
+  "audio": "audio/synthetic/0342.mp3",
   "note": null
  },
  {
@@ -3556,7 +3556,7 @@
   "category": "冠詞",
   "page": 31,
   "id": 356,
-  "audio": null,
+  "audio": "audio/synthetic/0356.mp3",
   "note": null
  },
  {
@@ -3566,7 +3566,7 @@
   "category": "冠詞",
   "page": 31,
   "id": 357,
-  "audio": null,
+  "audio": "audio/synthetic/0357.mp3",
   "note": null
  },
  {
@@ -3596,7 +3596,7 @@
   "category": "數字",
   "page": 31,
   "id": 360,
-  "audio": null,
+  "audio": "audio/synthetic/0360.mp3",
   "note": null
  },
  {
@@ -3606,7 +3606,7 @@
   "category": "數字",
   "page": 31,
   "id": 361,
-  "audio": null,
+  "audio": "audio/synthetic/0361.mp3",
   "note": null
  },
  {
@@ -3616,7 +3616,7 @@
   "category": "數字",
   "page": 31,
   "id": 362,
-  "audio": null,
+  "audio": "audio/synthetic/0362.mp3",
   "note": null
  },
  {
@@ -3636,7 +3636,7 @@
   "category": "數字",
   "page": 31,
   "id": 364,
-  "audio": null,
+  "audio": "audio/synthetic/0364.mp3",
   "note": null
  },
  {
@@ -3646,7 +3646,7 @@
   "category": "數字",
   "page": 31,
   "id": 365,
-  "audio": null,
+  "audio": "audio/synthetic/0365.mp3",
   "note": null
  },
  {
@@ -3656,7 +3656,7 @@
   "category": "數字",
   "page": 31,
   "id": 366,
-  "audio": null,
+  "audio": "audio/synthetic/0366.mp3",
   "note": null
  },
  {
@@ -3676,7 +3676,7 @@
   "category": "數字",
   "page": 32,
   "id": 368,
-  "audio": null,
+  "audio": "audio/synthetic/0368.mp3",
   "note": null
  },
  {
@@ -3696,7 +3696,7 @@
   "category": "時間",
   "page": 32,
   "id": 370,
-  "audio": null,
+  "audio": "audio/synthetic/0370.mp3",
   "note": null
  },
  {
@@ -3956,7 +3956,7 @@
   "category": "人與家庭",
   "page": 34,
   "id": 396,
-  "audio": null,
+  "audio": "audio/synthetic/0396.mp3",
   "note": null
  },
  {
@@ -3986,7 +3986,7 @@
   "category": "食物",
   "page": 34,
   "id": 399,
-  "audio": null,
+  "audio": "audio/synthetic/0399.mp3",
   "note": null
  },
  {
@@ -4046,7 +4046,7 @@
   "category": "食物",
   "page": 35,
   "id": 405,
-  "audio": null,
+  "audio": "audio/synthetic/0405.mp3",
   "note": null
  },
  {
@@ -4186,7 +4186,7 @@
   "category": "家具、家飾品",
   "page": 36,
   "id": 419,
-  "audio": null,
+  "audio": "audio/synthetic/0419.mp3",
   "note": null
  },
  {
@@ -4276,7 +4276,7 @@
   "category": "學校",
   "page": 37,
   "id": 428,
-  "audio": null,
+  "audio": "audio/synthetic/0428.mp3",
   "note": null
  },
  {
@@ -4356,7 +4356,7 @@
   "category": "健康",
   "page": 37,
   "id": 436,
-  "audio": null,
+  "audio": "audio/synthetic/0436.mp3",
   "note": null
  },
  {
