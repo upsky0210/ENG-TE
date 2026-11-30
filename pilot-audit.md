@@ -1,16 +1,21 @@
 # 四年級試辦字庫抽驗
 
-從動詞站與形容詞站各隨機抽 5 字。音檔欄為空表示 Muse 尚未回填。
+從動詞站與形容詞站各隨機抽 5 個有錄音的單字，可點開原音比對英中詞條。
 
 | ID | 站點 | 英文 | 中文 | 音檔 |
 | --- | --- | --- | --- | --- |
-| 457 | 動詞站 | cheer | 歡呼；鼓勵 | 待回填 |
-| 463 | 動詞站 | happen | 發生 | 待回填 |
-| 478 | 動詞站 | rest | 休息 | 待回填 |
-| 468 | 動詞站 | knock | 敲 | 待回填 |
-| 471 | 動詞站 | lend | 借他人（物品） | 待回填 |
-| 527 | 形容詞站 | warm | 溫暖的 | 待回填 |
-| 524 | 形容詞站 | special | 特別的 | 待回填 |
-| 523 | 形容詞站 | several | 數個的 | 待回填 |
-| 510 | 形容詞站 | fresh | 新鮮的 | 待回填 |
-| 516 | 形容詞站 | magic | 有魔力的 | 待回填 |
+| 456 | 動詞站 | check | 檢查；打勾 | [播放](site/audio/0456-check.mp3) |
+| 483 | 動詞站 | visit | 拜訪 | [播放](site/audio/0483-visit.mp3) |
+| 459 | 動詞站 | follow | 跟隨 | [播放](site/audio/0459-follow.mp3) |
+| 467 | 動詞站 | kick | 踢 | [播放](site/audio/0467-kick.mp3) |
+| 463 | 動詞站 | happen | 發生 | [播放](site/audio/0463-happen.mp3) |
+| 513 | 形容詞站 | interested | 感興趣的 | [播放](site/audio/0513-interested.mp3) |
+| 505 | 形容詞站 | blind | 盲的 | [播放](site/audio/0505-blind.mp3) |
+| 508 | 形容詞站 | enough | 足夠的 | [播放](site/audio/0508-enough.mp3) |
+| 526 | 形容詞站 | useful | 有用的 | [播放](site/audio/0526-useful.mp3) |
+| 523 | 形容詞站 | several | 數個的 | [播放](site/audio/0523-several.mp3) |
+
+## 待回填錄音
+
+- 動詞站：know（469）、nod（473）
+- 形容詞站：medium（518）、own（521）、warm（527）、wonderful（528）

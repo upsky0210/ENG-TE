@@ -42,13 +42,15 @@ const sameGradeChinese = new Set(words.map(word => word.zh));
 let rand = 105;
 const random = () => ((rand = (Math.imul(rand, 1664525) + 1013904223) >>> 0) / 2 ** 32);
 for (const group of [...world.stations, world]) {
+  const availableTypes = PILOT_TYPES.filter(type => group.words.some(word => bank.get(String(word.id))[type])).sort();
   for (let attempt = 0; attempt < 100; attempt++) {
     const round = makeRound(group.words, bank, ROUND_LENGTH, random);
     assert.equal(round.length, ROUND_LENGTH);
     assert.equal(new Set(round.map(question => question.wordId)).size, ROUND_LENGTH);
-    assert.deepEqual([...new Set(round.map(question => question.type))].sort(), [...PILOT_TYPES].sort());
+    assert.deepEqual([...new Set(round.map(question => question.type))].sort(), availableTypes);
     for (const question of round) {
       const word = byId.get(question.wordId);
+      if (question.type === 'listen') assert.ok(word.audio, '聽音題須有單字錄音');
       if (question.type === 'spell') {
         for (const form of word.acceptableAnswers) assert.ok(isCorrect(question, word, form));
       } else {
@@ -69,14 +71,27 @@ const phrase = words.find(word => word.en === 'police officer');
 assert.ok(isCorrect({ type: 'spell' }, phrase, ' Police  Officer '));
 assert.ok(!isCorrect({ type: 'spell' }, phrase, 'officer'));
 assert.equal(makeRound(words, bank, 7, random, ['listen']).length, Math.min(7, words.filter(word => word.audio).length));
+const recorded = world.words.find(word => word.audio);
+if (recorded) {
+  const mixed = world.words.map(word => ({ ...word, audio: word === recorded ? word.audio : null }));
+  const round = makeRound(mixed, makeQuizBank(mixed), ROUND_LENGTH, random);
+  assert.deepEqual(round.filter(question => question.type === 'listen').map(question => question.wordId), [String(recorded.id)]);
+}
+const unrecorded = world.words.map(word => ({ ...word, audio: null }));
+assert.ok(makeRound(unrecorded, makeQuizBank(unrecorded), ROUND_LENGTH, random).every(question => question.type !== 'listen'));
 
 if (process.argv.includes('--audit')) {
-  const audit = ['# 四年級試辦字庫抽驗', '', '從動詞站與形容詞站各隨機抽 5 字。音檔欄為空表示 Muse 尚未回填。', '', '| ID | 站點 | 英文 | 中文 | 音檔 |', '| --- | --- | --- | --- | --- |'];
+  const audit = ['# 四年級試辦字庫抽驗', '', '從動詞站與形容詞站各隨機抽 5 個有錄音的單字，可點開原音比對英中詞條。', '', '| ID | 站點 | 英文 | 中文 | 音檔 |', '| --- | --- | --- | --- | --- |'];
   const cell = text => String(text).replaceAll('|', '\\|');
   for (const station of world.stations) {
-    for (const word of shuffle(station.words).slice(0, 5)) {
-      audit.push(`| ${word.id} | ${station.title} | ${cell(word.en)} | ${cell(word.zh)} | ${word.audio ? `[播放](site/${encodeURI(word.audio)})` : '待回填'} |`);
+    for (const word of shuffle(station.words.filter(word => word.audio)).slice(0, 5)) {
+      audit.push(`| ${word.id} | ${station.title} | ${cell(word.en)} | ${cell(word.zh)} | [播放](site/${encodeURI(word.audio)}) |`);
     }
+  }
+  audit.push('', '## 待回填錄音', '');
+  for (const station of world.stations) {
+    const missing = station.words.filter(word => !word.audio);
+    if (missing.length) audit.push(`- ${station.title}：${missing.map(word => `${word.en}（${word.id}）`).join('、')}`);
   }
   await writeFile(resolve(fileURLToPath(root), 'pilot-audit.md'), `${audit.join('\n')}\n`);
 }
