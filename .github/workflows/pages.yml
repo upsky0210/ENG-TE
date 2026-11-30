@@ -17,11 +17,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      - name: Check out the synthetic-only comparison
+        uses: actions/checkout@v6
+        with:
+          ref: synthetic-only
+          path: synthetic-preview
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: node scripts/check.mjs
       - run: node scripts/build.mjs
+      - name: Validate and build the comparison site
+        working-directory: synthetic-preview
+        run: |
+          node scripts/check.mjs
+          node scripts/build.mjs
+      - name: Include the comparison at /synthetic/
+        run: |
+          mkdir -p dist/synthetic
+          cp -a synthetic-preview/dist-synthetic/. dist/synthetic/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v5
         with:
