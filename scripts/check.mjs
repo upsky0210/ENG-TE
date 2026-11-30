@@ -29,6 +29,25 @@ for (const word of source) {
   }
 }
 
+const audioReview = await json(new URL('audio-review/entries.json', site));
+const reviewedGrades = source.filter(word => Number(word.grade) >= 4);
+assert.equal(audioReview.rows.length, reviewedGrades.length);
+const reviewById = new Map(audioReview.rows.map(row => [row.id, row]));
+for (const word of reviewedGrades) {
+  const row = reviewById.get(word.id);
+  assert.ok(row && row.en === word.en && row.grade === Number(word.grade));
+  assert.ok(['auto', 'manual', 'pending'].includes(row.status));
+  if (row.status !== 'pending') assert.ok(row.clip && row.source && row.end > row.start);
+  assert.equal(word.audio, row.status === 'pending' ? null : row.clip);
+  for (const path of [row.old, row.clip].filter(Boolean)) {
+    assert.ok((await lstat(new URL(path, site))).size > 0, path);
+  }
+  if (row.source) assert.ok(audioReview.sources.includes(row.source));
+}
+for (const number of audioReview.sources) {
+  assert.ok((await lstat(new URL(`audio-review/sources/${number}.m4a`, site))).size > 0);
+}
+
 const words = prepareWords(source, variants);
 const errors = validateWords(words);
 assert.equal(errors.length, 0, errors.join('\n'));

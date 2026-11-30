@@ -256,6 +256,28 @@ async function init() {
     wordById = new Map(words.map(word => [String(word.id), word]));
     worlds = makeWorlds(words);
     banks = new Map(worlds.map(world => [world.grade, makeQuizBank(world.gradeWords)]));
+    // Existing listening rounds can contain recordings withdrawn after audio review.
+    const needsReplacement = (q, draft, index) => !draft.done && !draft.answers[index] &&
+      q.type === 'listen' && wordById.has(q.wordId) && !wordById.get(q.wordId).audio;
+    if (Object.values(store.read().drafts).some(draft => draft.questions?.some((q, i) => needsReplacement(q, draft, i)))) {
+      store.update(state => {
+        for (const draft of Object.values(state.drafts)) {
+          for (const [index, q] of (draft.questions || []).entries()) {
+            if (!needsReplacement(q, draft, index)) continue;
+            const word = wordById.get(q.wordId);
+            if (word.zh) {
+              q.type = 'zh';
+            } else {
+              const world = worlds.find(w => w.grade === word.grade);
+              const used = new Set(draft.questions.map(item => item.wordId));
+              const pool = world.words.filter(w => w.zh && !used.has(String(w.id)));
+              draft.questions[index] = makeRound(pool, banks.get(word.grade), 1, Math.random, ['zh'])[0] ||
+                makeRound(world.words, banks.get(word.grade), 1, Math.random, ['zh'])[0];
+            }
+          }
+        }
+      });
+    }
     render();
   } catch (error) {
     console.error(error);
