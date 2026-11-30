@@ -1,5 +1,7 @@
 import { GRADES } from './engine.mjs';
 
+const mapImages = { 1: 'spring', 3: 'summer', 4: 'autumn', 5: 'winter', 6: 'starlight' };
+
 const pins = [[24, 64], [58, 36], [81, 67], [42, 78], [20, 25], [46, 18], [80, 21], [59, 65]];
 
 function groupSections(words) {
@@ -52,6 +54,6 @@ export function makeWorlds(words) {
     const remaining = gradeWords.filter(word => !retained.has(word.category));
     if (remaining.length) stations.push(...groupSections(remaining));
     stations.forEach((station, index) => { station.position = pins[index]; });
-    return { grade, label, stations, words: gradeWords, gradeWords, finalId: 'g' + grade + '-final', mapImage: [3, 5].includes(grade) ? 'city' : 'island' };
+    return { grade, label, stations, words: gradeWords, gradeWords, finalId: 'g' + grade + '-final', mapImage: mapImages[grade] };
   });
 }

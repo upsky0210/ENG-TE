@@ -24,12 +24,12 @@ function home() {
     <div class="hero-copy"><h1 id="title">溪口<br><span>英語探險隊</span></h1>
     <p>選一個年級，聽發音、練單字，完成主題任務收集徽章。</p>
     <button class="button" type="button" data-worlds>選擇年級 ↓</button></div>
-    <div class="hero-art"><img src="assets/expedition.webp" alt="" width="1260" height="840"></div>
+    <div class="hero-art"><img src="assets/companions.webp" alt="柯基犬與戴紙皇冠的小獅王一起看探險地圖" width="1200" height="800"></div>
   </section>
   <section class="selection" aria-labelledby="worlds"><div class="section-heading"><h2 id="worlds" tabindex="-1">選擇年級</h2></div>
     <div class="world-grid">${worlds.map(world => `<a class="world-card" href="${route(world.grade)}" data-grade="${world.grade}">
       <div class="world-copy"><h3>${world.label}</h3><p>${world.words.length} 個單字 · ${world.stations.length} 個主題站</p><span class="world-cta">進入地圖 <i aria-hidden="true">→</i></span></div>
-      <img src="assets/${world.mapImage}.webp" alt="" width="1120" height="720"></a>`).join('')}</div>
+      <img src="assets/${world.mapImage}.webp" alt="" width="1200" height="800"></a>`).join('')}</div>
   </section>`;
 }
 
@@ -40,7 +40,7 @@ function map(world, state) {
     <section class="map-hero"><div class="map-title"><h1>${world.label}地圖</h1><p class="progress-text">徽章 ${mastered}／${world.stations.length}</p>
       <p class="map-copy">點主題站出發。每關 7 題，答對至少 5 題即可拿到徽章。</p>
       <div class="actions"><a class="secondary" href="${route(world.grade, 'practice')}">自由練習</a><a class="secondary" href="${route(world.grade, 'wrong')}">本級錯題</a></div>
-    </div><div class="map-image"><img src="assets/${world.mapImage}.webp" alt="" width="1120" height="720">
+    </div><div class="map-image"><img src="assets/${world.mapImage}.webp" alt="" width="1200" height="800">
       <nav class="map-pins" aria-label="主題站地圖">${world.stations.map((station, index) => {
         const [left, top] = station.position;
         const earned = state.mastered.includes(station.id);
