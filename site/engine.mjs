@@ -4,7 +4,7 @@ export const TYPES = { en: '英翻中', zh: '中翻英', listen: '聽音選字',
 export const ROUND_LENGTH = 7;
 export const MASTERY_SCORE = 5;
 export const CHALLENGE_SCORE = 500;
-export const PILOT_TYPES = ['en', 'zh', 'listen', 'spell'];
+export const QUESTION_TYPES = ['en', 'zh', 'listen', 'spell'];
 
 export const normalize = value => value.normalize('NFKC').trim().toLowerCase().replace(/\s+/g, ' ');
 const hasText = value => typeof value === 'string' && value.trim().length > 0;
@@ -91,7 +91,7 @@ export function makeQuizBank(gradeWords) {
   return bank;
 }
 
-export function makeRound(words, bank, length, random = Math.random, types = PILOT_TYPES) {
+export function makeRound(words, bank, length, random = Math.random, types = QUESTION_TYPES) {
   const pool = shuffle(words, random);
   const questions = [];
   const questionTypes = shuffle(types, random);

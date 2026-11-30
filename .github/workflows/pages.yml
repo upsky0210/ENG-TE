@@ -1,4 +1,4 @@
-name: Deploy ENG-TE pilot to GitHub Pages
+name: Deploy ENG-TE to GitHub Pages
 
 on:
   push:

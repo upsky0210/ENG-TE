@@ -1,4 +1,157 @@
 {
-  "559": ["mailman", "mail carrier", "postman"],
-  "617": ["television", "TV"]
+  "12": [
+    "have",
+    "has"
+  ],
+  "164": [
+    "doctor",
+    "Dr."
+  ],
+  "203": [
+    "mother",
+    "mom",
+    "mommy"
+  ],
+  "204": [
+    "father",
+    "dad",
+    "daddy"
+  ],
+  "205": [
+    "grandmother",
+    "grandma"
+  ],
+  "206": [
+    "grandfather",
+    "grandpa"
+  ],
+  "241": [
+    "noodle",
+    "noodles"
+  ],
+  "283": [
+    "telephone",
+    "phone"
+  ],
+  "292": [
+    "PE",
+    "physical education"
+  ],
+  "293": [
+    "math",
+    "mathematics"
+  ],
+  "346": [
+    "I",
+    "me",
+    "my",
+    "mine",
+    "myself"
+  ],
+  "347": [
+    "he",
+    "him",
+    "his",
+    "himself"
+  ],
+  "348": [
+    "they",
+    "them",
+    "their",
+    "theirs",
+    "themselves"
+  ],
+  "349": [
+    "you",
+    "your",
+    "yours",
+    "yourselves"
+  ],
+  "350": [
+    "she",
+    "her",
+    "hers",
+    "herself"
+  ],
+  "351": [
+    "we",
+    "us",
+    "our",
+    "ours",
+    "ourselves"
+  ],
+  "352": [
+    "it",
+    "its",
+    "itself"
+  ],
+  "559": [
+    "mailman",
+    "mail carrier",
+    "postman"
+  ],
+  "617": [
+    "television",
+    "TV"
+  ],
+  "656": [
+    "yes",
+    "yeah"
+  ],
+  "661": [
+    "be",
+    "am",
+    "is",
+    "are",
+    "was",
+    "were",
+    "been"
+  ],
+  "668": [
+    "can",
+    "could"
+  ],
+  "680": [
+    "do",
+    "does",
+    "did",
+    "done"
+  ],
+  "719": [
+    "good-bye",
+    "goodbye",
+    "bye"
+  ],
+  "849": [
+    "sport",
+    "sports"
+  ],
+  "883": [
+    "gray",
+    "grey"
+  ],
+  "936": [
+    "though",
+    "although"
+  ],
+  "985": [
+    "may",
+    "might"
+  ],
+  "1124": [
+    "anyone",
+    "anybody"
+  ],
+  "1128": [
+    "everyone",
+    "everybody"
+  ],
+  "1129": [
+    "someone",
+    "somebody"
+  ],
+  "1184": [
+    "roller skate",
+    "roller blade"
+  ]
 }
