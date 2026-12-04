@@ -16,4 +16,4 @@ python -m http.server 8144 --bind 127.0.0.1 --directory dist-synthetic
 
 分支的 GitHub Actions 也會產出 `ENG-TE-synthetic-only` 網站 ZIP。下載解壓後，在解壓資料夾執行 `python -m http.server 8144 --bind 127.0.0.1` 即可試用。用瀏覽器開啟本機網址以載入詞庫。
 
-沿用上一版的 151 段合成補音，並補齊其餘 1,060 段。音色使用 Microsoft Zira 和 Kokoro 的美式英語。字形相同而讀音會隨詞義變化時，採字庫中文詞義指定讀法。每個詞條的實際讀法及合成音色可在對照頁查看。[Kokoro 模型與音色](https://huggingface.co/hexgrad/Kokoro-82M)
+全部 1,211 段都用 Kokoro 的美式英語（2026-12-04 把原本 1,094 段 Microsoft Zira 換掉，以 af_heart 為主；語音辨識聽不出來的字改用 af_bella 或 af_sarah）。字形相同而讀音會隨詞義變化時，採字庫中文詞義指定讀法。每個詞條的實際讀法及合成音色可在對照頁查看。[Kokoro 模型與音色](https://huggingface.co/hexgrad/Kokoro-82M)
